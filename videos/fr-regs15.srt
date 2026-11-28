@@ -1,0 +1,19 @@
+1
+00:00:00,600 --> 00:00:04,134
+Avant chaque journée avec une plateforme ou une nacelle :
+
+2
+00:00:04,234 --> 00:00:08,656
+L’opérateur vérifie pneus, câbles, garde-corps et panneaux.
+
+3
+00:00:08,756 --> 00:00:12,410
+Il vérifie les commandes et les boutons d’arrêt d’urgence.
+
+4
+00:00:12,510 --> 00:00:15,804
+Ainsi que l’accès et les obstacles sur le terrain.
+
+5
+00:00:15,904 --> 00:00:20,734
+Quelque chose d’anormal ? On n’utilise pas. Ofek et Tal Grues.

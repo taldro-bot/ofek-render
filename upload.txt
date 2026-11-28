@@ -539,3 +539,11 @@ si-regs01
 si-regs02
 si-regs03
 si-regs04
+fr-regs13
+fr-regs14
+fr-regs15
+fr-regs16
+hi-regs01
+hi-regs02
+hi-regs03
+hi-regs04
