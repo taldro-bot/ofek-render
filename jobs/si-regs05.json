@@ -1,0 +1,22 @@
+{
+ "id": "si-regs05",
+ "title": "පහළ සැමවිටම තවත් කෙනෙක්",
+ "lines": [
+  "පහළ සිටින සේවකයා ගැන නීතිය කියන්නේ මොකක්ද?",
+  "උස වැඩ කරන විට බිම සැමවිටම තවත් වැඩිහිටියෙක් සිටිය යුතුයි.",
+  "ඔහු ඉහළ සිටින කෙනා සමඟ ඇස් සම්බන්ධය තබා ගනී.",
+  "උදව් කරයි, සහ අනතුරු කලාපයෙන් මිනිසුන් ඈත් කරයි.",
+  "ඔෆෙක් ඇට් ටාල් ක්‍රේන්ස් – නීතියට අනුව වැඩ."
+ ],
+ "photos": [
+  "assets/cities/tal-street-day.jpg",
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg",
+  "https://www.tal83.com/img/crane-hand-signals-guide.jpg",
+  "https://www.tal83.com/img/boom-lift-tree-pruning-safety-electrical-lines.jpg"
+ ],
+ "lang": "si",
+ "voice": "si-LK-SameeraNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

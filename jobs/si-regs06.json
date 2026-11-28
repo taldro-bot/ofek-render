@@ -1,0 +1,22 @@
+{
+ "id": "si-regs06",
+ "title": "විදුලි රැහැන්වලින් දුර",
+ "lines": [
+  "විදුලි රැහැන්වලින් කොපමණ දුරක් තබා ගත යුතුද?",
+  "කිලෝවෝල්ට් 33 දක්වා රැහැන්වලින් අවම වශයෙන් මීටර 3.25.",
+  "ඊට වැඩි වෝල්ටීයතා රැහැන්වලින් අවම වශයෙන් මීටර 5.",
+  "ළං විය යුතුද? විදුලිය විසන්ධි කිරීමෙන් හෝ ආරක්ෂක බාධක දැමීමෙන් පසුව පමණි.",
+  "උසේ විදුලි ආරක්ෂාව. ඔෆෙක් ඇට් ටාල් ක්‍රේන්ස්."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-rosh-haayin.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/boom-towers.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg"
+ ],
+ "lang": "si",
+ "voice": "si-LK-SameeraNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

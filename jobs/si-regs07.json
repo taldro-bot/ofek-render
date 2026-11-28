@@ -1,0 +1,22 @@
+{
+ "id": "si-regs07",
+ "title": "රාත්‍රියේ සහ වැස්සේ උස වැඩ",
+ "lines": [
+  "රාත්‍රියේ, සුළඟේ හෝ වැස්සේ උස වැඩ?",
+  "කොන්ත්‍රාත්කරුගේ ලිඛිත ආරක්ෂක උපදෙස් අනුව පමණක් අවසරයි.",
+  "හොඳ ආලෝකය අවශ්‍යයි – වේදිකාවේ, බිමේ සිට, හෝ හිස්වැස්මේ ලාම්පුවක්.",
+  "නරක කාලගුණයක්ද? නතර වී දෙවරක් සිතන්න.",
+  "ඔෆෙක් ඇට් ටාල් ක්‍රේන්ස්."
+ ],
+ "photos": [
+  "assets/cities/tal-ta-beach-sunset.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/manof-sal-guide-and-ordering.jpg"
+ ],
+ "lang": "si",
+ "voice": "si-LK-SameeraNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

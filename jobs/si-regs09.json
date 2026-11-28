@@ -1,0 +1,22 @@
+{
+ "id": "si-regs09",
+ "title": "ඉණිමඟ – නිවැරදි කෝණය",
+ "lines": [
+  "හේත්තු කළ ඉණිමඟක් නිවැරදිව තබන්නේ කෙසේද?",
+  "අංශක 65 ත් 76 ත් අතර කෝණයකින්.",
+  "ස්ථාවර පදනමක, ලිස්සීම වළක්වන පෑඩ් සමඟ.",
+  "එක පඩියකට එක් අයෙකුට වඩා නැත, කිලෝ 150 දක්වා.",
+  "ඉණිමං පුහුණුව: ඔෆෙක් ඇට් ටාල් ක්‍රේන්ස්."
+ ],
+ "photos": [
+  "assets/cities/ai3-rosh-haayin.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/bucket-truck-services-nes-ziona.jpg",
+  "https://www.tal83.com/img/palm-trim.jpg"
+ ],
+ "lang": "si",
+ "voice": "si-LK-SameeraNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

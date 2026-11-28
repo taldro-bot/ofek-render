@@ -1,0 +1,22 @@
+{
+ "id": "si-regs08",
+ "title": "වැටක් නැති පැතලි වහලය",
+ "lines": [
+  "වැටක් නැති පැතලි වහලයක වැඩ කරනවාද?",
+  "ආරක්ෂක උපකරණ නැතිව – කෙළවරේ සිට මීටර දෙකකට වඩා ඈතින් පමණි.",
+  "කෙළවරේ සිට මීටර දෙකේ තීරුව කලින්ම සලකුණු කරයි.",
+  "පුවරුවක් සමඟ: ඇතුළු වීම තහනම් – උසින් වැටීමේ අනතුර.",
+  "ඔෆෙක් ඇට් ටාල් ක්‍රේන්ස්."
+ ],
+ "photos": [
+  "assets/cities/ai3-kfar-saba.jpg",
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg",
+  "https://www.tal83.com/img/crane-hand-signals-guide.jpg",
+  "https://www.tal83.com/img/truck-street.jpg"
+ ],
+ "lang": "si",
+ "voice": "si-LK-SameeraNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

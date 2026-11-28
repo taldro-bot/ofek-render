@@ -1,0 +1,22 @@
+{
+ "id": "si-regs10",
+ "title": "ඉණිමඟේ අල්ලා ගැනීමේ ලක්ෂ 3",
+ "lines": [
+  "නීතියට අනුව ඉණිමඟක නගින්නේ කෙසේද?",
+  "මුහුණ ඉණිමඟ දෙසට, අත් දෙකම නිදහස්ව.",
+  "සැමවිටම අල්ලා ගැනීමේ ලක්ෂ තුනක්.",
+  "මීටර දෙකකට වඩා දිග ඉණිමඟක – ඉහළම පඩියට නොනගින්න.",
+  "ඔෆෙක් ඇට් ටාල් ක්‍රේන්ස් – උසේ ආරක්ෂාව."
+ ],
+ "photos": [
+  "assets/cities/ai3-dead-sea.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/aerial-lift-rental-shoham.jpg",
+  "https://www.tal83.com/img/quick-response-access-solutions-gedera.jpg"
+ ],
+ "lang": "si",
+ "voice": "si-LK-SameeraNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

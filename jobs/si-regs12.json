@@ -1,0 +1,22 @@
+{
+ "id": "si-regs12",
+ "title": "වැටුණාද? ඉක්මනින් බේරා ගන්න",
+ "lines": [
+  "හාර්නස් වැටීමක් නැවැත්වූ පසු කුමක්ද?",
+  "ආපසු හැරවිය නොහැකි හානියකට පෙර සේවකයා ඉක්මනින් බේරා ගත යුතු බව නීතිය කියයි.",
+  "ස්වයං බේරා ගැනීමෙන්, බිම සිටින තවත් සේවකයෙකුගෙන්, හෝ ස්ථානයේ ඇති උපකරණවලින්.",
+  "වැටීම නැවැත්වූ උපකරණ – පරීක්ෂාව සඳහා භාවිතයෙන් ඉවත් කරයි.",
+  "ඔෆෙක් ඇට් ටාල් ක්‍රේන්ස්."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-eilat.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/hero-boom.jpg",
+  "https://www.tal83.com/img/crane-hand-signals-guide.jpg"
+ ],
+ "lang": "si",
+ "voice": "si-LK-SameeraNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}
