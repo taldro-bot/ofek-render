@@ -467,3 +467,11 @@ am-regs13
 am-regs14
 am-regs15
 am-regs16
+ru-regs05
+ru-regs06
+ru-regs07
+ru-regs08
+ru-regs09
+ru-regs10
+ru-regs11
+ru-regs12
