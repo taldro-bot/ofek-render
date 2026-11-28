@@ -515,3 +515,11 @@ hi-regs09
 hi-regs10
 hi-regs11
 hi-regs12
+am-regs05
+am-regs06
+am-regs07
+am-regs08
+am-regs09
+am-regs10
+am-regs11
+am-regs12
