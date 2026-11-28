@@ -483,3 +483,11 @@ en-regs09
 en-regs10
 en-regs11
 en-regs12
+en-regs13
+en-regs14
+en-regs15
+en-regs16
+ru-regs01
+ru-regs02
+ru-regs03
+ru-regs04
