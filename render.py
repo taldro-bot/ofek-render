@@ -21,6 +21,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 FONT_DIR = os.path.join(ROOT, 'assets', 'fonts')
 LOGO = os.path.join(ROOT, 'assets', 'logo.png')
 BADGE = os.path.join(ROOT, 'assets', 'logo_badge.png')
+MIDBAR = os.path.join(ROOT, 'assets', 'outro', 'bar_he.png')   # 29.11 Tal: phone also in the middle of the video
 PHONE, SITE = '050-9081114', 'tal83.com'
 
 
@@ -129,7 +130,8 @@ TXT = {
 L = TXT['he']
 # 20.11 WOW: attention openers (Tal: "וואו, דבר כזה לא ראיתם, שמעתם מה קרה?") – rotated by job id
 HOOKS = {
-    'he': ['וואו! דבר כזה עוד לא ראיתם', 'שמעתם מה קרה בשטח?', 'תראו מה עשינו', 'רוצים לראות משהו יפה?',
+    'he': ['אל תגללו! זה יכול להציל חיים', '50 מטר באוויר – מה הייתם עושים?', 'מנופאי אחד למיליון – תראו את זה', 'כמה עולה מנוף? תשמעו עד הסוף', 'הטעות שכולם עושים בעבודה בגובה',   # 29.11 stronger hooks
+           'וואו! דבר כזה עוד לא ראיתם', 'שמעתם מה קרה בשטח?', 'תראו מה עשינו', 'רוצים לראות משהו יפה?',
            'ככה עושים את זה נכון', 'נחשו כמה זה גבוה?', 'מאחורי הקלעים של מנופאי'],
     'ar': ['واو! ما شفتوا شي هيك', 'سمعتوا شو صار بالشغل؟', 'شوفوا شو عملنا', 'هيك بنشتغل صح'],
     'ru': ['Вау! Такого вы ещё не видели', 'Слышали, что было на объекте?', 'Смотрите, что мы сделали', 'Вот как это делают правильно'],
@@ -259,7 +261,7 @@ def main(job_path):
     global DISC, L
     DISC = job.get('disclaimer', '')
     L = TXT.get(job.get('lang', 'he'), TXT['he'])
-    jid = job['id']; lines = job['lines']; photos = job['photos']
+    jid = job['id']; lines = job['lines'][:int(job.get('maxlines', 6))]; photos = job['photos']   # 29.11 Tal: 20–35 s, short wins on TikTok
     tmp = os.path.join(ROOT, 'tmp', jid); shutil.rmtree(tmp, ignore_errors=True); os.makedirs(tmp)
     os.makedirs(os.path.join(ROOT, 'out'), exist_ok=True)
 
@@ -365,6 +367,7 @@ def main(job_path):
     run(['ffmpeg', '-y', '-loglevel', 'error', '-i', silent, '-i', audio, '-i', BADGE,
          '-f', 'lavfi', '-i', 'color=c=0xFFC20E:s=%dx14:r=%d' % (W, FPS),
          '-loop', '1', '-t', '%.2f' % (total if job.get('presenter') else 3), '-i', MASCOT,
+         '-loop', '1', '-t', '%.2f' % total, '-i', MIDBAR,
          '-filter_complex', "[2:v]scale=300:-2[lg];[0:v][lg]overlay=W-w-30:30:enable='lt(t,%.2f)'[a];"
          "[a][3:v]overlay=x='-w+w*t/%.2f':y=0:shortest=1:enable='lt(t,%.2f)'[b];"
          # 20.11 WOW: Tal's cartoon pops up bottom-left, wiggles, ducks away (job 'nomascot' to skip)
@@ -372,7 +375,7 @@ def main(job_path):
          + (("[b][ms]overlay=x=0:y='if(lt(t,0.35),H-(H-%d)*t/0.35,%d+10*sin(2*PI*1.6*t))':eof_action=repeat:enable='lt(t,%.2f)'[c];" % (1210, 1210, body))
             if job.get('presenter') else
             ("[b][ms]overlay=x=10:y='if(lt(t,0.35),H-(H-%d)*t/0.35,if(lt(t,1.9),%d+12*sin(2*PI*2*t),%d+(H-%d)*(t-1.9)/0.3))':eof_action=pass:enable='lt(t,%s)'[c];" % (MY, MY, MY, MY, '2.2' if not job.get('nomascot') else '0'))) +
-         "[c]fade=t=in:st=0:d=0.25:color=white,ass=%s:fontsdir=%s[v]" % (ass, FONT_DIR),
+         "[c]fade=t=in:st=0:d=0.25:color=white,ass=%s:fontsdir=%s[s];[5:v]format=rgba[mb];[s][mb]overlay=0:H-h-300:enable='between(t,%.2f,%.2f)'[v]" % (ass, FONT_DIR, body * 0.45, body * 0.45 + 3.5),
          '-map', '[v]', '-map', '1:a', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '21', '-c:a', 'aac', '-b:a', '160k',
          '-movflags', '+faststart', '-shortest', out])
     print('done', out, '%.1fs' % dur(out))
