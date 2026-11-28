@@ -1,0 +1,22 @@
+{
+ "id": "regs14",
+ "title": "לא זורקים מלמעלה!",
+ "lines": [
+  "מותר לזרוק חפצים מהגג?",
+  "לא! מעל שני מטר – אסור להשליך.",
+  "רק דרך שוקת סגורה עם אזור מגודר למטה.",
+  "או הורדה מבוקרת, גם עם כלי הרמה.",
+  "אופק את טל מנופים."
+ ],
+ "photos": [
+  "assets/cities/ai3-ness-ziona.jpg",
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg",
+  "https://www.tal83.com/img/working-at-height-course-petah-tikva.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-tip-ground-inspection-before-setup.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}
