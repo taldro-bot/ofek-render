@@ -523,3 +523,11 @@ am-regs09
 am-regs10
 am-regs11
 am-regs12
+ar-regs09
+ar-regs10
+ar-regs11
+ar-regs12
+en-regs01
+en-regs02
+en-regs03
+en-regs04
