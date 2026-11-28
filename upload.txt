@@ -531,3 +531,11 @@ en-regs01
 en-regs02
 en-regs03
 en-regs04
+hi-regs13
+hi-regs14
+hi-regs15
+hi-regs16
+si-regs01
+si-regs02
+si-regs03
+si-regs04
