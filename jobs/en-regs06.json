@@ -1,0 +1,22 @@
+{
+ "id": "en-regs06",
+ "title": "Distance from power lines",
+ "lines": [
+  "How far do you keep from power lines?",
+  "At least 3.25 meters from lines up to 33 kilovolts.",
+  "And at least 5 meters from higher-voltage lines.",
+  "Need to get closer? Only after disconnection or protective barriers.",
+  "Electrical safety at height. Ofek et Tal Cranes."
+ ],
+ "photos": [
+  "assets/cities/haifa-crane-photo-generation-20e2.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/bucket-crane-rental-yehud.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

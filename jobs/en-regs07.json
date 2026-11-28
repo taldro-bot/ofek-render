@@ -1,0 +1,22 @@
+{
+ "id": "en-regs07",
+ "title": "Work at height at night and in rain",
+ "lines": [
+  "Work at height at night, in wind or rain?",
+  "Allowed only under the contractor's written safety instructions.",
+  "And it needs good lighting – on the platform, from the ground, or a helmet lamp.",
+  "Bad weather? Stop and think twice.",
+  "Ofek et Tal Cranes."
+ ],
+ "photos": [
+  "assets/cities/ai2-place-89f4be0c-fcf6-4da2-94f6-c8badb6e5039.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/aerial-lift-rental-shoham.jpg",
+  "https://www.tal83.com/img/manof-sal-guide-and-ordering.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

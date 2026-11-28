@@ -1,0 +1,22 @@
+{
+ "id": "en-regs09",
+ "title": "Ladder – the right angle",
+ "lines": [
+  "How do you set up a leaning ladder correctly?",
+  "At an angle between 65 and 76 degrees.",
+  "On a stable base, with anti-slip pads.",
+  "And no more than one person per rung, up to 150 kilos.",
+  "Ladder training: Ofek et Tal Cranes."
+ ],
+ "photos": [
+  "assets/cities/ai3-ness-ziona.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/boom-lift-tree-pruning-safety-electrical-lines.jpg",
+  "https://www.tal83.com/img/bucket-truck-services-nes-ziona.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

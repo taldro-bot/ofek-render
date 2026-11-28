@@ -1,0 +1,22 @@
+{
+ "id": "en-regs11",
+ "title": "Anchor point – where?",
+ "lines": [
+  "Where do you place an anchor point?",
+  "As high as possible, and not lower than the worker's feet.",
+  "In a place that can hold the load of a fall.",
+  "And positioned so it will not cause a dangerous pendulum swing.",
+  "Ofek et Tal Cranes."
+ ],
+ "photos": [
+  "assets/cities/tal-jlm-night2.jpg",
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg",
+  "https://www.tal83.com/img/hero-boom.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

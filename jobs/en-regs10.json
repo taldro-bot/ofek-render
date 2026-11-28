@@ -1,0 +1,22 @@
+{
+ "id": "en-regs10",
+ "title": "3 points of contact on a ladder",
+ "lines": [
+  "How do you climb a ladder by the law?",
+  "Face the ladder, both hands free.",
+  "Always three points of contact.",
+  "And on a ladder longer than two meters – never climb to the top rung.",
+  "Ofek et Tal Cranes – safety at height."
+ ],
+ "photos": [
+  "assets/cities/at-rosh-hanikra-cliffs-afc4.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/quick-response-access-solutions-gedera.jpg",
+  "https://www.tal83.com/img/boom-lift-tree-pruning-safety-electrical-lines.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

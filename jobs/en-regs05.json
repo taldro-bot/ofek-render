@@ -1,0 +1,22 @@
+{
+ "id": "en-regs05",
+ "title": "Always another person below",
+ "lines": [
+  "Do you know what the law says about the worker below?",
+  "During work at height there must always be another adult on the ground.",
+  "He keeps eye contact with the worker above.",
+  "Helps, and keeps people away from the danger zone.",
+  "Ofek et Tal Cranes – working by the regulations."
+ ],
+ "photos": [
+  "assets/cities/jerusalem-crane-operation-at-chords-bridge-a0ef.jpg",
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg",
+  "https://www.tal83.com/img/tree-lift-ramat-aviv-idan.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-tip-ground-inspection-before-setup.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}
