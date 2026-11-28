@@ -571,3 +571,11 @@ regs05
 regs06
 regs07
 regs08
+si-regs05
+si-regs06
+si-regs07
+si-regs08
+si-regs09
+si-regs10
+si-regs11
+si-regs12
