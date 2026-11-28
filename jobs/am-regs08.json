@@ -1,0 +1,22 @@
+{
+ "id": "am-regs08",
+ "title": "መከለያ የሌለው ጠፍጣፋ ጣሪያ",
+ "lines": [
+  "መከለያ በሌለው ጠፍጣፋ ጣሪያ ላይ ይሠራሉ?",
+  "ያለ መከላከያ መሣሪያ – ከጠርዙ ከሁለት ሜትር በላይ ርቆ ብቻ።",
+  "ከጠርዙ የሁለት ሜትር ክፍል አስቀድሞ ምልክት ይደረግበታል።",
+  "በምልክት ሰሌዳ: መተላለፍ የተከለከለ ነው – ከከፍታ የመውደቅ አደጋ።",
+  "ኦፌክ ኤት ታል ክሬንስ።"
+ ],
+ "photos": [
+  "assets/cities/at-mamilla-mall-d446.jpg",
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg",
+  "https://www.tal83.com/img/palm-trim.jpg",
+  "https://www.tal83.com/img/ground-spotter-height-safety-tip.jpg"
+ ],
+ "lang": "am",
+ "voice": "am-ET-AmehaNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

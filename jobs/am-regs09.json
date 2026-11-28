@@ -1,0 +1,22 @@
+{
+ "id": "am-regs09",
+ "title": "መሰላል – ትክክለኛው ማዕዘን",
+ "lines": [
+  "የተደገፈ መሰላልን በትክክል እንዴት እናቆማለን?",
+  "ከ65 እስከ 76 ዲግሪ ባለው ማዕዘን።",
+  "በተረጋጋ መሠረት ላይ፣ በማያንሸራትት ፓድ።",
+  "በአንድ ደረጃ ላይ ከአንድ ሰው በላይ አይሆንም፣ እስከ 150 ኪሎ።",
+  "የመሰላል ስልጠና: ኦፌክ ኤት ታል ክሬንስ።"
+ ],
+ "photos": [
+  "assets/cities/in-wadi-nisnas-f91f.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/bucket-crane-petah-tikva.jpg",
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg"
+ ],
+ "lang": "am",
+ "voice": "am-ET-AmehaNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

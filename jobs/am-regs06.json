@@ -1,0 +1,22 @@
+{
+ "id": "am-regs06",
+ "title": "ከኤሌክትሪክ መስመሮች ርቀት",
+ "lines": [
+  "ከኤሌክትሪክ መስመሮች ምን ያህል መራቅ አለብን?",
+  "እስከ 33 ኪሎቮልት ከሆኑ መስመሮች ቢያንስ 3.25 ሜትር።",
+  "ከዚያ በላይ ከሆኑ መስመሮች ቢያንስ 5 ሜትር።",
+  "መቅረብ ያስፈልጋል? ኤሌክትሪኩ ከተቋረጠ ወይም መከላከያ ከተደረገ በኋላ ብቻ።",
+  "በከፍታ ላይ የኤሌክትሪክ ደህንነት። ኦፌክ ኤት ታል ክሬንስ።"
+ ],
+ "photos": [
+  "assets/cities/ai3-rehovot.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/basket-crane-rental-price-factors.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg"
+ ],
+ "lang": "am",
+ "voice": "am-ET-AmehaNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

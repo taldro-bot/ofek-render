@@ -1,0 +1,22 @@
+{
+ "id": "am-regs05",
+ "title": "ሁልጊዜ ከታች ሌላ ሰው",
+ "lines": [
+  "ሕጉ ከታች ስላለው ሠራተኛ ምን ይላል?",
+  "በከፍታ ላይ ሲሠራ መሬት ላይ ሁልጊዜ ሌላ አዋቂ መኖር አለበት።",
+  "ከላይ ካለው ጋር የዓይን ግንኙነት ይጠብቃል።",
+  "ይረዳል፣ ሰዎችንም ከአደጋው ቦታ ያርቃል።",
+  "ኦፌክ ኤት ታል ክሬንስ – በደንቡ መሠረት እንሠራለን።"
+ ],
+ "photos": [
+  "assets/cities/tlv-dizengoff-sq.jpg",
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg",
+  "https://www.tal83.com/img/ground-spotter-height-safety-tip.jpg",
+  "https://www.tal83.com/img/boom-lift-rental-yehud.jpg"
+ ],
+ "lang": "am",
+ "voice": "am-ET-AmehaNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}
