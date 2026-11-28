@@ -563,3 +563,11 @@ regs13
 regs14
 regs15
 regs16
+regs01
+regs02
+regs03
+regs04
+regs05
+regs06
+regs07
+regs08
