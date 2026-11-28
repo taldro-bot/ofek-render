@@ -1,0 +1,22 @@
+{
+ "id": "fr-regs06",
+ "title": "Distance des lignes électriques",
+ "lines": [
+  "Quelle distance garder des lignes électriques ?",
+  "Au moins 3,25 mètres des lignes jusqu’à 33 kilovolts.",
+  "Et au moins 5 mètres des lignes de plus haute tension.",
+  "Besoin d’approcher ? Seulement après coupure ou écrans de protection.",
+  "Sécurité électrique en hauteur. Ofek et Tal Grues."
+ ],
+ "photos": [
+  "assets/cities/tal-haifa-carmel.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/manof-sal-guide-and-ordering.jpg",
+  "https://www.tal83.com/img/crane-basket-safety-tip-leveling-slopes.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

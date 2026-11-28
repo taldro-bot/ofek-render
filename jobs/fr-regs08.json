@@ -1,0 +1,22 @@
+{
+ "id": "fr-regs08",
+ "title": "Toit plat sans garde-corps",
+ "lines": [
+  "Vous travaillez sur un toit plat sans garde-corps ?",
+  "Sans équipement de protection – seulement à plus de deux mètres du bord.",
+  "La bande de deux mètres depuis le bord est marquée à l’avance.",
+  "Avec un panneau : Passage interdit – risque de chute de hauteur.",
+  "Ofek et Tal Grues."
+ ],
+ "photos": [
+  "assets/cities/rehovot.jpg",
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg",
+  "https://www.tal83.com/img/bucket-truck-crane-hadera.jpg",
+  "https://www.tal83.com/img/manof-sal-guide-and-ordering.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

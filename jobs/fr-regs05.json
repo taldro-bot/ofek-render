@@ -1,0 +1,22 @@
+{
+ "id": "fr-regs05",
+ "title": "Toujours une personne en bas",
+ "lines": [
+  "Savez-vous ce que dit la loi sur le travailleur en bas ?",
+  "Pendant un travail en hauteur, il faut toujours un autre adulte au sol.",
+  "Il garde le contact visuel avec celui d’en haut.",
+  "Il aide, et éloigne les gens de la zone dangereuse.",
+  "Ofek et Tal Grues – on travaille selon le règlement."
+ ],
+ "photos": [
+  "assets/cities/telaviv.png",
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg",
+  "https://www.tal83.com/img/crane-hand-signals-guide.jpg",
+  "https://www.tal83.com/img/street-reach.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "fr-regs09",
+ "title": "Échelle – le bon angle",
+ "lines": [
+  "Comment bien installer une échelle appuyée ?",
+  "À un angle entre 65 et 76 degrés.",
+  "Sur une base stable, avec des patins antidérapants.",
+  "Et pas plus d’une personne par échelon, jusqu’à 150 kilos.",
+  "Formation échelles : Ofek et Tal Grues."
+ ],
+ "photos": [
+  "assets/cities/jerusalem-street-crane-operation-cddb.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/street-reach.jpg",
+  "https://www.tal83.com/img/palm-trim.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

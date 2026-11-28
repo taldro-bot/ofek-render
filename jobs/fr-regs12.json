@@ -1,0 +1,22 @@
+{
+ "id": "fr-regs12",
+ "title": "Une chute ? Secourir vite",
+ "lines": [
+  "Que se passe-t-il après qu’un harnais a arrêté une chute ?",
+  "La loi exige de secourir le travailleur vite, avant un dommage irréversible.",
+  "Par auto-sauvetage, un autre travailleur au sol, ou du matériel de secours sur place.",
+  "Et l’équipement qui a arrêté une chute est retiré pour contrôle.",
+  "Ofek et Tal Grues."
+ ],
+ "photos": [
+  "assets/cities/tlv-neve-tzedek.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/bucket-crane-rental-yehud.jpg",
+  "https://www.tal83.com/img/risk-assessment-safety-tip-height-work.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

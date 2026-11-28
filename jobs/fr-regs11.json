@@ -1,0 +1,22 @@
+{
+ "id": "fr-regs11",
+ "title": "Point d’ancrage – où ?",
+ "lines": [
+  "Où placer un point d’ancrage ?",
+  "Le plus haut possible, et pas plus bas que les pieds du travailleur.",
+  "À un endroit qui résiste à la charge d’une chute.",
+  "Et placé pour éviter un effet pendule dangereux.",
+  "Ofek et Tal Grues."
+ ],
+ "photos": [
+  "assets/cities/ai2-place-17c10432-ed7e-4995-8375-768621f58f12.jpg",
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg",
+  "https://www.tal83.com/img/safety-tip-height-training-never-stand-under-load.jpg",
+  "https://www.tal83.com/img/basket-crane-rental-price-factors.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

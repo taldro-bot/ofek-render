@@ -1,0 +1,22 @@
+{
+ "id": "fr-regs10",
+ "title": "3 points d’appui sur l’échelle",
+ "lines": [
+  "Comment monter à une échelle selon la loi ?",
+  "Face à l’échelle, les deux mains libres.",
+  "Toujours trois points d’appui.",
+  "Et sur une échelle de plus de deux mètres – on ne monte pas au dernier échelon.",
+  "Ofek et Tal Grues – sécurité en hauteur."
+ ],
+ "photos": [
+  "assets/cities/jaffa-old.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/risk-assessment-safety-tip-height-work.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}
