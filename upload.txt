@@ -507,3 +507,11 @@ fr-regs09
 fr-regs10
 fr-regs11
 fr-regs12
+hi-regs05
+hi-regs06
+hi-regs07
+hi-regs08
+hi-regs09
+hi-regs10
+hi-regs11
+hi-regs12
