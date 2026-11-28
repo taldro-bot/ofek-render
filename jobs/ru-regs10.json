@@ -1,0 +1,22 @@
+{
+ "id": "ru-regs10",
+ "title": "3 точки опоры на лестнице",
+ "lines": [
+  "Как подниматься по лестнице по закону?",
+  "Лицом к лестнице, обе руки свободны.",
+  "Всегда три точки опоры.",
+  "На лестнице длиннее двух метров – не подниматься на верхнюю ступень.",
+  "Офек и Таль, краны – безопасность на высоте."
+ ],
+ "photos": [
+  "assets/cities/in-nahariya-1f44.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/boom-lift-tree-pruning-safety-electrical-lines.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg"
+ ],
+ "lang": "ru",
+ "voice": "ru-RU-DmitryNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

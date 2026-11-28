@@ -1,0 +1,22 @@
+{
+ "id": "ru-regs06",
+ "title": "Расстояние до линий электропередачи",
+ "lines": [
+  "Какое расстояние держать от линий электропередачи?",
+  "Не менее 3,25 метра от линий до 33 киловольт.",
+  "И не менее 5 метров от линий более высокого напряжения.",
+  "Нужно ближе? Только после отключения или защитных барьеров.",
+  "Электробезопасность на высоте. Офек и Таль, краны."
+ ],
+ "photos": [
+  "assets/cities/jerusalem-crane-construction-scene-da03.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/bucket-truck-crane-hadera.jpg",
+  "https://www.tal83.com/img/street-reach.jpg"
+ ],
+ "lang": "ru",
+ "voice": "ru-RU-DmitryNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

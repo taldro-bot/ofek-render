@@ -1,0 +1,22 @@
+{
+ "id": "ru-regs12",
+ "title": "Упал? Спасать быстро",
+ "lines": [
+  "Что после того, как страховка остановила падение?",
+  "Закон требует быстро спасти работника, до необратимого вреда.",
+  "Самоспасением, другим работником внизу или спасательным снаряжением на месте.",
+  "А снаряжение, остановившее падение, выводится из эксплуатации на проверку.",
+  "Офек и Таль, краны."
+ ],
+ "photos": [
+  "assets/cities/ai2-place-7b5c05e0-9f8f-4e2d-b29c-75a12206cf0b.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/boom-towers.jpg",
+  "https://www.tal83.com/img/boom-lift-tree-pruning-safety-electrical-lines.jpg"
+ ],
+ "lang": "ru",
+ "voice": "ru-RU-DmitryNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

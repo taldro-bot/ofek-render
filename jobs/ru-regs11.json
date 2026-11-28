@@ -1,0 +1,22 @@
+{
+ "id": "ru-regs11",
+ "title": "Точка крепления – где?",
+ "lines": [
+  "Где размещают точку крепления?",
+  "Как можно выше и не ниже ног работника.",
+  "В месте, выдерживающем нагрузку при падении.",
+  "И так, чтобы не было опасного маятникового движения.",
+  "Офек и Таль, краны."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-netanya.jpg",
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg",
+  "https://www.tal83.com/img/street-reach.jpg",
+  "https://www.tal83.com/img/ground-spotter-height-safety-tip.jpg"
+ ],
+ "lang": "ru",
+ "voice": "ru-RU-DmitryNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

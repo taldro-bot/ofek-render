@@ -1,0 +1,22 @@
+{
+ "id": "ru-regs09",
+ "title": "Лестница – правильный угол",
+ "lines": [
+  "Как правильно установить приставную лестницу?",
+  "Под углом от 65 до 76 градусов.",
+  "На устойчивом основании, с противоскользящими накладками.",
+  "Не больше одного человека на ступени, до 150 килограммов.",
+  "Обучение работе с лестницами: Офек и Таль, краны."
+ ],
+ "photos": [
+  "assets/cities/haifa-construction-crane-lift.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/crane-signalman-safety-guidelines.jpg",
+  "https://www.tal83.com/img/quick-response-access-solutions-gedera.jpg"
+ ],
+ "lang": "ru",
+ "voice": "ru-RU-DmitryNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

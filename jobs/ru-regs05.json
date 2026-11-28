@@ -1,0 +1,22 @@
+{
+ "id": "ru-regs05",
+ "title": "Всегда ещё один человек внизу",
+ "lines": [
+  "Знаете, что закон говорит о работнике внизу?",
+  "Во время работы на высоте внизу всегда должен быть ещё один взрослый.",
+  "Он держит зрительный контакт с тем, кто наверху.",
+  "Помогает и не подпускает людей к опасной зоне.",
+  "Офек и Таль, краны – работаем по правилам."
+ ],
+ "photos": [
+  "assets/cities/telaviv.png",
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg",
+  "https://www.tal83.com/img/bucket-truck-services-nes-ziona.jpg",
+  "https://www.tal83.com/img/truck-street.jpg"
+ ],
+ "lang": "ru",
+ "voice": "ru-RU-DmitryNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "ru-regs08",
+ "title": "Плоская крыша без ограждения",
+ "lines": [
+  "Работаете на плоской крыше без ограждения?",
+  "Без защитного снаряжения – только дальше двух метров от края.",
+  "Полосу в два метра от края размечают заранее.",
+  "С табличкой: Проход запрещён – опасность падения с высоты.",
+  "Офек и Таль, краны."
+ ],
+ "photos": [
+  "assets/cities/ai2-place-17c10432-ed7e-4995-8375-768621f58f12.jpg",
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg",
+  "https://www.tal83.com/img/working-at-height-course-petah-tikva.jpg",
+  "https://www.tal83.com/img/sign-install.jpg"
+ ],
+ "lang": "ru",
+ "voice": "ru-RU-DmitryNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

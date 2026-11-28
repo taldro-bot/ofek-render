@@ -1,0 +1,22 @@
+{
+ "id": "ru-regs07",
+ "title": "Работа на высоте ночью и в дождь",
+ "lines": [
+  "Работа на высоте ночью, в ветер или дождь?",
+  "Разрешена только по письменным инструкциям по безопасности от исполнителя.",
+  "И нужно хорошее освещение – на площадке, с земли или фонарь на каске.",
+  "Плохая погода? Остановитесь и подумайте дважды.",
+  "Офек и Таль, краны."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-petah-tikva.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/safety-tip-height-training-anchor-point.jpg",
+  "https://www.tal83.com/img/boom-lift-tree-pruning-safety-electrical-lines.jpg"
+ ],
+ "lang": "ru",
+ "voice": "ru-RU-DmitryNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}
