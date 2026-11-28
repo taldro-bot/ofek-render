@@ -555,3 +555,11 @@ si-regs13
 si-regs14
 si-regs15
 si-regs16
+regs09
+regs10
+regs11
+regs12
+regs13
+regs14
+regs15
+regs16
