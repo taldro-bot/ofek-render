@@ -1,0 +1,22 @@
+{
+ "id": "si-regs02",
+ "title": "උස වැඩ කළ හැක්කේ කාටද?",
+ "lines": [
+  "උස වැඩ කිරීමට අවසර ඇත්තේ කාටද?",
+  "වයස 18ට වැඩි වැඩිහිටි සේවකයෙකුට පමණි.",
+  "සහතික ලත් උස වැඩ උපදේශකයෙකුගෙන් පුහුණුව ලැබූ.",
+  "සහ මත්පැන්, මත්ද්‍රව්‍ය හෝ අනතුරුදායක තත්ත්වයක නොසිටින.",
+  "සහතික ලත් පුහුණුව: ඔෆෙක් ඇට් ටාල්, 050 908 1114."
+ ],
+ "photos": [
+  "assets/cities/holon.jpg",
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg",
+  "https://www.tal83.com/img/boom-lift-tree-pruning-safety-electrical-lines.jpg",
+  "https://www.tal83.com/img/crane-signalman-safety-guidelines.jpg"
+ ],
+ "lang": "si",
+ "voice": "si-LK-SameeraNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

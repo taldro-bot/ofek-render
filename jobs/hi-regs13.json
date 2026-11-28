@@ -1,0 +1,22 @@
+{
+ "id": "hi-regs13",
+ "title": "ऊँचाई के काम से पहले उपकरण",
+ "lines": [
+  "ऊँचाई पर काम के लिए क्या पहनना ज़रूरी है?",
+  "फिसलन-रोधी तले वाले सुरक्षा जूते।",
+  "ठुड्डी के पट्टे वाला उचित सुरक्षा हेलमेट।",
+  "और निर्माता के निर्देशों के अनुसार जाँचा गया हार्नेस।",
+  "उपकरण और प्रशिक्षण: ओफ़ेक एट ताल क्रेन्स।"
+ ],
+ "photos": [
+  "assets/cities/in-nahariya-1f44.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/boom-lift-tree-pruning-safety-electrical-lines.jpg",
+  "https://www.tal83.com/img/safety-tip-height-training-anchor-point.jpg"
+ ],
+ "lang": "hi",
+ "voice": "hi-IN-MadhurNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

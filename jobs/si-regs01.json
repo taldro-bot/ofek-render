@@ -1,0 +1,22 @@
+{
+ "id": "si-regs01",
+ "title": "නීතියට අනුව \"උස වැඩ\" යනු කුමක්ද?",
+ "lines": [
+  "නීතියට අනුව උස වැඩ යනු කුමක්ද?",
+  "මීටර දෙකකට වඩා වැටිය හැකි ඕනෑම වැඩක්.",
+  "වැටක් නැතිව වැඩ කිරීම, හෝ වැට උඩින් නැමීමද ඇතුළුව.",
+  "සහ වේදිකාවක්, ඔසවන කූඩයක් හෝ යාන්ත්‍රික පලංචියක් මත කරන ඕනෑම වැඩක්.",
+  "උස වැඩ නීති, 2007. ඔෆෙක් ඇට් ටාල් ක්‍රේන්ස්."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-spider.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/crane-signalman-safety-guidelines.jpg",
+  "https://www.tal83.com/img/ground-spotter-height-safety-tip.jpg"
+ ],
+ "lang": "si",
+ "voice": "si-LK-SameeraNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

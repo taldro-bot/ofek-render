@@ -1,0 +1,22 @@
+{
+ "id": "si-regs04",
+ "title": "කූඩයේ හාර්නස් – අනිවාර්යයි!",
+ "lines": [
+  "ඔසවන කූඩයකින් හෝ වේදිකාවකින් වැඩ කරනවාද?",
+  "සෑම සේවකයෙකුම වැටීම් වළක්වන පද්ධතියකට බැඳිය යුතුයි.",
+  "කූඩය ඇතුළේම ඇති නැංගුරම් ලක්ෂයකට සම්බන්ධ කර.",
+  "පටිය හැකි තරම් කෙටියෙන්, කිසිවෙකු පිටතට නොවැටෙන්න.",
+  "නීතියට අනුව ආරක්ෂාව. ඔෆෙක් ඇට් ටාල් ක්‍රේන්ස්."
+ ],
+ "photos": [
+  "assets/cities/ai3-rosh-haayin.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/basket-crane-rental-price-factors.jpg",
+  "https://www.tal83.com/img/palm-trim.jpg"
+ ],
+ "lang": "si",
+ "voice": "si-LK-SameeraNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

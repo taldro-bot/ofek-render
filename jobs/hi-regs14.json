@@ -1,0 +1,22 @@
+{
+ "id": "hi-regs14",
+ "title": "ऊपर से कुछ न फेंकें!",
+ "lines": [
+  "क्या छत से चीज़ें फेंक सकते हैं?",
+  "नहीं! दो मीटर से ऊपर से फेंकना मना है।",
+  "केवल बंद ढलान से, नीचे घेराबंद जगह के साथ।",
+  "या नियंत्रित तरीके से उतारें, उठाने वाले उपकरण से भी।",
+  "ओफ़ेक एट ताल क्रेन्स।"
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-haifa.jpg",
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg",
+  "https://www.tal83.com/img/palm-trim.jpg",
+  "https://www.tal83.com/img/ground-spotter-height-safety-tip.jpg"
+ ],
+ "lang": "hi",
+ "voice": "hi-IN-MadhurNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

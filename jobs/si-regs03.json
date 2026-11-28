@@ -1,0 +1,22 @@
+{
+ "id": "si-regs03",
+ "title": "පුහුණුව අලුත් කළ යුත්තේ කවදාද?",
+ "lines": [
+  "උස වැඩ පුහුණුව කොපමණ කාලයකට වරක් අලුත් කළ යුතුද?",
+  "අවසරය උපරිම වසර දෙකක් වලංගුයි.",
+  "සේවායෝජකයා සෑම සේවකයෙකු සඳහාම වලංගු අවසරයක් තබා ගත යුතුයි.",
+  "අවසර නැත්නම් – ඉහළට යාම තහනම්.",
+  "කල් ඉකුත් වුණාද? ඔෆෙක් ඇට් ටාල් ක්‍රේන්ස්."
+ ],
+ "photos": [
+  "assets/cities/petahtikva.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/safety-tip-working-at-height-basket-harness.jpg",
+  "https://www.tal83.com/img/bucket-crane-petah-tikva.jpg"
+ ],
+ "lang": "si",
+ "voice": "si-LK-SameeraNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "hi-regs15",
+ "title": "लिफ्ट मशीन की रोज़ जाँच",
+ "lines": [
+  "प्लेटफ़ॉर्म या टोकरी के साथ हर कार्यदिवस से पहले:",
+  "ऑपरेटर टायर, केबल, रेलिंग और बोर्ड जाँचता है।",
+  "नियंत्रण और आपातकालीन बटन जाँचता है।",
+  "और पहुँच का रास्ता और साइट की रुकावटें।",
+  "कुछ असामान्य? चलाएँ नहीं। ओफ़ेक एट ताल क्रेन्स।"
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-rehovot.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/bucket-truck-crane-hadera.jpg"
+ ],
+ "lang": "hi",
+ "voice": "hi-IN-MadhurNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

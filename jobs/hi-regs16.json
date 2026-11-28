@@ -1,0 +1,22 @@
+{
+ "id": "hi-regs16",
+ "title": "कानून के अनुसार प्रशिक्षण विषय",
+ "lines": [
+  "ऊँचाई के काम के प्रशिक्षण में क्या सीखते हैं?",
+  "सुरक्षा उपकरण और प्रणालियाँ, और उनकी जाँच।",
+  "खतरों की पहचान और रोकथाम।",
+  "एंकर पॉइंट, और गिरते समय लगने वाले बल।",
+  "हर क्षेत्र के लिए प्रशिक्षण: ओफ़ेक एट ताल, 050 908 1114।"
+ ],
+ "photos": [
+  "assets/cities/ai3-ashkelon.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/crane-hand-signals-guide.jpg",
+  "https://www.tal83.com/img/boom-lift-rental-yehud.jpg"
+ ],
+ "lang": "hi",
+ "voice": "hi-IN-MadhurNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}
