@@ -1,0 +1,22 @@
+{
+ "id": "hi-regs11",
+ "title": "एंकर पॉइंट – कहाँ?",
+ "lines": [
+  "एंकर पॉइंट कहाँ लगाएँ?",
+  "जितना ऊँचा हो सके, कर्मचारी के पैरों से नीचे नहीं।",
+  "ऐसी जगह जो गिरने का भार सह सके।",
+  "और ऐसी जगह जिससे खतरनाक झूलना न हो।",
+  "ओफ़ेक एट ताल क्रेन्स।"
+ ],
+ "photos": [
+  "assets/cities/jaffa-port.jpg",
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg",
+  "https://www.tal83.com/img/crane-hand-signals-guide.jpg",
+  "https://www.tal83.com/img/street-reach.jpg"
+ ],
+ "lang": "hi",
+ "voice": "hi-IN-MadhurNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

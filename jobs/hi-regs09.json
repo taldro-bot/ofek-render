@@ -1,0 +1,22 @@
+{
+ "id": "hi-regs09",
+ "title": "सीढ़ी – सही कोण",
+ "lines": [
+  "टिकी हुई सीढ़ी सही तरीके से कैसे लगाएँ?",
+  "65 से 76 डिग्री के कोण पर।",
+  "मज़बूत आधार पर, फिसलन-रोधी पैड के साथ।",
+  "एक डंडे पर एक से ज़्यादा व्यक्ति नहीं, 150 किलो तक।",
+  "सीढ़ी प्रशिक्षण: ओफ़ेक एट ताल क्रेन्स।"
+ ],
+ "photos": [
+  "assets/cities/haifa-crane-photo-generation-20e2.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/aerial-platform-rental-nes-ziona.jpg",
+  "https://www.tal83.com/img/street-reach.jpg"
+ ],
+ "lang": "hi",
+ "voice": "hi-IN-MadhurNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

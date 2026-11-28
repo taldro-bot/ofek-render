@@ -1,0 +1,22 @@
+{
+ "id": "hi-regs10",
+ "title": "सीढ़ी पर 3 पकड़ बिंदु",
+ "lines": [
+  "कानून के अनुसार सीढ़ी पर कैसे चढ़ें?",
+  "चेहरा सीढ़ी की ओर, दोनों हाथ खाली।",
+  "हमेशा तीन पकड़ बिंदु।",
+  "दो मीटर से लंबी सीढ़ी पर – सबसे ऊपर के डंडे तक नहीं।",
+  "ओफ़ेक एट ताल क्रेन्स – ऊँचाई पर सुरक्षा।"
+ ],
+ "photos": [
+  "assets/cities/rishon.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/quick-response-access-solutions-gedera.jpg",
+  "https://www.tal83.com/img/bucket-crane-petah-tikva.jpg"
+ ],
+ "lang": "hi",
+ "voice": "hi-IN-MadhurNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

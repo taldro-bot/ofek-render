@@ -1,0 +1,22 @@
+{
+ "id": "hi-regs08",
+ "title": "रेलिंग के बिना सपाट छत",
+ "lines": [
+  "रेलिंग के बिना सपाट छत पर काम?",
+  "सुरक्षा उपकरण के बिना – केवल किनारे से दो मीटर से ज़्यादा दूर।",
+  "किनारे से दो मीटर की पट्टी पहले से चिह्नित की जाती है।",
+  "बोर्ड के साथ: रास्ता बंद – ऊँचाई से गिरने का खतरा।",
+  "ओफ़ेक एट ताल क्रेन्स।"
+ ],
+ "photos": [
+  "assets/cities/ai3-holon-museum.jpg",
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg",
+  "https://www.tal83.com/img/safety-tip-working-at-height-basket-harness.jpg",
+  "https://www.tal83.com/img/hero-boom.jpg"
+ ],
+ "lang": "hi",
+ "voice": "hi-IN-MadhurNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

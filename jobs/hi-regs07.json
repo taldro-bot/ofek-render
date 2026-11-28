@@ -1,0 +1,22 @@
+{
+ "id": "hi-regs07",
+ "title": "रात और बारिश में ऊँचाई का काम",
+ "lines": [
+  "रात, हवा या बारिश में ऊँचाई पर काम?",
+  "केवल ठेकेदार के लिखित सुरक्षा निर्देशों के अनुसार।",
+  "और अच्छी रोशनी ज़रूरी – प्लेटफ़ॉर्म पर, ज़मीन से, या हेलमेट लैंप।",
+  "खराब मौसम? रुकें और दो बार सोचें।",
+  "ओफ़ेक एट ताल क्रेन्स।"
+ ],
+ "photos": [
+  "assets/cities/jaffa-port.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/aerial-platform-rental-nes-ziona.jpg",
+  "https://www.tal83.com/img/safety-tip-working-at-height-basket-harness.jpg"
+ ],
+ "lang": "hi",
+ "voice": "hi-IN-MadhurNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

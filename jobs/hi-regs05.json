@@ -1,0 +1,22 @@
+{
+ "id": "hi-regs05",
+ "title": "नीचे हमेशा एक और व्यक्ति",
+ "lines": [
+  "नीचे वाले कर्मचारी के बारे में कानून क्या कहता है?",
+  "ऊँचाई पर काम के समय ज़मीन पर हमेशा एक और वयस्क चाहिए।",
+  "वह ऊपर वाले से आँखों का संपर्क रखता है।",
+  "मदद करता है और लोगों को खतरे वाली जगह से दूर रखता है।",
+  "ओफ़ेक एट ताल क्रेन्स – नियमों के अनुसार काम।"
+ ],
+ "photos": [
+  "assets/cities/tal-bneibrak-night.jpg",
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg",
+  "https://www.tal83.com/img/ground-spotter-height-safety-tip.jpg",
+  "https://www.tal83.com/img/risk-assessment-safety-tip-height-work.jpg"
+ ],
+ "lang": "hi",
+ "voice": "hi-IN-MadhurNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

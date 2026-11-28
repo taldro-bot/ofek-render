@@ -1,0 +1,22 @@
+{
+ "id": "hi-regs12",
+ "title": "गिरे? जल्दी बचाएँ",
+ "lines": [
+  "हार्नेस ने गिरना रोका, फिर क्या?",
+  "कानून कहता है कर्मचारी को जल्दी बचाएँ, स्थायी नुकसान से पहले।",
+  "खुद बचाव, ज़मीन पर दूसरा कर्मचारी, या मौके पर बचाव उपकरण।",
+  "और जिस उपकरण ने गिरना रोका – वह जाँच के लिए उपयोग से बाहर।",
+  "ओफ़ेक एट ताल क्रेन्स।"
+ ],
+ "photos": [
+  "assets/cities/tlv-neve-tzedek.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/crane-basket-safety-tip-leveling-slopes.jpg"
+ ],
+ "lang": "hi",
+ "voice": "hi-IN-MadhurNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}
