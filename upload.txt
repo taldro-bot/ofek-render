@@ -475,3 +475,11 @@ ru-regs09
 ru-regs10
 ru-regs11
 ru-regs12
+en-regs05
+en-regs06
+en-regs07
+en-regs08
+en-regs09
+en-regs10
+en-regs11
+en-regs12

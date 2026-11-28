@@ -1,0 +1,19 @@
+1
+00:00:00,600 --> 00:00:03,678
+How far do you keep from power lines?
+
+2
+00:00:03,778 --> 00:00:08,704
+At least 3.25 meters from lines up to 33 kilovolts.
+
+3
+00:00:08,804 --> 00:00:12,578
+And at least 5 meters from higher-voltage lines.
+
+4
+00:00:12,678 --> 00:00:18,732
+Need to get closer? Only after disconnection or protective barriers.
+
+5
+00:00:18,832 --> 00:00:24,190
+Electrical safety at height. Ofek et Tal Cranes.
