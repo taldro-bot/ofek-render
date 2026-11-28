@@ -1,0 +1,22 @@
+{
+ "id": "hi-regs03",
+ "title": "प्रशिक्षण कब नवीनीकरण करें?",
+ "lines": [
+  "ऊँचाई के काम का प्रशिक्षण कितने समय में नवीनीकरण करें?",
+  "अनुमति अधिकतम दो साल तक वैध है।",
+  "नियोक्ता के पास हर कर्मचारी की वैध अनुमति होनी चाहिए।",
+  "अनुमति नहीं – ऊपर जाना मना।",
+  "समय खत्म? ओफ़ेक एट ताल क्रेन्स।"
+ ],
+ "photos": [
+  "assets/cities/batyam.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/hero-boom.jpg",
+  "https://www.tal83.com/img/crane-basket-safety-tip-leveling-slopes.jpg"
+ ],
+ "lang": "hi",
+ "voice": "hi-IN-MadhurNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "fr-regs16",
+ "title": "Les thèmes de la formation",
+ "lines": [
+  "Qu’apprend-on en formation travail en hauteur ?",
+  "L’équipement et les systèmes de sécurité, et leur contrôle.",
+  "Identifier les risques et les prévenir.",
+  "Les points d’ancrage, et les forces en jeu lors d’une chute.",
+  "Formations pour tous les métiers : Ofek et Tal, 050-9081114."
+ ],
+ "photos": [
+  "assets/cities/tal-ta-alley-wave.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/safety-tip-height-training-never-stand-under-load.jpg",
+  "https://www.tal83.com/img/working-at-height-course-petah-tikva.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "hi-regs01",
+ "title": "कानून के अनुसार \"ऊँचाई पर काम\" क्या है?",
+ "lines": [
+  "कानून के अनुसार ऊँचाई पर काम क्या है?",
+  "कोई भी काम जहाँ दो मीटर से ज़्यादा गिर सकते हैं।",
+  "रेलिंग के बिना काम, या रेलिंग के ऊपर झुकना भी।",
+  "और प्लेटफ़ॉर्म, उठाने वाली टोकरी या मशीनी मचान से हर काम।",
+  "ऊँचाई पर काम के नियम, 2007। ओफ़ेक एट ताल क्रेन्स।"
+ ],
+ "photos": [
+  "assets/cities/ramatgan.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/risk-assessment-safety-tip-height-work.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg"
+ ],
+ "lang": "hi",
+ "voice": "hi-IN-MadhurNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

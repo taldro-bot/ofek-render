@@ -1,0 +1,22 @@
+{
+ "id": "fr-regs15",
+ "title": "Contrôle quotidien de l’engin",
+ "lines": [
+  "Avant chaque journée avec une plateforme ou une nacelle :",
+  "L’opérateur vérifie pneus, câbles, garde-corps et panneaux.",
+  "Il vérifie les commandes et les boutons d’arrêt d’urgence.",
+  "Ainsi que l’accès et les obstacles sur le terrain.",
+  "Quelque chose d’anormal ? On n’utilise pas. Ofek et Tal Grues."
+ ],
+ "photos": [
+  "assets/cities/ai2-place-17c10432-ed7e-4995-8375-768621f58f12.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/aerial-lift-rental-shoham.jpg",
+  "https://www.tal83.com/img/manof-sal-guide-and-ordering.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

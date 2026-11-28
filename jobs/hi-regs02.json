@@ -1,0 +1,22 @@
+{
+ "id": "hi-regs02",
+ "title": "ऊँचाई पर कौन काम कर सकता है?",
+ "lines": [
+  "ऊँचाई पर काम करने की अनुमति किसे है?",
+  "केवल 18 साल से ऊपर के वयस्क कर्मचारी को।",
+  "जिसने प्रमाणित प्रशिक्षक से प्रशिक्षण लिया हो।",
+  "और जो शराब, नशे या खतरनाक हालत में न हो।",
+  "प्रमाणित प्रशिक्षण: ओफ़ेक एट ताल, 050 908 1114।"
+ ],
+ "photos": [
+  "assets/cities/ai2-place-4d95cd8d-23bd-4ed6-8d5b-e6e0f84e0eef.jpg",
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg",
+  "https://www.tal83.com/img/aerial-lift-rental-shoham.jpg",
+  "https://www.tal83.com/img/sign-install.jpg"
+ ],
+ "lang": "hi",
+ "voice": "hi-IN-MadhurNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

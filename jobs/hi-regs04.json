@@ -1,0 +1,22 @@
+{
+ "id": "hi-regs04",
+ "title": "टोकरी में हार्नेस – ज़रूरी!",
+ "lines": [
+  "उठाने वाली टोकरी या प्लेटफ़ॉर्म से काम कर रहे हैं?",
+  "हर कर्मचारी गिरने से रोकने वाली प्रणाली से बंधा होना चाहिए।",
+  "टोकरी के अंदर के एंकर पॉइंट से जुड़ा।",
+  "पट्टा जितना छोटा हो सके, ताकि कोई बाहर न गिरे।",
+  "कानून के अनुसार सुरक्षा। ओफ़ेक एट ताल क्रेन्स।"
+ ],
+ "photos": [
+  "assets/cities/ai2-place-77151ba3-1c8b-46eb-8e27-0c1b3e3c3504.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/working-at-height-course-petah-tikva.jpg",
+  "https://www.tal83.com/img/boom-towers.jpg"
+ ],
+ "lang": "hi",
+ "voice": "hi-IN-MadhurNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "fr-regs13",
+ "title": "L’équipement avant de monter",
+ "lines": [
+  "Que faut-il porter pour travailler en hauteur ?",
+  "Des chaussures de sécurité à semelle antidérapante.",
+  "Un casque de protection adapté, avec jugulaire.",
+  "Et un harnais contrôlé selon les instructions du fabricant.",
+  "Équipement et formation : Ofek et Tal Grues."
+ ],
+ "photos": [
+  "assets/cities/ai2-place-9dd035b3-7e69-458e-8a95-e2fb972b66b3.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-tip-ground-inspection-before-setup.jpg",
+  "https://www.tal83.com/img/hero-boom.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

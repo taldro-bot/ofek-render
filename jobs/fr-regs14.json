@@ -1,0 +1,22 @@
+{
+ "id": "fr-regs14",
+ "title": "On ne jette rien d’en haut !",
+ "lines": [
+  "Peut-on jeter des objets du toit ?",
+  "Non ! Au-dessus de deux mètres – interdit de jeter.",
+  "Seulement par une goulotte fermée avec une zone clôturée en bas.",
+  "Ou une descente contrôlée, aussi avec un engin de levage.",
+  "Ofek et Tal Grues."
+ ],
+ "photos": [
+  "assets/cities/tal-ta-tayelet-night.jpg",
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg",
+  "https://www.tal83.com/img/aerial-platform-rental-nes-ziona.jpg",
+  "https://www.tal83.com/img/bucket-crane-petah-tikva.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}
