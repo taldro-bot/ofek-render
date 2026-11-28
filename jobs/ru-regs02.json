@@ -1,0 +1,22 @@
+{
+ "id": "ru-regs02",
+ "title": "Кому можно работать на высоте?",
+ "lines": [
+  "Кому разрешено работать на высоте?",
+  "Только взрослому работнику старше 18 лет.",
+  "Который прошёл инструктаж у сертифицированного инструктора по работе на высоте.",
+  "И не находится под действием алкоголя, наркотиков или в опасном для себя состоянии.",
+  "Сертифицированное обучение: Офек и Таль, 050-9081114."
+ ],
+ "photos": [
+  "assets/cities/ai3-holon-museum.jpg",
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg",
+  "https://www.tal83.com/img/bucket-truck-services-nes-ziona.jpg",
+  "https://www.tal83.com/img/tree-lift-ramat-aviv-idan.jpg"
+ ],
+ "lang": "ru",
+ "voice": "ru-RU-DmitryNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "en-regs14",
+ "title": "Don't throw from above!",
+ "lines": [
+  "May you throw things off the roof?",
+  "No! Above two meters – throwing is forbidden.",
+  "Only through a closed chute with a fenced area below.",
+  "Or a controlled lowering, also with lifting equipment.",
+  "Ofek et Tal Cranes."
+ ],
+ "photos": [
+  "assets/cities/haifa-port-crane-operation-scene-6604.jpg",
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg",
+  "https://www.tal83.com/img/boom-lift-tree-pruning-safety-electrical-lines.jpg",
+  "https://www.tal83.com/img/street-reach.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

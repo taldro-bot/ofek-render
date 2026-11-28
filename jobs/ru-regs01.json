@@ -1,0 +1,22 @@
+{
+ "id": "ru-regs01",
+ "title": "Что такое «работа на высоте» по закону?",
+ "lines": [
+  "Что такое работа на высоте по закону?",
+  "Любая работа, где можно упасть более чем с двух метров.",
+  "В том числе работа без ограждения или с наклоном через ограждение.",
+  "И любая работа с платформы, подъёмной люльки или механизированных лесов.",
+  "Правила работы на высоте, 2007. Офек и Таль, краны."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-tel-aviv.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/palm-trim.jpg",
+  "https://www.tal83.com/img/boom-towers.jpg"
+ ],
+ "lang": "ru",
+ "voice": "ru-RU-DmitryNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

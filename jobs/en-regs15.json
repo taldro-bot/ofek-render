@@ -1,0 +1,22 @@
+{
+ "id": "en-regs15",
+ "title": "Daily check of a lifting machine",
+ "lines": [
+  "Before every work day with a platform or lifting basket:",
+  "The operator checks tires, cables, rails and signs.",
+  "Checks the controls and the emergency buttons.",
+  "And the access route and obstacles on site.",
+  "Anything unusual? Do not operate. Ofek et Tal Cranes."
+ ],
+ "photos": [
+  "assets/cities/acre-port.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/bucket-truck-crane-hadera.jpg",
+  "https://www.tal83.com/img/bucket-truck-services-nes-ziona.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

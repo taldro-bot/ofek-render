@@ -1,0 +1,22 @@
+{
+ "id": "en-regs13",
+ "title": "Gear before work at height",
+ "lines": [
+  "What must you wear for work at height?",
+  "Safety shoes with an anti-slip sole.",
+  "A suitable safety helmet, with a chin strap.",
+  "And a harness inspected according to the manufacturer's instructions.",
+  "Gear and training: Ofek et Tal Cranes."
+ ],
+ "photos": [
+  "assets/cities/jaffa-clock.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/safety-tip-working-at-height-basket-harness.jpg",
+  "https://www.tal83.com/img/tree-lift-ramat-aviv-idan.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}
