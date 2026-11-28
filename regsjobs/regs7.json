@@ -1,0 +1,25 @@
+{
+ "id": "regs7",
+ "title": "תקנות עבודה בגובה – מה חובה לדעת",
+ "lines": [
+  "תקנות הבטיחות בעבודה, עבודה בגובה, משנת 2007.",
+  "בשנת 2006, כארבעים אחוז מהתאונות הקטלניות היו נפילות מגובה.",
+  "עובד בגובה חייב הדרכה ממדריך עבודה בגובה מוסמך, ואישור בתוקף.",
+  "אסור לעבוד בגובה בלי ציוד מגן אישי מתאים.",
+  "משטח עבודה שאפשר ליפול ממנו יותר משני מטרים – חייב גידור.",
+  "במה מתרוממת וסל להרמת אדם – רק אחרי בדיקה יסודית של בודק מוסמך.",
+  "מ-16 באוקטובר 2026 נכנס לתוקף תיקון לתקנות. ודאו שההדרכה שלכם מעודכנת."
+ ],
+ "photos": [
+  "assets/cities/tal-jlm-night4.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs",
+ "maxlines": 8
+}

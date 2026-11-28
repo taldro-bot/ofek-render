@@ -1,0 +1,25 @@
+{
+ "id": "hi-regs7",
+ "title": "ऊँचाई पर काम के नियम – ज़रूरी बातें",
+ "lines": [
+  "इज़राइल में ऊँचाई पर काम के सुरक्षा नियम, वर्ष 2007।",
+  "2006 में लगभग चालीस प्रतिशत घातक दुर्घटनाएँ ऊँचाई से गिरने से हुईं।",
+  "ऊँचाई पर काम करने वाले को प्रमाणित प्रशिक्षक से प्रशिक्षण और वैध अनुमति चाहिए।",
+  "सही व्यक्तिगत सुरक्षा उपकरण के बिना ऊँचाई पर काम करना मना है।",
+  "जिस कार्य सतह से दो मीटर से ज़्यादा गिर सकते हैं, उस पर घेराबंदी ज़रूरी है।",
+  "लिफ्ट प्लेटफ़ॉर्म और व्यक्ति उठाने की टोकरी – केवल प्रमाणित निरीक्षक की पूरी जाँच के बाद।",
+  "16 अक्टूबर 2026 से नियमों में संशोधन लागू है। अपना प्रशिक्षण अपडेट रखें।"
+ ],
+ "photos": [
+  "assets/cities/tal-jlm-night4.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg"
+ ],
+ "lang": "hi",
+ "voice": "hi-IN-MadhurNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs",
+ "maxlines": 8
+}

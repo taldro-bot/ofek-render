@@ -1,0 +1,25 @@
+{
+ "id": "si-regs7",
+ "title": "උස වැඩ නීති – දැනගත යුතු දේ",
+ "lines": [
+  "ඊශ්‍රායලයේ උස වැඩ ආරක්ෂක නීති, 2007.",
+  "2006 දී මාරක අනතුරුවලින් සියයට හතළිහක් පමණ උසින් වැටීම් විය.",
+  "උස වැඩ කරන්නාට සහතික ලත් උපදේශකයෙකුගෙන් පුහුණුව සහ වලංගු අවසරයක් අවශ්‍යයි.",
+  "සුදුසු පුද්ගලික ආරක්ෂක උපකරණ නොමැතිව උස වැඩ කිරීම තහනම්.",
+  "මීටර දෙකකට වඩා වැටිය හැකි වැඩ මතුපිටක් වැටකින් ආවරණය කළ යුතුයි.",
+  "ඔසවන වේදිකා සහ මිනිසුන් ඔසවන කූඩ – සහතික ලත් පරීක්ෂකයෙකුගේ පූර්ණ පරීක්ෂාවෙන් පසුව පමණි.",
+  "2026 ඔක්තෝබර් 16 සිට නීති සංශෝධනයක් ක්‍රියාත්මකයි. ඔබේ පුහුණුව යාවත්කාලීන කරන්න."
+ ],
+ "photos": [
+  "assets/cities/tal-jlm-night4.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg"
+ ],
+ "lang": "si",
+ "voice": "si-LK-SameeraNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs",
+ "maxlines": 8
+}

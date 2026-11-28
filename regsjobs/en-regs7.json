@@ -1,0 +1,25 @@
+{
+ "id": "en-regs7",
+ "title": "Work at Height Regulations – what you must know",
+ "lines": [
+  "Israel's Work Safety Regulations, Work at Height, from 2007.",
+  "In 2006, about forty percent of fatal accidents were falls from height.",
+  "A worker at height needs training from a certified work-at-height instructor and a valid approval.",
+  "Never work at height without suitable personal protective equipment.",
+  "A work surface with a fall of more than two meters must be fenced.",
+  "Elevating platforms and personnel baskets – only after a thorough examination by a certified inspector.",
+  "An amendment to the regulations has been in force since October 16, 2026. Make sure your training is up to date."
+ ],
+ "photos": [
+  "assets/cities/tal-jlm-night4.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs",
+ "maxlines": 8
+}
