@@ -1,0 +1,22 @@
+{
+ "id": "ru-regs13",
+ "title": "Снаряжение для работы на высоте",
+ "lines": [
+  "Что обязательно надеть для работы на высоте?",
+  "Защитную обувь с противоскользящей подошвой.",
+  "Подходящую защитную каску с подбородочным ремнём.",
+  "И страховочную привязь, проверенную по инструкции производителя.",
+  "Снаряжение и обучение: Офек и Таль, краны."
+ ],
+ "photos": [
+  "assets/cities/at-mamilla-mall-d446.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-tip-ground-inspection-before-setup.jpg",
+  "https://www.tal83.com/img/crane-basket-safety-tip-leveling-slopes.jpg"
+ ],
+ "lang": "ru",
+ "voice": "ru-RU-DmitryNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

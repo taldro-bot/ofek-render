@@ -1,0 +1,22 @@
+{
+ "id": "fr-regs02",
+ "title": "Qui peut travailler en hauteur ?",
+ "lines": [
+  "Qui a le droit de travailler en hauteur ?",
+  "Seulement un travailleur adulte, de plus de 18 ans.",
+  "Formé par un instructeur agréé de travail en hauteur.",
+  "Et qui n’est pas sous l’effet de l’alcool, de drogues, ou dans un état dangereux.",
+  "Formation agréée : Ofek et Tal, 050-9081114."
+ ],
+ "photos": [
+  "assets/cities/tal-jlm-night2.jpg",
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg",
+  "https://www.tal83.com/img/bucket-truck-services-nes-ziona.jpg",
+  "https://www.tal83.com/img/aerial-platform-rental-nes-ziona.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

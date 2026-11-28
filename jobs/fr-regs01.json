@@ -1,0 +1,22 @@
+{
+ "id": "fr-regs01",
+ "title": "Qu’est-ce que le « travail en hauteur » selon la loi ?",
+ "lines": [
+  "Qu’est-ce que le travail en hauteur selon la loi ?",
+  "Tout travail où l’on peut tomber de plus de deux mètres.",
+  "Y compris sans garde-corps, ou en se penchant par-dessus.",
+  "Et tout travail depuis une plateforme, une nacelle ou un échafaudage motorisé.",
+  "Règlement du travail en hauteur, 2007. Ofek et Tal Grues."
+ ],
+ "photos": [
+  "assets/cities/jlm-mahane-yehuda.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/risk-assessment-safety-tip-height-work.jpg",
+  "https://www.tal83.com/img/hero-boom.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

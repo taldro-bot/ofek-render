@@ -1,0 +1,22 @@
+{
+ "id": "ru-regs15",
+ "title": "Ежедневная проверка подъёмника",
+ "lines": [
+  "Перед каждым рабочим днём с платформой или люлькой:",
+  "Оператор проверяет шины, тросы, ограждения и таблички.",
+  "Проверяет органы управления и аварийные кнопки.",
+  "А также подъезд и препятствия на площадке.",
+  "Что-то необычное? Не включать. Офек и Таль, краны."
+ ],
+ "photos": [
+  "assets/cities/herzliya.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/working-at-height-course-petah-tikva.jpg",
+  "https://www.tal83.com/img/crane-hand-signals-guide.jpg"
+ ],
+ "lang": "ru",
+ "voice": "ru-RU-DmitryNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

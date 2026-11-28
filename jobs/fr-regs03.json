@@ -1,0 +1,22 @@
+{
+ "id": "fr-regs03",
+ "title": "Tous les combien renouveler la formation ?",
+ "lines": [
+  "Tous les combien renouveler la formation travail en hauteur ?",
+  "L’autorisation est valable deux ans au maximum.",
+  "L’employeur doit détenir une autorisation valide pour chaque travailleur.",
+  "Sans autorisation – on ne monte pas.",
+  "Expirée ? Ofek et Tal Grues."
+ ],
+ "photos": [
+  "assets/cities/ai2-place-c7230998-61b3-4a08-93f6-37ed9f986034.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/sign-install.jpg",
+  "https://www.tal83.com/img/ground-spotter-height-safety-tip.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

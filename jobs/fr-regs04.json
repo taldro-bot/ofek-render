@@ -1,0 +1,22 @@
+{
+ "id": "fr-regs04",
+ "title": "Harnais dans la nacelle – obligatoire !",
+ "lines": [
+  "Vous travaillez depuis une nacelle ou une plateforme élévatrice ?",
+  "Chaque travailleur doit être attaché à un système antichute.",
+  "Relié à un point d’ancrage à l’intérieur de la nacelle.",
+  "Avec une longe la plus courte possible, pour ne pas tomber dehors.",
+  "La sécurité selon la loi. Ofek et Tal Grues."
+ ],
+ "photos": [
+  "assets/cities/acre-port.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/risk-assessment-safety-tip-height-work.jpg",
+  "https://www.tal83.com/img/crane-basket-safety-tip-power-lines.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

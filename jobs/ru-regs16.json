@@ -1,0 +1,22 @@
+{
+ "id": "ru-regs16",
+ "title": "Темы обучения по закону",
+ "lines": [
+  "Что изучают на курсе работы на высоте?",
+  "Снаряжение и системы защиты, проверку снаряжения.",
+  "Выявление рисков и их предотвращение.",
+  "Точки крепления и силы, действующие при падении.",
+  "Обучение для всех сфер: Офек и Таль, 050-9081114."
+ ],
+ "photos": [
+  "assets/cities/at-jaffa-gate-a3eb.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/aerial-work-platforms-tree-trimming-field-story.jpg",
+  "https://www.tal83.com/img/bucket-crane-rental-yehud.jpg"
+ ],
+ "lang": "ru",
+ "voice": "ru-RU-DmitryNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}
