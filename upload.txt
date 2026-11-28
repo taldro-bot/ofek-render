@@ -579,3 +579,11 @@ si-regs09
 si-regs10
 si-regs11
 si-regs12
+ar-regs01
+ar-regs02
+ar-regs03
+ar-regs04
+ar-regs05
+ar-regs06
+ar-regs07
+ar-regs08
