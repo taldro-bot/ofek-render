@@ -1,0 +1,19 @@
+1
+00:00:00,600 --> 00:00:04,542
+Vous travaillez depuis une nacelle ou une plateforme élévatrice ?
+
+2
+00:00:04,642 --> 00:00:08,632
+Chaque travailleur doit être attaché à un système antichute.
+
+3
+00:00:08,732 --> 00:00:12,386
+Relié à un point d’ancrage à l’intérieur de la nacelle.
+
+4
+00:00:12,486 --> 00:00:16,860
+Avec une longe la plus courte possible, pour ne pas tomber dehors.
+
+5
+00:00:16,960 --> 00:00:21,502
+La sécurité selon la loi. Ofek et Tal Grues.

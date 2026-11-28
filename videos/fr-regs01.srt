@@ -1,0 +1,19 @@
+1
+00:00:00,600 --> 00:00:03,630
+Qu’est-ce que le travail en hauteur selon la loi ?
+
+2
+00:00:03,730 --> 00:00:07,024
+Tout travail où l’on peut tomber de plus de deux mètres.
+
+3
+00:00:07,124 --> 00:00:11,162
+Y compris sans garde-corps, ou en se penchant par-dessus.
+
+4
+00:00:11,262 --> 00:00:16,356
+Et tout travail depuis une plateforme, une nacelle ou un échafaudage motorisé.
+
+5
+00:00:16,456 --> 00:00:22,030
+Règlement du travail en hauteur, 2007. Ofek et Tal Grues.

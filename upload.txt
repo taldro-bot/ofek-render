@@ -491,3 +491,11 @@ ru-regs01
 ru-regs02
 ru-regs03
 ru-regs04
+fr-regs01
+fr-regs02
+fr-regs03
+fr-regs04
+ru-regs13
+ru-regs14
+ru-regs15
+ru-regs16
