@@ -1,0 +1,21 @@
+{
+ "id": "ar-regs05",
+ "title": "خطوط الكهرباء – ابتعد!",
+ "lines": [
+  "قبل الصعود، افحص خطوط الكهرباء حولك.",
+  "حافظ على مسافة آمنة: على الأقل ثلاثة أمتار وربع من الخطوط حتى ثلاثة وثلاثين كيلو فولت، وخمسة أمتار من الخطوط الأعلى.",
+  "إذا كان هناك شك – توقف واتصل بشركة الكهرباء.",
+  "الكهرباء لا تعطي فرصة ثانية."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-jerusalem.jpg",
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg",
+  "https://www.tal83.com/img/safety-tip-working-at-height-basket-harness.jpg",
+  "https://www.tal83.com/img/bucket-truck-services-nes-ziona.jpg"
+ ],
+ "lang": "ar",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

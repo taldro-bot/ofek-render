@@ -1,0 +1,21 @@
+{
+ "id": "ar-regs02",
+ "title": "من يُسمح له بالعمل في المرتفعات؟",
+ "lines": [
+  "العامل يجب أن يكون عمره ثمانية عشر عاماً على الأقل.",
+  "ويجب أن يجتاز تدريباً معترفاً به.",
+  "التصريح صالح لمدة سنتين، وبعدها تدريب تجديد.",
+  "احفظ شهادتك معك في موقع العمل."
+ ],
+ "photos": [
+  "assets/cities/in-haifa-hadar-1fae.jpg",
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg",
+  "https://www.tal83.com/img/sign-install.jpg",
+  "https://www.tal83.com/img/bucket-truck-services-nes-ziona.jpg"
+ ],
+ "lang": "ar",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

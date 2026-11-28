@@ -1,0 +1,21 @@
+{
+ "id": "ar-regs01",
+ "title": "متى يُعتبر العمل عملاً في المرتفعات؟",
+ "lines": [
+  "كل عمل على ارتفاع أكثر من مترين يُعتبر عملاً في المرتفعات.",
+  "حسب أنظمة السلامة في إسرائيل، يحتاج إلى تدريب وتصريح.",
+  "لا تصعد قبل أن تحصل على التدريب.",
+  "أوفيك وطال للرافعات – تدريب عمل في المرتفعات."
+ ],
+ "photos": [
+  "assets/cities/kfarsaba.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/crane-basket-safety-tip-leveling-slopes.jpg",
+  "https://www.tal83.com/img/aerial-work-platforms-tree-trimming-field-story.jpg"
+ ],
+ "lang": "ar",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

@@ -1,0 +1,21 @@
+{
+ "id": "ar-regs06",
+ "title": "الليل والمطر والرياح",
+ "lines": [
+  "في الرياح القوية أو المطر الشديد – لا نعمل في المرتفعات.",
+  "في الليل نعمل فقط مع إضاءة كافية.",
+  "الطقس جزء من خطة العمل.",
+  "العمل الآمن يبدأ بقرار صحيح."
+ ],
+ "photos": [
+  "assets/cities/haifa-construction-crane-lift.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/boom-lift-rental-yehud.jpg",
+  "https://www.tal83.com/img/basket-crane-rental-price-factors.jpg"
+ ],
+ "lang": "ar",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

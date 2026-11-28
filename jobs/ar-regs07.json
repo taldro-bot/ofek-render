@@ -1,0 +1,21 @@
+{
+ "id": "ar-regs07",
+ "title": "السطح المستوي بلا حاجز",
+ "lines": [
+  "سطح بلا درابزين خطير جداً.",
+  "استخدم حاجزاً مؤقتاً أو حزاماً مع نقطة تثبيت.",
+  "لا تقترب من الحافة بدون حماية.",
+  "أوفيك وطال للرافعات."
+ ],
+ "photos": [
+  "assets/cities/ai2-place-d3569a70-1a6f-42b8-b678-7007be4758b8.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/working-at-height-course-petah-tikva.jpg",
+  "https://www.tal83.com/img/palm-trim.jpg"
+ ],
+ "lang": "ar",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}
