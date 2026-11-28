@@ -1,0 +1,22 @@
+{
+ "id": "am-regs13",
+ "title": "ከከፍታ ሥራ በፊት መሣሪያ",
+ "lines": [
+  "ለከፍታ ሥራ ምን መልበስ ግዴታ ነው?",
+  "የማያንሸራትት ሶል ያለው የደህንነት ጫማ።",
+  "የአገጭ ማሰሪያ ያለው ተስማሚ የደህንነት ቁር።",
+  "እና በአምራቹ መመሪያ መሠረት የተፈተሸ ሐርነስ።",
+  "መሣሪያና ስልጠና: ኦፌክ ኤት ታል ክሬንስ።"
+ ],
+ "photos": [
+  "assets/cities/ai3-bnei-brak-rabbi-akiva.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/bucket-truck-services-nes-ziona.jpg",
+  "https://www.tal83.com/img/bucket-truck-crane-hadera.jpg"
+ ],
+ "lang": "am",
+ "voice": "am-ET-AmehaNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "am-regs15",
+ "title": "የማንሻ ማሽን ዕለታዊ ፍተሻ",
+ "lines": [
+  "ከመድረክ ወይም ቅርጫት ጋር ከእያንዳንዱ የሥራ ቀን በፊት:",
+  "ኦፕሬተሩ ጎማዎችን፣ ገመዶችን፣ መከለያዎችንና ምልክቶችን ይፈትሻል።",
+  "የመቆጣጠሪያ ሥርዓቶችንና የአደጋ ጊዜ ቁልፎችን ይፈትሻል።",
+  "እንዲሁም የመግቢያ መንገዱንና በቦታው ያሉ እንቅፋቶችን።",
+  "ያልተለመደ ነገር አለ? አያንቀሳቅሱ። ኦፌክ ኤት ታል ክሬንስ።"
+ ],
+ "photos": [
+  "assets/cities/ai2-place-77151ba3-1c8b-46eb-8e27-0c1b3e3c3504.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/bucket-crane-petah-tikva.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg"
+ ],
+ "lang": "am",
+ "voice": "am-ET-AmehaNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

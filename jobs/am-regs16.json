@@ -1,0 +1,22 @@
+{
+ "id": "am-regs16",
+ "title": "በሕግ የስልጠና ርዕሶች",
+ "lines": [
+  "በከፍታ ሥራ ስልጠና ምን ይማራሉ?",
+  "የደህንነት መሣሪያዎችና ሥርዓቶች፣ እና የመሣሪያ ፍተሻ።",
+  "አደጋዎችን መለየትና መከላከል።",
+  "መያዣ ነጥቦች፣ እና በመውደቅ ጊዜ የሚሠሩ ኃይሎች።",
+  "ለሁሉም ዘርፎች ስልጠና: ኦፌክ ኤት ታል፣ 050 908 1114።"
+ ],
+ "photos": [
+  "assets/cities/at-jaffa-gate-a3eb.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/manof-sal-guide-and-ordering.jpg",
+  "https://www.tal83.com/img/aerial-work-platforms-tree-trimming-field-story.jpg"
+ ],
+ "lang": "am",
+ "voice": "am-ET-AmehaNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

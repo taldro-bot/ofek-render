@@ -1,0 +1,22 @@
+{
+ "id": "am-regs14",
+ "title": "ከላይ አትወርውሩ!",
+ "lines": [
+  "ከጣሪያ ዕቃ መወርወር ይፈቀዳል?",
+  "አይፈቀድም! ከሁለት ሜትር በላይ መወርወር የተከለከለ ነው።",
+  "ከታች የታጠረ ቦታ ባለው በተዘጋ ቦይ ብቻ።",
+  "ወይም በቁጥጥር ማውረድ፣ በማንሻ መሣሪያም ጭምር።",
+  "ኦፌክ ኤት ታል ክሬንስ።"
+ ],
+ "photos": [
+  "assets/cities/ashkelon.jpg",
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg",
+  "https://www.tal83.com/img/aerial-platform-rental-nes-ziona.jpg",
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg"
+ ],
+ "lang": "am",
+ "voice": "am-ET-AmehaNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}
