@@ -499,3 +499,11 @@ ru-regs13
 ru-regs14
 ru-regs15
 ru-regs16
+fr-regs05
+fr-regs06
+fr-regs07
+fr-regs08
+fr-regs09
+fr-regs10
+fr-regs11
+fr-regs12

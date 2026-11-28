@@ -1,0 +1,19 @@
+1
+00:00:00,600 --> 00:00:03,774
+Quelle distance garder des lignes électriques ?
+
+2
+00:00:03,874 --> 00:00:08,344
+Au moins 3,25 mètres des lignes jusqu’à 33 kilovolts.
+
+3
+00:00:08,444 --> 00:00:11,786
+Et au moins 5 mètres des lignes de plus haute tension.
+
+4
+00:00:11,886 --> 00:00:17,076
+Besoin d’approcher ? Seulement après coupure ou écrans de protection.
+
+5
+00:00:17,176 --> 00:00:21,958
+Sécurité électrique en hauteur. Ofek et Tal Grues.

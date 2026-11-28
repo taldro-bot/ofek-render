@@ -1,0 +1,19 @@
+1
+00:00:00,600 --> 00:00:04,134
+Que se passe-t-il après qu’un harnais a arrêté une chute ?
+
+2
+00:00:04,234 --> 00:00:09,328
+La loi exige de secourir le travailleur vite, avant un dommage irréversible.
+
+3
+00:00:09,428 --> 00:00:15,410
+Par auto-sauvetage, un autre travailleur au sol, ou du matériel de secours sur place.
+
+4
+00:00:15,510 --> 00:00:19,548
+Et l’équipement qui a arrêté une chute est retiré pour contrôle.
+
+5
+00:00:19,648 --> 00:00:21,766
+Ofek et Tal Grues.
