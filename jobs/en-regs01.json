@@ -1,0 +1,22 @@
+{
+ "id": "en-regs01",
+ "title": "What is \"work at height\" by law?",
+ "lines": [
+  "What is work at height by law?",
+  "Any work where you can fall more than two meters.",
+  "Including work without a guardrail, or leaning over a guardrail.",
+  "And any work from a platform, a lifting basket or a powered scaffold.",
+  "Work at Height Regulations, 2007. Ofek et Tal Cranes."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-eilat.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/boom-lift-tree-pruning-safety-electrical-lines.jpg",
+  "https://www.tal83.com/img/bucket-crane-petah-tikva.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

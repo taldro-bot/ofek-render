@@ -1,0 +1,22 @@
+{
+ "id": "en-regs03",
+ "title": "How often to renew height training?",
+ "lines": [
+  "How often must work-at-height training be renewed?",
+  "The approval is valid for two years at most.",
+  "The employer must hold a valid approval for every worker.",
+  "No approval – no going up.",
+  "Expired? Ofek et Tal Cranes."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-modiin.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/basket-crane-rental-price-factors.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-tip-ground-inspection-before-setup.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

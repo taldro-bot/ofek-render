@@ -1,0 +1,21 @@
+{
+ "id": "ar-regs11",
+ "title": "لا ترمِ شيئاً من الأعلى",
+ "lines": [
+  "ممنوع رمي الأدوات أو المواد من المرتفعات.",
+  "استعمل حبلاً أو دلواً أو الرافعة لإنزال الأغراض.",
+  "أغلق المنطقة تحت العمل.",
+  "أوفيك وطال للرافعات."
+ ],
+ "photos": [
+  "assets/cities/ai2-place-77151ba3-1c8b-46eb-8e27-0c1b3e3c3504.jpg",
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg",
+  "https://www.tal83.com/img/tree-lift-ramat-aviv-idan.jpg",
+  "https://www.tal83.com/img/quick-response-access-solutions-gedera.jpg"
+ ],
+ "lang": "ar",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

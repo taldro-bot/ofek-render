@@ -1,0 +1,22 @@
+{
+ "id": "en-regs02",
+ "title": "Who may work at height?",
+ "lines": [
+  "Who may work at height?",
+  "Only an adult worker, over 18.",
+  "Who was trained by a certified work-at-height instructor.",
+  "And who is not under the influence of alcohol, drugs, or in a condition that endangers him.",
+  "Certified training: Ofek et Tal, 050-9081114."
+ ],
+ "photos": [
+  "assets/cities/jlm-mahane-yehuda.jpg",
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg",
+  "https://www.tal83.com/img/palm-trim.jpg",
+  "https://www.tal83.com/img/crane-basket-safety-tip-leveling-slopes.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

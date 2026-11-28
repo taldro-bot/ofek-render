@@ -1,0 +1,22 @@
+{
+ "id": "en-regs04",
+ "title": "Harness in a lifting basket – a must!",
+ "lines": [
+  "Working from a lifting basket or an elevating platform?",
+  "Every worker must be harnessed to a fall-protection system.",
+  "Connected to an anchor point inside the basket itself.",
+  "With the lanyard as short as possible, so nobody falls out.",
+  "Safety by the law. Ofek et Tal Cranes."
+ ],
+ "photos": [
+  "assets/cities/tal-ta-alley-wave.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/working-at-height-course-petah-tikva.jpg",
+  "https://www.tal83.com/img/boom-lift-tree-pruning-safety-electrical-lines.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

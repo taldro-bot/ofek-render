@@ -1,0 +1,21 @@
+{
+ "id": "ar-regs10",
+ "title": "معدات الحماية الشخصية",
+ "lines": [
+  "خوذة مع حزام ذقن، حزام كامل، وحذاء عمل.",
+  "افحص المعدات قبل كل استعمال.",
+  "معدات تالفة – لا تستعملها.",
+  "السلامة ليست خياراً."
+ ],
+ "photos": [
+  "assets/cities/ai2-place-7b5c05e0-9f8f-4e2d-b29c-75a12206cf0b.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/crane-hand-signals-guide.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg"
+ ],
+ "lang": "ar",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}
