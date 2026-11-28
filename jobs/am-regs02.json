@@ -1,0 +1,22 @@
+{
+ "id": "am-regs02",
+ "title": "በከፍታ ላይ ማን መሥራት ይችላል?",
+ "lines": [
+  "በከፍታ ላይ እንዲሠራ የተፈቀደለት ማን ነው?",
+  "ከ18 ዓመት በላይ የሆነ አዋቂ ሠራተኛ ብቻ።",
+  "ከተረጋገጠ የከፍታ ሥራ አሰልጣኝ ስልጠና የወሰደ።",
+  "እና በአልኮል፣ በዕፅ ወይም በአደገኛ ሁኔታ ውስጥ ያልሆነ።",
+  "የተረጋገጠ ስልጠና: ኦፌክ ኤት ታል፣ 050 908 1114።"
+ ],
+ "photos": [
+  "assets/cities/ashdod.jpg",
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/crane-hand-signals-guide.jpg"
+ ],
+ "lang": "am",
+ "voice": "am-ET-AmehaNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

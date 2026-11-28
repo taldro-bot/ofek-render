@@ -1,0 +1,22 @@
+{
+ "id": "am-regs01",
+ "title": "በሕግ \"በከፍታ ላይ ሥራ\" ምንድን ነው?",
+ "lines": [
+  "በሕግ በከፍታ ላይ ሥራ ምንድን ነው?",
+  "ከሁለት ሜትር በላይ መውደቅ የሚቻልበት ማንኛውም ሥራ።",
+  "ያለ መከለያ መሥራትን ወይም ከመከለያው በላይ ማጎንበስንም ይጨምራል።",
+  "እንዲሁም ከመድረክ፣ ከማንሻ ቅርጫት ወይም ከሜካኒካል ስካፎልድ የሚሠራ ሥራ ሁሉ።",
+  "በከፍታ ላይ የሥራ ደንቦች፣ 2007። ኦፌክ ኤት ታል ክሬንስ።"
+ ],
+ "photos": [
+  "assets/cities/in-nachlaot-jerusalem-6d9f.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/aerial-platform-rental-nes-ziona.jpg",
+  "https://www.tal83.com/img/boom-towers.jpg"
+ ],
+ "lang": "am",
+ "voice": "am-ET-AmehaNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "si-regs14",
+ "title": "ඉහළින් විසි කරන්න එපා!",
+ "lines": [
+  "වහලයෙන් දේවල් විසි කළ හැකිද?",
+  "නැත! මීටර දෙකකට වඩා උසින් විසි කිරීම තහනම්.",
+  "පහළ වැට ගැසූ ප්‍රදේශයක් සහිත වසා ඇති නාලිකාවකින් පමණි.",
+  "හෝ පාලිත ලෙස පහළට, ඔසවන උපකරණ සමඟද.",
+  "ඔෆෙක් ඇට් ටාල් ක්‍රේන්ස්."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-kfar-saba.jpg",
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg",
+  "https://www.tal83.com/img/safety-tip-height-training-anchor-point.jpg",
+  "https://www.tal83.com/img/basket-crane-rental-price-factors.jpg"
+ ],
+ "lang": "si",
+ "voice": "si-LK-SameeraNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

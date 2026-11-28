@@ -1,0 +1,22 @@
+{
+ "id": "si-regs13",
+ "title": "උස වැඩට පෙර උපකරණ",
+ "lines": [
+  "උස වැඩ සඳහා ඇඳිය යුත්තේ මොනවාද?",
+  "ලිස්සීම වළක්වන අඩිය සහිත ආරක්ෂක සපත්තු.",
+  "නිකට පටිය සහිත සුදුසු ආරක්ෂක හිස්වැස්මක්.",
+  "සහ නිෂ්පාදකයාගේ උපදෙස් අනුව පරීක්ෂා කළ හාර්නස් එකක්.",
+  "උපකරණ සහ පුහුණුව: ඔෆෙක් ඇට් ටාල් ක්‍රේන්ස්."
+ ],
+ "photos": [
+  "assets/cities/jerusalem.png",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/boom-lift-rental-yehud.jpg",
+  "https://www.tal83.com/img/ground-spotter-height-safety-tip.jpg"
+ ],
+ "lang": "si",
+ "voice": "si-LK-SameeraNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

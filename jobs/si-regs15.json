@@ -1,0 +1,22 @@
+{
+ "id": "si-regs15",
+ "title": "ඔසවන යන්ත්‍රයේ දෛනික පරීක්ෂාව",
+ "lines": [
+  "වේදිකාවක් හෝ කූඩයක් සමඟ සෑම වැඩ දිනකටම පෙර:",
+  "ක්‍රියාකරු ටයර්, කේබල්, වැට සහ පුවරු පරීක්ෂා කරයි.",
+  "පාලන උපකරණ සහ හදිසි බොත්තම් පරීක්ෂා කරයි.",
+  "ප්‍රවේශ මාර්ගය සහ ස්ථානයේ බාධකද.",
+  "අසාමාන්‍ය දෙයක්ද? ක්‍රියාත්මක නොකරන්න. ඔෆෙක් ඇට් ටාල් ක්‍රේන්ස්."
+ ],
+ "photos": [
+  "assets/cities/in-nahariya-1f44.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/crane-basket-safety-tip-power-lines.jpg",
+  "https://www.tal83.com/img/working-at-height-course-petah-tikva.jpg"
+ ],
+ "lang": "si",
+ "voice": "si-LK-SameeraNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

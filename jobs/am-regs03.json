@@ -1,0 +1,22 @@
+{
+ "id": "am-regs03",
+ "title": "ስልጠናን መቼ ማደስ?",
+ "lines": [
+  "የከፍታ ሥራ ስልጠና በምን ያህል ጊዜ መታደስ አለበት?",
+  "ፈቃዱ ቢበዛ ለሁለት ዓመት ያገለግላል።",
+  "አሠሪው ለእያንዳንዱ ሠራተኛ የሚሰራ ፈቃድ መያዝ አለበት።",
+  "ፈቃድ ከሌለ – ወደ ላይ መውጣት የለም።",
+  "ጊዜው አልፏል? ኦፌክ ኤት ታል ክሬንስ።"
+ ],
+ "photos": [
+  "assets/cities/ai2-place-4d95cd8d-23bd-4ed6-8d5b-e6e0f84e0eef.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/ground-spotter-height-safety-tip.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg"
+ ],
+ "lang": "am",
+ "voice": "am-ET-AmehaNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}

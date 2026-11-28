@@ -1,0 +1,22 @@
+{
+ "id": "si-regs16",
+ "title": "නීතියට අනුව පුහුණු මාතෘකා",
+ "lines": [
+  "උස වැඩ පුහුණුවේදී ඉගෙන ගන්නේ මොනවාද?",
+  "ආරක්ෂක උපකරණ සහ පද්ධති, සහ ඒවා පරීක්ෂා කිරීම.",
+  "අවදානම් හඳුනා ගැනීම සහ වැළැක්වීම.",
+  "නැංගුරම් ලක්ෂ, සහ වැටීමේදී ක්‍රියා කරන බල.",
+  "සෑම ක්ෂේත්‍රයකටම පුහුණුව: ඔෆෙක් ඇට් ටාල්, 050 908 1114."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-petah-tikva.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/boom-lift-rental-yehud.jpg",
+  "https://www.tal83.com/img/street-reach.jpg"
+ ],
+ "lang": "si",
+ "voice": "si-LK-SameeraNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "regs"
+}
