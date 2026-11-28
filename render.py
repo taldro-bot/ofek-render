@@ -142,7 +142,7 @@ HOOKS = {
 SUBY = 1380
 # 28.11 Tal: spoken phone at the end ("טל – מחכה לשיחה או הודעה"), male voice = Tal (never Hila)
 OUTRO = {
-    'he': ('אופק את טל מנופים. חברה לעבודות גובה, שירותי מנוף, ומדריך לעבודה בגובה. טלפון: אֶפֶס חָמֵשׁ אֶפֶס, תֵּשַׁע אֶפֶס שְׁמוֹנֶה, אַחַת אַחַת אַחַת אַרְבַּע. מחכה לשיחה או הודעה!', 'he-IL-AvriNeural'),   # 28.11 Tal's exact words
+    'he': ('אופק את טל מנופים. חברה לעבודות גובה, שירותי מנוף, ומדריך לעבודה בגובה. טלפון: אֶפֶס, חָמֵשׁ, אֶפֶס. ... תֵּשַׁע, אֶפֶס, שְׁמוֹנֶה. ... אַחַת, אַחַת, אַחַת, אַרְבַּע. מחכה לשיחה או הודעה!', 'he-IL-AvriNeural'),   # 28.11 Tal's exact words
     'ar': ('اتصلوا بطال: 050 908 1114. بانتظار مكالمتكم أو رسالتكم!', 'ar-SA-HamedNeural'),
     'ru': ('Звоните Талю: 050 908 11 14. Жду звонка или сообщения!', 'ru-RU-DmitryNeural'),
     'en': ('Call Tal: zero five zero, nine zero eight, one one one four. Waiting for your call or message!', 'en-US-GuyNeural'),
@@ -287,7 +287,7 @@ def main(job_path):
     if not job.get('nooutro'):
         ot, ov = OUTRO.get(job.get('lang', 'he'), OUTRO['he'])
         od_ = os.path.join(tmp, 'outro'); os.makedirs(od_, exist_ok=True)
-        o = tts([ot], ov, od_, '+5%')
+        o = tts([ot], ov, od_, '-8%')   # 28.11 Tal: slower, the number must be clear
         if o and o[0][0]:
             outro = o[0][0]; END = max(END, o[0][1] + 0.8)
     total = body + END
