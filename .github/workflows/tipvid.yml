@@ -1,6 +1,6 @@
 name: tip-videos
 on:
-  schedule: [{ cron: '41 3 * * 0-5' }]   # 05:41 Israel, not on Shabbat (29.11: photos match the text + rotate)
+  schedule: [{ cron: '41 3 * * 0-5' }]   # 05:41 Israel, not on Shabbat (29.11: photos tagged by content + rotate)
   workflow_dispatch:
   push:
     paths: ['.github/workflows/tipvid.yml']

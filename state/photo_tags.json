@@ -1,0 +1,80 @@
+{
+ "fire": [
+  "fire-extinguisher-inspector-petah-tikva",
+  "property-appraisal-safety-tip-harness-inspection",
+  "safety-tip-height-training-never-stand-under-load",
+  "working-at-height-safety-equipment-checklist"
+ ],
+ "harness": [
+  "ziud-1",
+  "ziud-2",
+  "ziud-3",
+  "teken-eropi-sini-american-ratma"
+ ],
+ "anchor": [
+  "ground-spotter-height-safety-tip",
+  "risk-assessment-safety-tip-height-work",
+  "working-at-height-certificate-validity-check",
+  "sulam-ogen"
+ ],
+ "ladder": [
+  "ladder-course",
+  "sulam-1",
+  "sulam-2",
+  "sulam-3",
+  "sulam-4",
+  "sulam-avoda",
+  "sulam-en131"
+ ],
+ "platform": [
+  "aerial-lift-rental-shoham",
+  "aerial-work-platforms-tree-trimming-field-story",
+  "bucket-truck-services-nes-ziona",
+  "aerial-platform-rental-nes-ziona",
+  "boom-lift-rental-yehud",
+  "aerial-work-platform-rental-petah-tikva",
+  "bucket-crane-petah-tikva",
+  "cherry-picker-crane-rental-guide",
+  "manof-sal-guide-and-ordering",
+  "ai-basket-sign"
+ ],
+ "crane": [
+  "ai-jib-telaviv",
+  "basket-crane-rental-price-factors",
+  "boom-towers",
+  "hero-boom",
+  "quick-response-access-solutions-gedera",
+  "sign-install",
+  "sugei-ai-hiab",
+  "truck-street",
+  "crane-hand-signals-guide",
+  "crane-signalman-safety-guidelines",
+  "street-reach"
+ ],
+ "course": [
+  "teuda-mevaker-matafim",
+  "teken-eropi-sini-american-ratma",
+  "working-at-height-course-petah-tikva",
+  "ladder-course"
+ ],
+ "tree": [
+  "palm-trim",
+  "boom-lift-tree-pruning-safety-electrical-lines"
+ ],
+ "power": [
+  "bucket-crane-petah-tikva",
+  "street-reach",
+  "cherry-picker-crane-rental-guide"
+ ],
+ "ground": [
+  "basket-crane-rental-price-factors",
+  "crane-hand-signals-guide",
+  "crane-signalman-safety-guidelines",
+  "aerial-work-platform-rental-petah-tikva"
+ ],
+ "signal": [
+  "crane-hand-signals-guide",
+  "crane-signalman-safety-guidelines",
+  "cherry-picker-crane-rental-guide"
+ ]
+}

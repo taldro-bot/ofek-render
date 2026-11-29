@@ -25,18 +25,17 @@ def split(t):
 POOL = [x.strip() for x in open('state/photo_pool.txt') if x.strip()]
 try: USED = json.load(open('state/tip_photos.json'))
 except Exception: USED = {}
-KW = [(r'סולם|סולמות', r'sulam|ladder'), (r'רתמ|חגור|בולם|נפילה', r'harness|ratma|ziud|anchor|equipment'), (r'עיגון|עוגן', r'anchor|ogen|harness'),
-      (r'מטף|מטפים|כיבוי|אש|שריפ', r'fire-extinguisher|matafim'), (r'חשמל|מתח|כבל', r'power-lines|electrical'),
-      (r'סל|במה|במת|פלטפורמ', r'basket|aerial|bucket|cherry|manof-sal|boom-lift'), (r'מנוף|מנופ|הרמה|עומס|מטען|הנפה', r'crane|boom|hiab|load|jib|truck'),
-      (r'קסד|ציוד|נעל|כפפ', r'ziud|equipment|checklist'), (r'הדרכ|אישור|הסמכ|תעוד|קורס', r'course|certificate|teuda'),
-      (r'עץ|עצים|גיזום|דקל', r'tree|palm'), (r'שלט', r'sign'), (r'איתות|סימני יד|אתת|מכוון', r'hand-signals|signalman|spotter'),
-      (r'קרקע|שיפוע|פילוס|שטח|יציב', r'ground|leveling|slopes'), (r'סיכון|סכנה|תכנון', r'risk-assessment|street')]
+TAGS = json.load(open('state/photo_tags.json', encoding='utf-8'))   # 29.11: tagged by looking at each photo (file names lie)
+KW = [(r'סולם|סולמות', 'ladder'), (r'רתמ|חגור|בולם|נפילה|ציוד|קסד|נעל|כפפ', 'harness'), (r'עיגון|עוגן|טבעת', 'anchor'),
+      (r'מטף|מטפים|כיבוי|אש|שריפ|מתז|גלגלון', 'fire'), (r'חשמל|מתח|כבל', 'power'), (r'סל|במה|במת|פלטפורמ|מספרי', 'platform'),
+      (r'מנוף|מנופ|הרמה|עומס|מטען|הנפה|תמיכ|רגלי', 'crane'), (r'הדרכ|אישור|הסמכ|תעוד|קורס|מדריך', 'course'), (r'עץ|עצים|גיזום|דקל', 'tree'),
+      (r'איתות|סימני יד|אתת|מכוון|משגיח', 'signal'), (r'קרקע|שיפוע|פילוס|שטח|יציב|משטח', 'ground')]
 import re
 def pick(text, seed):
     m = []
     for he, en in KW:
-        if re.search(he, text): m += [p for p in POOL if re.search(en, p) and p not in m]
-    cand = m if len(m) >= 2 else m + [p for p in POOL if p not in m and not p.startswith('ai-city')]
+        if re.search(he, text): m += [p for p in TAGS[en] if p not in m]
+    cand = m if len(m) >= 2 else m + [p for p in TAGS['crane'] + TAGS['platform'] if p not in m]
     cand.sort(key=lambda p: (USED.get(p, 0), random.Random(seed + p).random()))
     out = cand[:2]
     for p in out: USED[p] = USED.get(p, 0) + 1
