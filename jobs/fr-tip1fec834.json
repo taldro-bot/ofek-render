@@ -1,0 +1,21 @@
+{
+ "id": "fr-tip1fec834",
+ "title": "Inspection des gicleurs et des tuyaux d'incendie",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Inspection des gicleurs et des tuyaux d'incendie",
+  "Nous effectuons des inspections périodiques du dévidoir de tuyau d'incendie",
+  "des armoires à matériel et des gicleurs pour nous assurer qu'ils sont en bon état et prêts à fonctionner à tout moment.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/ground-spotter-height-safety-tip.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}

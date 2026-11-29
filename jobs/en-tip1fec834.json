@@ -1,0 +1,21 @@
+{
+ "id": "en-tip1fec834",
+ "title": "Sprinkler and fire hose inspection",
+ "lines": [
+  "Daily work-at-height tip: Sprinkler and fire hose inspection",
+  "We perform periodic inspections of the fire hose reel",
+  "equipment cabinets, and sprinklers to ensure that they are in good condition and ready to operate at all times.",
+  "Ofek et Tal Cranes – work at height training."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/ground-spotter-height-safety-tip.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Daily work-at-height tip",
+ "maxlines": 8
+}
