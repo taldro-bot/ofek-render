@@ -1,0 +1,23 @@
+name: publish-approved-regs
+on:
+  push:
+    paths: ['.github/workflows/pubregs.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  pub:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { path: main }
+      - uses: actions/checkout@v4
+        with: { ref: out, path: out }
+      - run: |
+          # 29.11 Tal approved: ladders video (Hebrew + 7 languages) -> new ids, so nothing already queued is overwritten
+          cd out; git config user.name "ofek-bot"; git config user.email "bot@tal83.com"
+          cp ../main/media/regs/regs02.mp4 videos/sulam.mp4
+          for l in en ar ru fr hi si am; do cp ../main/media/regs/$l-regs02.mp4 videos/$l-sulam.mp4; done
+          for id in sulam en-sulam ar-sulam ru-sulam fr-sulam hi-sulam si-sulam am-sulam; do grep -qx "$id" upload.txt || echo "$id" >> upload.txt; done
+          git add videos upload.txt; git commit -qm "approved: ladders regulations video, 8 languages"
+          for i in 1 2 3 4 5; do git push -q origin out && break; git pull -q --rebase origin out; sleep 5; done
