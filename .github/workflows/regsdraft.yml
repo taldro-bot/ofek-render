@@ -13,7 +13,7 @@ jobs:
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core >/dev/null && pip install -q edge-tts
       - run: |
           L=$(cat regsjobs/only.txt 2>/dev/null || ls regsjobs/regs*.json); for j in $L; do python3 fetch_photos.py "$j" < /dev/null && { python3 render.py "$j.local" < /dev/null || python3 render.py "$j.local" < /dev/null || echo "FAILED $j"; }; done
-          mkdir -p media/regs && cp out/regs*.mp4 media/regs/ && for f in out/regs*.mp4; do cp $f media/regs/sample-$(basename $f); done && ls -la media/regs
+          mkdir -p media/regs && cp out/*regs*.mp4 media/regs/ && ls -la media/regs
       - run: |
           git config user.name ofek-bot && git config user.email bot@users.noreply.github.com
           git add media/regs && git commit -qm "regs Hebrew calm – waiting for Tal's OK" && git pull -q --rebase && git push -q

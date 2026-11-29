@@ -1,1 +1,7 @@
-regsjobs/regs02.json
+regsjobs/en-regs02.json
+regsjobs/ru-regs02.json
+regsjobs/fr-regs02.json
+regsjobs/ar-regs02.json
+regsjobs/hi-regs02.json
+regsjobs/si-regs02.json
+regsjobs/am-regs02.json

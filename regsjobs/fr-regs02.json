@@ -1,0 +1,40 @@
+{
+ "id": "fr-regs02",
+ "title": "Règlement du travail en hauteur : les échelles – tout ce qu’il faut savoir",
+ "lines": [
+  "Règlement du travail en hauteur : les échelles – tout ce qu’il faut savoir.",
+  "L’échelle doit être conforme à la norme israélienne 1847.",
+  "On vérifie l’échelle avant et après chaque utilisation.",
+  "Et un contrôle complet – au moins une fois par an.",
+  "L’échelle est tombée ou a été transportée en véhicule ? On vérifie fissures et déformations.",
+  "On la pose sur un sol ferme, avec des patins antidérapants.",
+  "Pas de patins ? Quelqu’un tient l’échelle.",
+  "On attache le haut au point d’appui, partout où c’est possible.",
+  "Angle de pose : entre 65 et 75 degrés.",
+  "Échelle dans une entrée ou un passage ? Barrières et panneaux d’avertissement.",
+  "On nettoie les semelles, et on ne monte jamais avec des chaussures mouillées.",
+  "On monte et on descend face à l’échelle, toujours trois points d’appui.",
+  "Le poids du corps au centre – entre les deux montants.",
+  "Pas plus d’une personne par échelon, jusqu’à 150 kilos.",
+  "Sur une échelle de plus de deux mètres – on ne monte pas au dernier échelon.",
+  "Ofek et Tal Grues – formation échelles et travail en hauteur."
+ ],
+ "photos": [
+  "assets/cities/rehovot.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/safety-tip-height-training-never-stand-under-load.jpg",
+  "https://www.tal83.com/img/crane-hand-signals-guide.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "regs",
+ "calm": true,
+ "hook": "Règlement du travail en hauteur ",
+ "maxlines": 20,
+ "bgs": [
+  "assets/regs/sulam-avoda.jpg",
+  "assets/regs/sulam-ogen.jpg"
+ ]
+}

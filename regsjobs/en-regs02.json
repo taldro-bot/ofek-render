@@ -1,0 +1,40 @@
+{
+ "id": "en-regs02",
+ "title": "Work at Height Regulations: ladders – everything you must know",
+ "lines": [
+  "Work at Height Regulations: ladders – everything you must know.",
+  "A ladder must meet the Israeli Standard 1847.",
+  "Check the ladder before and after every use.",
+  "And a full inspection – at least once a year.",
+  "Ladder fell or was carried in a vehicle? Check for cracks and bends.",
+  "Place it on solid ground, with anti-slip feet.",
+  "No anti-slip feet? Someone holds the ladder.",
+  "Tie the top to the support point, wherever possible.",
+  "Set-up angle: between 65 and 75 degrees.",
+  "Ladder in an entrance or passage? Put up barriers and warning signs.",
+  "Clean your shoe soles, and never climb with wet shoes.",
+  "Climb up and down facing the ladder, always three points of contact.",
+  "Body weight in the center – between the two side rails.",
+  "No more than one person per rung, up to 150 kilos.",
+  "On a ladder longer than two meters – never climb to the top rung.",
+  "Ofek et Tal Cranes – ladder and work-at-height training."
+ ],
+ "photos": [
+  "assets/cities/rehovot.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/safety-tip-height-training-never-stand-under-load.jpg",
+  "https://www.tal83.com/img/crane-hand-signals-guide.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "regs",
+ "calm": true,
+ "hook": "Work at Height Regulations",
+ "maxlines": 20,
+ "bgs": [
+  "assets/regs/sulam-avoda.jpg",
+  "assets/regs/sulam-ogen.jpg"
+ ]
+}
