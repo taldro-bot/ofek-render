@@ -1,5 +1,8 @@
 name: regs-draft
-on: { workflow_dispatch: }
+on:
+  workflow_dispatch:
+  push:
+    paths: ['regsjobs/regs*.json', '.github/workflows/regsdraft.yml']
 permissions: { contents: write }
 jobs:
   render:
