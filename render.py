@@ -104,7 +104,7 @@ HL = '&H00F0FF&'  # TikTok yellow (BGR)
 TXT = {
     'he': {'font': 'Heebo', 'voice': 'he-IL-HilaNeural', 'brand': 'אופק את טל מנופים',
            'kick': 'סרטון נוסף מבית אופק את טל מנופים', 'q': 'צריכים מנוף סל? אנחנו כאן בשבילכם',
-           's': 'חייגו או שלחו וואטסאפ עכשיו'},
+           's': 'התקשרו עכשיו – טל מחכה לשיחה!'},
     'ar': {'font': 'Noto Sans Arabic', 'voice': 'ar-JO-SanaNeural', 'brand': 'أوفيك إت طال للرافعات',
            'kick': 'فيديو جديد من أوفيك إت طال للرافعات', 'q': 'تحتاجون رافعة سلة؟ نحن هنا من أجلكم',
            's': 'اتصلوا أو أرسلوا واتساب الآن'},
@@ -144,7 +144,7 @@ HOOKS = {
 SUBY = 1380
 # 28.11 Tal: spoken phone at the end ("טל – מחכה לשיחה או הודעה"), male voice = Tal (never Hila)
 OUTRO = {
-    'he': ('אופק את טל מנופים. חברה לעבודות גובה, שירותי מנוף, ומדריך לעבודה בגובה. טלפון: אֶפֶס, חָמֵשׁ, אֶפֶס. ... תֵּשַׁע, אֶפֶס, שְׁמוֹנֶה. ... אַחַת, אַחַת, אַחַת, אַרְבַּע. מחכה לשיחה או הודעה!', 'he-IL-AvriNeural'),   # 28.11 Tal's exact words
+    'he': ('אופק את טל מנופים. חברה לעבודות גובה, שירותי מנוף, ומדריך לעבודה בגובה. טלפון: אֶפֶס, חָמֵשׁ, אֶפֶס. ... תֵּשַׁע, אֶפֶס, שְׁמוֹנֶה. ... אַחַת, אַחַת, אַחַת, אַרְבַּע. טַל מְחַכֶּה לְשִׂיחָה אוֹ הוֹדָעָה!', 'he-IL-AvriNeural'),   # 28.11 Tal's exact words
     'ar': ('اتصلوا بطال: 050 908 1114. بانتظار مكالمتكم أو رسالتكم!', 'ar-SA-HamedNeural'),
     'ru': ('Звоните Талю: 050 908 11 14. Жду звонка или сообщения!', 'ru-RU-DmitryNeural'),
     'en': ('Call Tal: zero five zero, nine zero eight, one one one four. Waiting for your call or message!', 'en-US-GuyNeural'),
@@ -246,10 +246,10 @@ Style: S,%(F)s,58,&H00303030,&H00FFFFFF,&H00FFFFFF,&H00000000,1,0,0,0,100,100,0,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.00,0:00:10.00,Q,,0,0,0,,{\\move(540,1020,540,960,0,350)\\fad(300,0)}%s%s%s
-Dialogue: 0,0:00:00.40,0:00:10.00,P,,0,0,0,,{\\fnHeebo\\pos(540,1180)\\fscx40\\fscy40\\t(0,300,\\fscx108\\fscy108)\\t(300,450,\\fscx100\\fscy100)\\t(1300,1600,\\fscx106\\fscy106)\\t(1600,1900,\\fscx100\\fscy100)\\t(2500,2800,\\fscx106\\fscy106)\\t(2800,3100,\\fscx100\\fscy100)}%s
-Dialogue: 0,0:00:00.90,0:00:10.00,S,,0,0,0,,{\\pos(540,1370)\\fad(400,0)}%s%s%s
-Dialogue: 0,0:00:01.30,0:00:10.00,S,,0,0,0,,{\\pos(540,1460)\\fad(400,0)\\c&HB05A12&\\fnHeebo}%s
+Dialogue: 0,0:00:00.00,0:01:30.00,Q,,0,0,0,,{\\move(540,1020,540,960,0,350)\\fad(300,0)}%s%s%s
+Dialogue: 0,0:00:00.40,0:01:30.00,P,,0,0,0,,{\\fnHeebo\\pos(540,1180)\\fscx40\\fscy40\\t(0,300,\\fscx108\\fscy108)\\t(300,450,\\fscx100\\fscy100)\\t(1300,1600,\\fscx106\\fscy106)\\t(1600,1900,\\fscx100\\fscy100)\\t(2500,2800,\\fscx106\\fscy106)\\t(2800,3100,\\fscx100\\fscy100)}%s
+Dialogue: 0,0:00:00.90,0:01:30.00,S,,0,0,0,,{\\pos(540,1370)\\fad(400,0)}%s%s%s
+Dialogue: 0,0:00:01.30,0:01:30.00,S,,0,0,0,,{\\pos(540,1460)\\fad(400,0)\\c&HB05A12&\\fnHeebo}%s
 """.replace('%(F)s', L['font']) % (W, H, R, L['q'], R, PHONE, R, L['s'], R, SITE))
     run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'lavfi', '-i', 'color=white:s=%dx%d:r=%d' % (W, H, FPS), '-i', LOGO,
          '-filter_complex', "[1:v]scale=%d:-2[lg];[0:v][lg]overlay=(W-w)/2:280,ass=%s:fontsdir=%s,fade=t=in:st=0:d=0.3,format=yuv420p[v]"
@@ -280,7 +280,10 @@ def main(job_path):
             t += d
         body = 0.6 + D + 0.5
     else:
-        voice = tts(lines, job.get('voice') or L['voice'], tmp, job.get('rate', '+12%'))
+        say = (job.get('say') or [])[:len(lines)]   # 29.11 Tal: niqqud/spelled-out text for the voice only; subtitles stay plain
+        voice = tts(say if len(say) == len(lines) else lines, job.get('voice') or L['voice'], tmp, job.get('rate', '+12%'))
+        if len(say) == len(lines):
+            voice = [(p_, d_, w_ if len(say[i].split()) == len(lines[i].split()) else word_times(lines[i], d_, [])) for i, (p_, d_, w_) in enumerate(voice)]
         times, t = [], 0.6
         for _, d, _w in voice:
             times.append((t, t + d - 0.1)); t += d
