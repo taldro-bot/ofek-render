@@ -9,13 +9,17 @@
   "ziud-1",
   "ziud-2",
   "ziud-3",
-  "teken-eropi-sini-american-ratma"
+  "teken-eropi-sini-american-ratma",
+  "t-harness-hook",
+  "t-basket-night",
+  "t-boom-ac-herzliya"
  ],
  "anchor": [
   "ground-spotter-height-safety-tip",
   "risk-assessment-safety-tip-height-work",
   "working-at-height-certificate-validity-check",
-  "sulam-ogen"
+  "sulam-ogen",
+  "t-harness-hook"
  ],
  "ladder": [
   "ladder-course",
@@ -36,7 +40,11 @@
   "bucket-crane-petah-tikva",
   "cherry-picker-crane-rental-guide",
   "manof-sal-guide-and-ordering",
-  "ai-basket-sign"
+  "ai-basket-sign",
+  "t-boom-ac-haifa",
+  "t-boom-ac-herzliya",
+  "t-boom-ac-rehovot",
+  "t-basket-night"
  ],
  "crane": [
   "ai-jib-telaviv",
@@ -49,7 +57,13 @@
   "truck-street",
   "crane-hand-signals-guide",
   "crane-signalman-safety-guidelines",
-  "street-reach"
+  "street-reach",
+  "t-crane-jaffa-gate",
+  "t-crane-bricks-beersheba",
+  "t-crane-rothschild",
+  "t-crane-jlm-street",
+  "t-crane-tlv",
+  "t-crane-port"
  ],
  "course": [
   "teuda-mevaker-matafim",
@@ -70,11 +84,14 @@
   "basket-crane-rental-price-factors",
   "crane-hand-signals-guide",
   "crane-signalman-safety-guidelines",
-  "aerial-work-platform-rental-petah-tikva"
+  "aerial-work-platform-rental-petah-tikva",
+  "t-crane-jaffa-gate",
+  "t-crane-bricks-beersheba"
  ],
  "signal": [
   "crane-hand-signals-guide",
   "crane-signalman-safety-guidelines",
-  "cherry-picker-crane-rental-guide"
+  "cherry-picker-crane-rental-guide",
+  "t-crane-rothschild"
  ]
 }
