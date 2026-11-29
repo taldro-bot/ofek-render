@@ -1,0 +1,24 @@
+{
+ "id": "r261129085",
+ "title": "הדרכת עבודה בגובה לעובדים זרים",
+ "lines": [
+  "יש לכם עובדים זרים? גם הם חייבים הדרכת עבודה בגובה.",
+  "לפי תקנות משרד העבודה – הדרכה רשמית ותעודה.",
+  "תאוריה ותרגול: רתמה, סולמות, גגות, במות הרמה ופיגומים.",
+  "ההדרכה מותאמת לעובדים שלא דוברים עברית.",
+  "לתיאום הדרכה: אופק את טל, 050-9081114."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-tel-aviv.jpg",
+  "https://www.tal83.com/img/boom-towers.jpg",
+  "https://www.tal83.com/img/aerial-platform-rental-nes-ziona.jpg",
+  "https://www.tal83.com/img/crane-signalman-safety-guidelines.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "foreign",
+ "audio_url": "https://drive.google.com/uc?export=download&id=1htMz0wEaYNx8KcecF5ejVHQdBTNAFUDA",
+ "dub_voice": "Harper"
+}
