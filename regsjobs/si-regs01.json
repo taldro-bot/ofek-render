@@ -1,0 +1,31 @@
+{
+ "id": "si-regs01",
+ "title": "උස වැඩ නීති – නීතියට අනුව \"උස වැඩ\" යනු කුමක්ද?",
+ "lines": [
+  "උස වැඩ නීති: නීතියට අනුව \"උස වැඩ\" යනු කුමක්ද? · උස වැඩ කළ හැක්කේ කාටද?",
+  "නීතියට අනුව උස වැඩ යනු කුමක්ද?",
+  "මීටර දෙකකට වඩා වැටිය හැකි ඕනෑම වැඩක්.",
+  "වැටක් නැතිව වැඩ කිරීම, හෝ වැට උඩින් නැමීමද ඇතුළුව.",
+  "සහ වේදිකාවක්, ඔසවන කූඩයක් හෝ යාන්ත්‍රික පලංචියක් මත කරන ඕනෑම වැඩක්.",
+  "උස වැඩ කිරීමට අවසර ඇත්තේ කාටද?",
+  "වයස 18ට වැඩි වැඩිහිටි සේවකයෙකුට පමණි.",
+  "සහතික ලත් උස වැඩ උපදේශකයෙකුගෙන් පුහුණුව ලැබූ.",
+  "සහ මත්පැන්, මත්ද්‍රව්‍ය හෝ අනතුරුදායක තත්ත්වයක නොසිටින.",
+  "සහතික ලත් පුහුණුව: ඔෆෙක් ඇට් ටාල්, 050 908 1114."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-rehovot.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/bucket-truck-crane-hadera.jpg"
+ ],
+ "lang": "si",
+ "voice": "si-LK-SameeraNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "regs",
+ "calm": true,
+ "bg": "media/dreamina/src/jlm2.jpg",
+ "hook": "උස වැඩ නීති",
+ "maxlines": 20
+}

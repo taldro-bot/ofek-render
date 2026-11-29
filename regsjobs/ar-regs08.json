@@ -1,0 +1,31 @@
+{
+ "id": "ar-regs08",
+ "title": "أنظمة العمل على ارتفاع – كل كم يجب تجديد التدريب؟",
+ "lines": [
+  "أنظمة العمل على ارتفاع: كل كم يجب تجديد التدريب؟ · مواضيع التدريب حسب القانون",
+  "كل كم يجب تجديد تدريب العمل على ارتفاع؟",
+  "التصريح ساري لسنتين على الأكثر.",
+  "على صاحب العمل أن يحتفظ بتصريح ساري لكل عامل.",
+  "بدون تصريح – ممنوع الصعود.",
+  "ماذا تتعلمون في تدريب العمل على ارتفاع؟",
+  "معدات وأنظمة الأمان، وفحص المعدات.",
+  "تحديد المخاطر ومنعها.",
+  "نقاط التثبيت، والقوى التي تعمل عند السقوط.",
+  "تدريبات لكل المجالات: أوفيك وطال للرافعات."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-rehovot.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/bucket-truck-crane-hadera.jpg"
+ ],
+ "lang": "ar",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "regs",
+ "calm": true,
+ "bg": "media/dreamina/src/jlm2.jpg",
+ "hook": "أنظمة العمل على ارتفاع",
+ "maxlines": 20
+}

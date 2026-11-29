@@ -1,0 +1,31 @@
+{
+ "id": "hi-regs08",
+ "title": "ऊँचाई पर काम के नियम – प्रशिक्षण कब नवीनीकरण करें?",
+ "lines": [
+  "ऊँचाई पर काम के नियम: प्रशिक्षण कब नवीनीकरण करें? · कानून के अनुसार प्रशिक्षण विषय",
+  "ऊँचाई के काम का प्रशिक्षण कितने समय में नवीनीकरण करें?",
+  "अनुमति अधिकतम दो साल तक वैध है।",
+  "नियोक्ता के पास हर कर्मचारी की वैध अनुमति होनी चाहिए।",
+  "अनुमति नहीं – ऊपर जाना मना।",
+  "ऊँचाई के काम के प्रशिक्षण में क्या सीखते हैं?",
+  "सुरक्षा उपकरण और प्रणालियाँ, और उनकी जाँच।",
+  "खतरों की पहचान और रोकथाम।",
+  "एंकर पॉइंट, और गिरते समय लगने वाले बल।",
+  "हर क्षेत्र के लिए प्रशिक्षण: ओफ़ेक एट ताल, 050 908 1114।"
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-rehovot.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/bucket-truck-crane-hadera.jpg"
+ ],
+ "lang": "hi",
+ "voice": "hi-IN-MadhurNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "regs",
+ "calm": true,
+ "bg": "media/dreamina/src/jlm2.jpg",
+ "hook": "ऊँचाई पर काम के नियम",
+ "maxlines": 20
+}

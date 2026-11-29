@@ -1,0 +1,31 @@
+{
+ "id": "ar-regs03",
+ "title": "أنظمة العمل على ارتفاع – حزام الأمان في سلة الرفع – إلزامي!",
+ "lines": [
+  "أنظمة العمل على ارتفاع: حزام الأمان في سلة الرفع – إلزامي! · نقطة التثبيت – أين؟",
+  "تعملون من سلة رفع أو منصة متحركة؟",
+  "يجب أن يكون كل عامل مربوطًا بنظام لمنع السقوط.",
+  "موصولًا بنقطة تثبيت داخل السلة نفسها.",
+  "والحبل قصير قدر الإمكان، حتى لا يسقط أحد إلى الخارج.",
+  "أين توضع نقطة التثبيت؟",
+  "في أعلى مكان ممكن، وليس أخفض من قدمي العامل.",
+  "في مكان يتحمل حمل السقوط.",
+  "وفي موقع لا يسبب حركة تأرجح خطيرة.",
+  "أوفيك وطال للرافعات."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-rehovot.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/bucket-truck-crane-hadera.jpg"
+ ],
+ "lang": "ar",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "regs",
+ "calm": true,
+ "bg": "media/dreamina/src/jlm2.jpg",
+ "hook": "أنظمة العمل على ارتفاع",
+ "maxlines": 20
+}

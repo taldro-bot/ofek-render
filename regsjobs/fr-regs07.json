@@ -1,0 +1,31 @@
+{
+ "id": "fr-regs07",
+ "title": "Règlement du travail en hauteur – L’équipement avant de monter",
+ "lines": [
+  "Règlement du travail en hauteur: L’équipement avant de monter · Contrôle quotidien de l’engin",
+  "Que faut-il porter pour travailler en hauteur ?",
+  "Des chaussures de sécurité à semelle antidérapante.",
+  "Un casque de protection adapté, avec jugulaire.",
+  "Et un harnais contrôlé selon les instructions du fabricant.",
+  "Avant chaque journée avec une plateforme ou une nacelle :",
+  "L’opérateur vérifie pneus, câbles, garde-corps et panneaux.",
+  "Il vérifie les commandes et les boutons d’arrêt d’urgence.",
+  "Ainsi que l’accès et les obstacles sur le terrain.",
+  "Quelque chose d’anormal ? On n’utilise pas. Ofek et Tal Grues."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-rehovot.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/bucket-truck-crane-hadera.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "regs",
+ "calm": true,
+ "bg": "media/dreamina/src/jlm2.jpg",
+ "hook": "Règlement du travail en hauteur",
+ "maxlines": 20
+}

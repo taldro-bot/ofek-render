@@ -1,0 +1,31 @@
+{
+ "id": "en-regs06",
+ "title": "Work at Height Regulations – Flat roof without a guardrail",
+ "lines": [
+  "Work at Height Regulations: Flat roof without a guardrail · Don't throw from above!",
+  "Working on a flat roof without a guardrail?",
+  "Without protective equipment – only more than two meters from the edge.",
+  "The two-meter strip from the edge is marked in advance.",
+  "With a sign: No entry – danger of falling from height.",
+  "May you throw things off the roof?",
+  "No! Above two meters – throwing is forbidden.",
+  "Only through a closed chute with a fenced area below.",
+  "Or a controlled lowering, also with lifting equipment.",
+  "Ofek et Tal Cranes."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-rehovot.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/bucket-truck-crane-hadera.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "regs",
+ "calm": true,
+ "bg": "media/dreamina/src/jlm2.jpg",
+ "hook": "Work at Height Regulations",
+ "maxlines": 20
+}

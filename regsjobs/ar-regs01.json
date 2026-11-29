@@ -1,0 +1,31 @@
+{
+ "id": "ar-regs01",
+ "title": "أنظمة العمل على ارتفاع – ما هو \"العمل على ارتفاع\" حسب القانون؟",
+ "lines": [
+  "أنظمة العمل على ارتفاع: ما هو \"العمل على ارتفاع\" حسب القانون؟ · من يُسمح له بالعمل على ارتفاع؟",
+  "ما هو العمل على ارتفاع حسب القانون؟",
+  "كل عمل يمكن السقوط فيه من أكثر من مترين.",
+  "بما في ذلك العمل بدون درابزين، أو الانحناء فوق الدرابزين.",
+  "وكل عمل من منصة أو سلة رفع أو سقالة آلية.",
+  "من يُسمح له بالعمل على ارتفاع؟",
+  "فقط عامل بالغ، فوق سن 18.",
+  "اجتاز تدريبًا لدى مدرب معتمد للعمل على ارتفاع.",
+  "وليس تحت تأثير الكحول أو المخدرات أو في حالة تعرّضه للخطر.",
+  "تدريبات معتمدة: أوفيك وطال للرافعات."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-rehovot.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/bucket-truck-crane-hadera.jpg"
+ ],
+ "lang": "ar",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "regs",
+ "calm": true,
+ "bg": "media/dreamina/src/jlm2.jpg",
+ "hook": "أنظمة العمل على ارتفاع",
+ "maxlines": 20
+}

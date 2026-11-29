@@ -1,0 +1,31 @@
+{
+ "id": "ar-regs05",
+ "title": "أنظمة العمل على ارتفاع – المسافة من خطوط الكهرباء",
+ "lines": [
+  "أنظمة العمل على ارتفاع: المسافة من خطوط الكهرباء · العمل على ارتفاع ليلًا وفي المطر",
+  "ما المسافة التي يجب الحفاظ عليها من خطوط الكهرباء؟",
+  "على الأقل 3.25 متر من الخطوط حتى 33 كيلوفولت.",
+  "وعلى الأقل 5 أمتار من خطوط الجهد الأعلى.",
+  "تحتاجون الاقتراب؟ فقط بعد فصل الكهرباء أو حواجز حماية.",
+  "العمل على ارتفاع في الليل أو الريح أو المطر؟",
+  "مسموح فقط حسب تعليمات سلامة مكتوبة من المقاول.",
+  "ويحتاج إلى إضاءة جيدة – على المنصة، من الأرض، أو مصباح على الخوذة.",
+  "طقس سيئ؟ توقفوا وفكروا مرتين.",
+  "أوفيك وطال للرافعات."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-rehovot.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/bucket-truck-crane-hadera.jpg"
+ ],
+ "lang": "ar",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "regs",
+ "calm": true,
+ "bg": "media/dreamina/src/jlm2.jpg",
+ "hook": "أنظمة العمل على ارتفاع",
+ "maxlines": 20
+}

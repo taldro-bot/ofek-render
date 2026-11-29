@@ -1,0 +1,31 @@
+{
+ "id": "si-regs07",
+ "title": "උස වැඩ නීති – උස වැඩට පෙර උපකරණ",
+ "lines": [
+  "උස වැඩ නීති: උස වැඩට පෙර උපකරණ · ඔසවන යන්ත්‍රයේ දෛනික පරීක්ෂාව",
+  "උස වැඩ සඳහා ඇඳිය යුත්තේ මොනවාද?",
+  "ලිස්සීම වළක්වන අඩිය සහිත ආරක්ෂක සපත්තු.",
+  "නිකට පටිය සහිත සුදුසු ආරක්ෂක හිස්වැස්මක්.",
+  "සහ නිෂ්පාදකයාගේ උපදෙස් අනුව පරීක්ෂා කළ හාර්නස් එකක්.",
+  "වේදිකාවක් හෝ කූඩයක් සමඟ සෑම වැඩ දිනකටම පෙර:",
+  "ක්‍රියාකරු ටයර්, කේබල්, වැට සහ පුවරු පරීක්ෂා කරයි.",
+  "පාලන උපකරණ සහ හදිසි බොත්තම් පරීක්ෂා කරයි.",
+  "ප්‍රවේශ මාර්ගය සහ ස්ථානයේ බාධකද.",
+  "අසාමාන්‍ය දෙයක්ද? ක්‍රියාත්මක නොකරන්න. ඔෆෙක් ඇට් ටාල් ක්‍රේන්ස්."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-rehovot.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/bucket-truck-crane-hadera.jpg"
+ ],
+ "lang": "si",
+ "voice": "si-LK-SameeraNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "regs",
+ "calm": true,
+ "bg": "media/dreamina/src/jlm2.jpg",
+ "hook": "උස වැඩ නීති",
+ "maxlines": 20
+}

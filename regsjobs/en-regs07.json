@@ -1,0 +1,31 @@
+{
+ "id": "en-regs07",
+ "title": "Work at Height Regulations – Gear before work at height",
+ "lines": [
+  "Work at Height Regulations: Gear before work at height · Daily check of a lifting machine",
+  "What must you wear for work at height?",
+  "Safety shoes with an anti-slip sole.",
+  "A suitable safety helmet, with a chin strap.",
+  "And a harness inspected according to the manufacturer's instructions.",
+  "Before every work day with a platform or lifting basket:",
+  "The operator checks tires, cables, rails and signs.",
+  "Checks the controls and the emergency buttons.",
+  "And the access route and obstacles on site.",
+  "Anything unusual? Do not operate. Ofek et Tal Cranes."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-rehovot.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/bucket-truck-crane-hadera.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "regs",
+ "calm": true,
+ "bg": "media/dreamina/src/jlm2.jpg",
+ "hook": "Work at Height Regulations",
+ "maxlines": 20
+}

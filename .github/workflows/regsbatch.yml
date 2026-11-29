@@ -1,0 +1,26 @@
+name: regs-batch
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/regsbatch.yml']
+permissions: { contents: write }
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        lang: [he, en, ar, ru, fr, hi, si, am]
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core fonts-noto-extra >/dev/null && pip install -q edge-tts
+      - run: |
+          # 29.11 Tal: the other 7 regulation topics (2 chapters each), calm style – drafts only
+          if [ "${{ matrix.lang }}" = he ]; then P="regsjobs/regs0[1345678].json"; else P="regsjobs/${{ matrix.lang }}-regs0[1345678].json"; fi
+          for j in $P; do python3 fetch_photos.py "$j" < /dev/null && { python3 render.py "$j.local" < /dev/null || python3 render.py "$j.local" < /dev/null || echo "FAILED $j"; }; done
+          mkdir -p media/regs && cp out/*regs0*.mp4 media/regs/ && ls -la media/regs
+      - run: |
+          git config user.name ofek-bot && git config user.email bot@users.noreply.github.com
+          git add media/regs && git commit -qm "regs topics ${{ matrix.lang }} – drafts"
+          for i in 1 2 3 4 5 6; do git pull -q --rebase && git push -q && break; sleep $((RANDOM % 20 + 5)); done

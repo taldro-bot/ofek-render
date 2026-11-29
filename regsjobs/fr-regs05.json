@@ -1,0 +1,31 @@
+{
+ "id": "fr-regs05",
+ "title": "Règlement du travail en hauteur – Distance des lignes électriques",
+ "lines": [
+  "Règlement du travail en hauteur: Distance des lignes électriques · Travail en hauteur la nuit et sous la pluie",
+  "Quelle distance garder des lignes électriques ?",
+  "Au moins 3,25 mètres des lignes jusqu’à 33 kilovolts.",
+  "Et au moins 5 mètres des lignes de plus haute tension.",
+  "Besoin d’approcher ? Seulement après coupure ou écrans de protection.",
+  "Travail en hauteur la nuit, par vent ou pluie ?",
+  "Autorisé seulement selon des consignes de sécurité écrites de l’entrepreneur.",
+  "Et avec un bon éclairage – sur la plateforme, depuis le sol, ou une lampe sur le casque.",
+  "Mauvais temps ? On s’arrête et on réfléchit deux fois.",
+  "Ofek et Tal Grues."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-rehovot.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/bucket-truck-crane-hadera.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "regs",
+ "calm": true,
+ "bg": "media/dreamina/src/jlm2.jpg",
+ "hook": "Règlement du travail en hauteur",
+ "maxlines": 20
+}

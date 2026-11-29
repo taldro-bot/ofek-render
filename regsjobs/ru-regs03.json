@@ -1,0 +1,31 @@
+{
+ "id": "ru-regs03",
+ "title": "Правила работы на высоте – Страховка в люльке – обязательно!",
+ "lines": [
+  "Правила работы на высоте: Страховка в люльке – обязательно! · Точка крепления – где?",
+  "Работаете из подъёмной люльки или платформы?",
+  "Каждый работник должен быть пристёгнут к системе защиты от падения.",
+  "К точке крепления внутри самой люльки.",
+  "Строп как можно короче, чтобы никто не выпал.",
+  "Где размещают точку крепления?",
+  "Как можно выше и не ниже ног работника.",
+  "В месте, выдерживающем нагрузку при падении.",
+  "И так, чтобы не было опасного маятникового движения.",
+  "Офек и Таль, краны."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-rehovot.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/bucket-truck-crane-hadera.jpg"
+ ],
+ "lang": "ru",
+ "voice": "ru-RU-DmitryNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "regs",
+ "calm": true,
+ "bg": "media/dreamina/src/jlm2.jpg",
+ "hook": "Правила работы на высоте",
+ "maxlines": 20
+}

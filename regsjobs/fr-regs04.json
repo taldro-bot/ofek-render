@@ -1,0 +1,31 @@
+{
+ "id": "fr-regs04",
+ "title": "Règlement du travail en hauteur – Toujours une personne en bas",
+ "lines": [
+  "Règlement du travail en hauteur: Toujours une personne en bas · Une chute ? Secourir vite",
+  "Savez-vous ce que dit la loi sur le travailleur en bas ?",
+  "Pendant un travail en hauteur, il faut toujours un autre adulte au sol.",
+  "Il garde le contact visuel avec celui d’en haut.",
+  "Il aide, et éloigne les gens de la zone dangereuse.",
+  "Que se passe-t-il après qu’un harnais a arrêté une chute ?",
+  "La loi exige de secourir le travailleur vite, avant un dommage irréversible.",
+  "Par auto-sauvetage, un autre travailleur au sol, ou du matériel de secours sur place.",
+  "Et l’équipement qui a arrêté une chute est retiré pour contrôle.",
+  "Ofek et Tal Grues."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-rehovot.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/bucket-truck-crane-hadera.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "regs",
+ "calm": true,
+ "bg": "media/dreamina/src/jlm2.jpg",
+ "hook": "Règlement du travail en hauteur",
+ "maxlines": 20
+}

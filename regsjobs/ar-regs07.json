@@ -1,0 +1,31 @@
+{
+ "id": "ar-regs07",
+ "title": "أنظمة العمل على ارتفاع – المعدات قبل العمل على ارتفاع",
+ "lines": [
+  "أنظمة العمل على ارتفاع: المعدات قبل العمل على ارتفاع · الفحص اليومي لآلة الرفع",
+  "ماذا يجب أن ترتدوا للعمل على ارتفاع؟",
+  "حذاء أمان بنعل مانع للانزلاق.",
+  "خوذة حماية مناسبة، مع حزام للذقن.",
+  "وحزام أمان تم فحصه حسب تعليمات المصنّع.",
+  "قبل كل يوم عمل مع منصة أو سلة رفع:",
+  "المشغّل يفحص الإطارات والكوابل والدرابزين واللافتات.",
+  "يفحص أجهزة التحكم وأزرار الطوارئ.",
+  "وطريق الوصول والعوائق في الموقع.",
+  "شيء غير عادي؟ لا تشغّلوا. أوفيك وطال للرافعات."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-rehovot.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/bucket-truck-crane-hadera.jpg"
+ ],
+ "lang": "ar",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "regs",
+ "calm": true,
+ "bg": "media/dreamina/src/jlm2.jpg",
+ "hook": "أنظمة العمل على ارتفاع",
+ "maxlines": 20
+}

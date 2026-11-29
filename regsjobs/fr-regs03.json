@@ -1,0 +1,31 @@
+{
+ "id": "fr-regs03",
+ "title": "Règlement du travail en hauteur – Harnais dans la nacelle – obligatoire !",
+ "lines": [
+  "Règlement du travail en hauteur: Harnais dans la nacelle – obligatoire ! · Point d’ancrage – où ?",
+  "Vous travaillez depuis une nacelle ou une plateforme élévatrice ?",
+  "Chaque travailleur doit être attaché à un système antichute.",
+  "Relié à un point d’ancrage à l’intérieur de la nacelle.",
+  "Avec une longe la plus courte possible, pour ne pas tomber dehors.",
+  "Où placer un point d’ancrage ?",
+  "Le plus haut possible, et pas plus bas que les pieds du travailleur.",
+  "À un endroit qui résiste à la charge d’une chute.",
+  "Et placé pour éviter un effet pendule dangereux.",
+  "Ofek et Tal Grues."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-rehovot.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/bucket-truck-crane-hadera.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "regs",
+ "calm": true,
+ "bg": "media/dreamina/src/jlm2.jpg",
+ "hook": "Règlement du travail en hauteur",
+ "maxlines": 20
+}

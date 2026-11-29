@@ -1,0 +1,31 @@
+{
+ "id": "ar-regs04",
+ "title": "أنظمة العمل على ارتفاع – دائمًا شخص آخر في الأسفل",
+ "lines": [
+  "أنظمة العمل على ارتفاع: دائمًا شخص آخر في الأسفل · سقط؟ الإنقاذ بسرعة",
+  "هل تعرفون ماذا يقول القانون عن العامل في الأسفل؟",
+  "أثناء العمل على ارتفاع يجب أن يكون دائمًا شخص بالغ آخر على الأرض.",
+  "يحافظ على تواصل بصري مع من في الأعلى.",
+  "يساعد، ويُبعد الناس عن منطقة الخطر.",
+  "ماذا يحدث بعد أن أوقف الحزام السقوط؟",
+  "القانون يُلزم بإنقاذ العامل بسرعة، قبل ضرر لا يمكن إصلاحه.",
+  "بإنقاذ ذاتي، أو عامل آخر على الأرض، أو معدات إنقاذ في الموقع.",
+  "والمعدات التي أوقفت السقوط – تخرج من الاستعمال للفحص.",
+  "أوفيك وطال للرافعات."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-rehovot.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/bucket-truck-crane-hadera.jpg"
+ ],
+ "lang": "ar",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "regs",
+ "calm": true,
+ "bg": "media/dreamina/src/jlm2.jpg",
+ "hook": "أنظمة العمل على ارتفاع",
+ "maxlines": 20
+}

@@ -1,0 +1,31 @@
+{
+ "id": "hi-regs04",
+ "title": "ऊँचाई पर काम के नियम – नीचे हमेशा एक और व्यक्ति",
+ "lines": [
+  "ऊँचाई पर काम के नियम: नीचे हमेशा एक और व्यक्ति · गिरे? जल्दी बचाएँ",
+  "नीचे वाले कर्मचारी के बारे में कानून क्या कहता है?",
+  "ऊँचाई पर काम के समय ज़मीन पर हमेशा एक और वयस्क चाहिए।",
+  "वह ऊपर वाले से आँखों का संपर्क रखता है।",
+  "मदद करता है और लोगों को खतरे वाली जगह से दूर रखता है।",
+  "हार्नेस ने गिरना रोका, फिर क्या?",
+  "कानून कहता है कर्मचारी को जल्दी बचाएँ, स्थायी नुकसान से पहले।",
+  "खुद बचाव, ज़मीन पर दूसरा कर्मचारी, या मौके पर बचाव उपकरण।",
+  "और जिस उपकरण ने गिरना रोका – वह जाँच के लिए उपयोग से बाहर।",
+  "ओफ़ेक एट ताल क्रेन्स।"
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-rehovot.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/bucket-truck-crane-hadera.jpg"
+ ],
+ "lang": "hi",
+ "voice": "hi-IN-MadhurNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "regs",
+ "calm": true,
+ "bg": "media/dreamina/src/jlm2.jpg",
+ "hook": "ऊँचाई पर काम के नियम",
+ "maxlines": 20
+}

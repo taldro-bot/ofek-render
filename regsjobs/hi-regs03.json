@@ -1,0 +1,31 @@
+{
+ "id": "hi-regs03",
+ "title": "ऊँचाई पर काम के नियम – टोकरी में हार्नेस – ज़रूरी!",
+ "lines": [
+  "ऊँचाई पर काम के नियम: टोकरी में हार्नेस – ज़रूरी! · एंकर पॉइंट – कहाँ?",
+  "उठाने वाली टोकरी या प्लेटफ़ॉर्म से काम कर रहे हैं?",
+  "हर कर्मचारी गिरने से रोकने वाली प्रणाली से बंधा होना चाहिए।",
+  "टोकरी के अंदर के एंकर पॉइंट से जुड़ा।",
+  "पट्टा जितना छोटा हो सके, ताकि कोई बाहर न गिरे।",
+  "एंकर पॉइंट कहाँ लगाएँ?",
+  "जितना ऊँचा हो सके, कर्मचारी के पैरों से नीचे नहीं।",
+  "ऐसी जगह जो गिरने का भार सह सके।",
+  "और ऐसी जगह जिससे खतरनाक झूलना न हो।",
+  "ओफ़ेक एट ताल क्रेन्स।"
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-rehovot.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/bucket-truck-crane-hadera.jpg"
+ ],
+ "lang": "hi",
+ "voice": "hi-IN-MadhurNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "regs",
+ "calm": true,
+ "bg": "media/dreamina/src/jlm2.jpg",
+ "hook": "ऊँचाई पर काम के नियम",
+ "maxlines": 20
+}

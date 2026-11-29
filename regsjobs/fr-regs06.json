@@ -1,0 +1,31 @@
+{
+ "id": "fr-regs06",
+ "title": "Règlement du travail en hauteur – Toit plat sans garde-corps",
+ "lines": [
+  "Règlement du travail en hauteur: Toit plat sans garde-corps · On ne jette rien d’en haut !",
+  "Vous travaillez sur un toit plat sans garde-corps ?",
+  "Sans équipement de protection – seulement à plus de deux mètres du bord.",
+  "La bande de deux mètres depuis le bord est marquée à l’avance.",
+  "Avec un panneau : Passage interdit – risque de chute de hauteur.",
+  "Peut-on jeter des objets du toit ?",
+  "Non ! Au-dessus de deux mètres – interdit de jeter.",
+  "Seulement par une goulotte fermée avec une zone clôturée en bas.",
+  "Ou une descente contrôlée, aussi avec un engin de levage.",
+  "Ofek et Tal Grues."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-rehovot.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/bucket-truck-crane-hadera.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "regs",
+ "calm": true,
+ "bg": "media/dreamina/src/jlm2.jpg",
+ "hook": "Règlement du travail en hauteur",
+ "maxlines": 20
+}

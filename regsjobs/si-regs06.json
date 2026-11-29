@@ -1,0 +1,31 @@
+{
+ "id": "si-regs06",
+ "title": "උස වැඩ නීති – වැටක් නැති පැතලි වහලය",
+ "lines": [
+  "උස වැඩ නීති: වැටක් නැති පැතලි වහලය · ඉහළින් විසි කරන්න එපා!",
+  "වැටක් නැති පැතලි වහලයක වැඩ කරනවාද?",
+  "ආරක්ෂක උපකරණ නැතිව – කෙළවරේ සිට මීටර දෙකකට වඩා ඈතින් පමණි.",
+  "කෙළවරේ සිට මීටර දෙකේ තීරුව කලින්ම සලකුණු කරයි.",
+  "පුවරුවක් සමඟ: ඇතුළු වීම තහනම් – උසින් වැටීමේ අනතුර.",
+  "වහලයෙන් දේවල් විසි කළ හැකිද?",
+  "නැත! මීටර දෙකකට වඩා උසින් විසි කිරීම තහනම්.",
+  "පහළ වැට ගැසූ ප්‍රදේශයක් සහිත වසා ඇති නාලිකාවකින් පමණි.",
+  "හෝ පාලිත ලෙස පහළට, ඔසවන උපකරණ සමඟද.",
+  "ඔෆෙක් ඇට් ටාල් ක්‍රේන්ස්."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-rehovot.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/bucket-truck-crane-hadera.jpg"
+ ],
+ "lang": "si",
+ "voice": "si-LK-SameeraNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "regs",
+ "calm": true,
+ "bg": "media/dreamina/src/jlm2.jpg",
+ "hook": "උස වැඩ නීති",
+ "maxlines": 20
+}

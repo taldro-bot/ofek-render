@@ -1,0 +1,31 @@
+{
+ "id": "am-regs05",
+ "title": "በከፍታ ላይ የሥራ ደንቦች – ከኤሌክትሪክ መስመሮች ርቀት",
+ "lines": [
+  "በከፍታ ላይ የሥራ ደንቦች: ከኤሌክትሪክ መስመሮች ርቀት · በሌሊትና በዝናብ የከፍታ ሥራ",
+  "ከኤሌክትሪክ መስመሮች ምን ያህል መራቅ አለብን?",
+  "እስከ 33 ኪሎቮልት ከሆኑ መስመሮች ቢያንስ 3.25 ሜትር።",
+  "ከዚያ በላይ ከሆኑ መስመሮች ቢያንስ 5 ሜትር።",
+  "መቅረብ ያስፈልጋል? ኤሌክትሪኩ ከተቋረጠ ወይም መከላከያ ከተደረገ በኋላ ብቻ።",
+  "በሌሊት፣ በነፋስ ወይም በዝናብ በከፍታ ላይ መሥራት?",
+  "የሚፈቀደው በተቋራጩ የጽሑፍ የደህንነት መመሪያ ብቻ ነው።",
+  "ጥሩ መብራትም ያስፈልጋል – በመድረኩ ላይ፣ ከመሬት ወይም በራስ ቁር ላይ መብራት።",
+  "መጥፎ የአየር ሁኔታ? ቆም ብለው ሁለት ጊዜ ያስቡ።",
+  "ኦፌክ ኤት ታል ክሬንስ።"
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-rehovot.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/bucket-truck-crane-hadera.jpg"
+ ],
+ "lang": "am",
+ "voice": "am-ET-AmehaNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "regs",
+ "calm": true,
+ "bg": "media/dreamina/src/jlm2.jpg",
+ "hook": "በከፍታ ላይ የሥራ ደንቦች",
+ "maxlines": 20
+}

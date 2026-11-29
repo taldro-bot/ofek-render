@@ -1,0 +1,31 @@
+{
+ "id": "si-regs03",
+ "title": "උස වැඩ නීති – කූඩයේ හාර්නස් – අනිවාර්යයි!",
+ "lines": [
+  "උස වැඩ නීති: කූඩයේ හාර්නස් – අනිවාර්යයි! · නැංගුරම් ලක්ෂය – කොතැනද?",
+  "ඔසවන කූඩයකින් හෝ වේදිකාවකින් වැඩ කරනවාද?",
+  "සෑම සේවකයෙකුම වැටීම් වළක්වන පද්ධතියකට බැඳිය යුතුයි.",
+  "කූඩය ඇතුළේම ඇති නැංගුරම් ලක්ෂයකට සම්බන්ධ කර.",
+  "පටිය හැකි තරම් කෙටියෙන්, කිසිවෙකු පිටතට නොවැටෙන්න.",
+  "නැංගුරම් ලක්ෂය තබන්නේ කොතැනද?",
+  "හැකි තරම් උසින්, සේවකයාගේ පාදවලට වඩා පහළ නොවී.",
+  "වැටීමක බර දරා ගත හැකි ස්ථානයක.",
+  "අනතුරුදායක පැද්දීමක් ඇති නොවන ලෙස.",
+  "ඔෆෙක් ඇට් ටාල් ක්‍රේන්ස්."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-rehovot.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/bucket-truck-crane-hadera.jpg"
+ ],
+ "lang": "si",
+ "voice": "si-LK-SameeraNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "regs",
+ "calm": true,
+ "bg": "media/dreamina/src/jlm2.jpg",
+ "hook": "උස වැඩ නීති",
+ "maxlines": 20
+}

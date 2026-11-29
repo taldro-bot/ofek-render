@@ -1,0 +1,31 @@
+{
+ "id": "fr-regs01",
+ "title": "Règlement du travail en hauteur – Qu’est-ce que le « travail en hauteur » selon la loi ?",
+ "lines": [
+  "Règlement du travail en hauteur: Qu’est-ce que le « travail en hauteur » selon la loi ? · Qui peut travailler en hauteur ?",
+  "Qu’est-ce que le travail en hauteur selon la loi ?",
+  "Tout travail où l’on peut tomber de plus de deux mètres.",
+  "Y compris sans garde-corps, ou en se penchant par-dessus.",
+  "Et tout travail depuis une plateforme, une nacelle ou un échafaudage motorisé.",
+  "Qui a le droit de travailler en hauteur ?",
+  "Seulement un travailleur adulte, de plus de 18 ans.",
+  "Formé par un instructeur agréé de travail en hauteur.",
+  "Et qui n’est pas sous l’effet de l’alcool, de drogues, ou dans un état dangereux.",
+  "Formation agréée : Ofek et Tal, 050-9081114."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-rehovot.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/bucket-truck-crane-hadera.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "regs",
+ "calm": true,
+ "bg": "media/dreamina/src/jlm2.jpg",
+ "hook": "Règlement du travail en hauteur",
+ "maxlines": 20
+}

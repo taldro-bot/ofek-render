@@ -1,0 +1,31 @@
+{
+ "id": "si-regs08",
+ "title": "උස වැඩ නීති – පුහුණුව අලුත් කළ යුත්තේ කවදාද?",
+ "lines": [
+  "උස වැඩ නීති: පුහුණුව අලුත් කළ යුත්තේ කවදාද? · නීතියට අනුව පුහුණු මාතෘකා",
+  "උස වැඩ පුහුණුව කොපමණ කාලයකට වරක් අලුත් කළ යුතුද?",
+  "අවසරය උපරිම වසර දෙකක් වලංගුයි.",
+  "සේවායෝජකයා සෑම සේවකයෙකු සඳහාම වලංගු අවසරයක් තබා ගත යුතුයි.",
+  "අවසර නැත්නම් – ඉහළට යාම තහනම්.",
+  "උස වැඩ පුහුණුවේදී ඉගෙන ගන්නේ මොනවාද?",
+  "ආරක්ෂක උපකරණ සහ පද්ධති, සහ ඒවා පරීක්ෂා කිරීම.",
+  "අවදානම් හඳුනා ගැනීම සහ වැළැක්වීම.",
+  "නැංගුරම් ලක්ෂ, සහ වැටීමේදී ක්‍රියා කරන බල.",
+  "සෑම ක්ෂේත්‍රයකටම පුහුණුව: ඔෆෙක් ඇට් ටාල්, 050 908 1114."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-rehovot.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/bucket-truck-crane-hadera.jpg"
+ ],
+ "lang": "si",
+ "voice": "si-LK-SameeraNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "regs",
+ "calm": true,
+ "bg": "media/dreamina/src/jlm2.jpg",
+ "hook": "උස වැඩ නීති",
+ "maxlines": 20
+}

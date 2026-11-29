@@ -1,0 +1,31 @@
+{
+ "id": "hi-regs07",
+ "title": "ऊँचाई पर काम के नियम – ऊँचाई के काम से पहले उपकरण",
+ "lines": [
+  "ऊँचाई पर काम के नियम: ऊँचाई के काम से पहले उपकरण · लिफ्ट मशीन की रोज़ जाँच",
+  "ऊँचाई पर काम के लिए क्या पहनना ज़रूरी है?",
+  "फिसलन-रोधी तले वाले सुरक्षा जूते।",
+  "ठुड्डी के पट्टे वाला उचित सुरक्षा हेलमेट।",
+  "और निर्माता के निर्देशों के अनुसार जाँचा गया हार्नेस।",
+  "प्लेटफ़ॉर्म या टोकरी के साथ हर कार्यदिवस से पहले:",
+  "ऑपरेटर टायर, केबल, रेलिंग और बोर्ड जाँचता है।",
+  "नियंत्रण और आपातकालीन बटन जाँचता है।",
+  "और पहुँच का रास्ता और साइट की रुकावटें।",
+  "कुछ असामान्य? चलाएँ नहीं। ओफ़ेक एट ताल क्रेन्स।"
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-rehovot.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/bucket-truck-crane-hadera.jpg"
+ ],
+ "lang": "hi",
+ "voice": "hi-IN-MadhurNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "regs",
+ "calm": true,
+ "bg": "media/dreamina/src/jlm2.jpg",
+ "hook": "ऊँचाई पर काम के नियम",
+ "maxlines": 20
+}
