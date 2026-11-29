@@ -21,5 +21,6 @@
  "rate": "+0%",
  "presenter": true,
  "kind": "regs",
- "maxlines": 8
+ "maxlines": 8,
+ "calm": true
 }

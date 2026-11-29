@@ -153,6 +153,7 @@ OUTRO = {
     'si': ('ටාල්ට අමතන්න: 050 908 1114. ඔබේ ඇමතුම හෝ පණිවිඩය බලාපොරොත්තුවෙන්!', 'si-LK-SameeraNeural'),
     'am': ('ታልን ይደውሉ: 050 908 1114። ጥሪዎን ወይም መልዕክትዎን እጠብቃለሁ!', 'am-ET-AmehaNeural'),
 }
+CALM = False
 MASCOT = os.path.join(ROOT, 'assets', 'mascot_round.png'); MH, MY = 470, 1160   # 21.11 round avatar, full hair
 DISC = ''  # optional disclaimer shown at the start (job['disclaimer'])
 
@@ -210,7 +211,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 def photo_clip(src, seconds, out, k):
     n = max(1, int(round(seconds * FPS)))
     m = k % 4  # 20.11 WOW: zoom in / zoom out / pan right / pan left
-    z = ("min(1+0.18*on/%d,1.18)" % n) if m == 0 else ("max(1.18-0.18*on/%d,1.0)" % n) if m == 1 else "1.15"
+    z = "1.0" if CALM else ("min(1+0.18*on/%d,1.18)" % n) if m == 0 else ("max(1.18-0.18*on/%d,1.0)" % n) if m == 1 else "1.15"
     vf = ("[0:v]split[a][b];"
           "[a]scale=%d:%d:force_original_aspect_ratio=increase,crop=%d:%d,boxblur=40:6,eq=brightness=-0.12[bg];"
           "[b]scale=%d:-2,zoompan=z='%s':x='%s':y='ih/2-(ih/zoom/2)':d=%d:s=%dx%d:fps=%d[fg0];"
@@ -299,6 +300,9 @@ def main(job_path):
     n = max(1, int(body // sc)); per = body / n
     XF = 0.4
     TR = job.get('transitions') or ['smoothleft', 'zoomin', 'slideup', 'circleopen', 'smoothright', 'radial']
+    global CALM
+    CALM = bool(job.get('calm') or job.get('kind') == 'regs')   # 29.11 Tal: regulations = steady: max 2 photos, no zoom, soft fade, no whoosh, still cartoon
+    if CALM: n = 2 if body > 8 else 1; per = body / n; XF = 0.8; TR = ['fade']
     clips = []
     for k in range(n):
         c = os.path.join(tmp, 'p%02d.mp4' % k)
@@ -319,7 +323,7 @@ def main(job_path):
         fc.append('%s[%d:v]xfade=transition=%s:duration=%.2f:offset=%.3f%s' % (prev, k, TR[(k - 1) % len(TR)], XF, k * per, out))
         prev = out
     run(args + ['-filter_complex', ';'.join(fc), '-map', prev, '-r', str(FPS), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '21', silent])
-    whooshes = [k * per - 0.15 for k in range(1, len(clips))]
+    whooshes = [] if CALM else [k * per - 0.15 for k in range(1, len(clips))]
 
     # narration track
     narr = os.path.join(tmp, 'narr.wav')
@@ -371,8 +375,8 @@ def main(job_path):
          '-filter_complex', "[2:v]scale=300:-2[lg];[0:v][lg]overlay=W-w-30:30:enable='lt(t,%.2f)'[a];"
          "[a][3:v]overlay=x='-w+w*t/%.2f':y=0:shortest=1:enable='lt(t,%.2f)'[b];"
          # 20.11 WOW: Tal's cartoon pops up bottom-left, wiggles, ducks away (job 'nomascot' to skip)
-         "[4:v]scale=-2:%d,format=rgba,rotate=a='0.07*sin(2*PI*2.5*t)':c=none:ow=rotw(0.12):oh=roth(0.12)[ms];" % (body, body, body, 440 if job.get('presenter') else MH)
-         + (("[b][ms]overlay=x=0:y='if(lt(t,0.35),H-(H-%d)*t/0.35,%d+10*sin(2*PI*1.6*t))':eof_action=repeat:enable='lt(t,%.2f)'[c];" % (1210, 1210, body))
+         "[4:v]scale=-2:%d,format=rgba,rotate=a='%s':c=none:ow=rotw(0.12):oh=roth(0.12)[ms];" % (body, body, body, 440 if job.get('presenter') else MH, '0' if CALM else '0.07*sin(2*PI*2.5*t)')
+         + (("[b][ms]overlay=x=0:y='%s':eof_action=repeat:enable='lt(t,%.2f)'[c];" % ('1210' if CALM else 'if(lt(t,0.35),H-(H-1210)*t/0.35,1210+10*sin(2*PI*1.6*t))', body))
             if job.get('presenter') else
             ("[b][ms]overlay=x=10:y='if(lt(t,0.35),H-(H-%d)*t/0.35,if(lt(t,1.9),%d+12*sin(2*PI*2*t),%d+(H-%d)*(t-1.9)/0.3))':eof_action=pass:enable='lt(t,%s)'[c];" % (MY, MY, MY, MY, '2.2' if not job.get('nomascot') else '0'))) +
          "[c]fade=t=in:st=0:d=0.25:color=white,ass=%s:fontsdir=%s[s];[5:v]format=rgba[mb];[s][mb]overlay=0:H-h-300:enable='between(t,%.2f,%.2f)'[v]" % (ass, FONT_DIR, body * 0.45, body * 0.45 + 3.5),
