@@ -1,0 +1,22 @@
+name: hold-hebrew-regs
+on:
+  push:
+    paths: ['.github/workflows/hold.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  hold:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: out }
+      - run: |
+          git config user.name "ofek-bot"; git config user.email "bot@tal83.com"
+          for i in 1 2 3 4 5; do
+            git fetch -q origin out && git reset -q --hard origin/out
+            git rm -q --ignore-unmatch videos/regs0[1-9].mp4 videos/regs1[0-6].mp4
+            grep -vxE 'regs(0[1-9]|1[0-6])' upload.txt > u && mv u upload.txt; git add upload.txt
+            git commit -qm "hold Hebrew regs until Tal approves" || exit 0
+            git push -q origin out && break; sleep 10
+          done
