@@ -19,5 +19,6 @@
  "rate": "+0%",
  "presenter": true,
  "kind": "regs",
- "calm": true
+ "calm": true,
+ "bg": "media/dreamina/src/jlm2.jpg"
 }

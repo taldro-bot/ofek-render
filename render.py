@@ -302,7 +302,7 @@ def main(job_path):
     TR = job.get('transitions') or ['smoothleft', 'zoomin', 'slideup', 'circleopen', 'smoothright', 'radial']
     global CALM
     CALM = bool(job.get('calm') or job.get('kind') == 'regs')   # 29.11 Tal: regulations = steady: max 2 photos, no zoom, soft fade, no whoosh, still cartoon
-    if CALM: n = 2 if body > 8 else 1; per = body / n; XF = 0.8; TR = ['fade']
+    if CALM: n = 1; per = body; XF = 0.8; TR = ['fade']; photos = [os.path.join(ROOT, job['bg'])] if job.get('bg') else photos[:1]   # 29.11 Tal: one steady quality background
     clips = []
     for k in range(n):
         c = os.path.join(tmp, 'p%02d.mp4' % k)
@@ -350,7 +350,7 @@ def main(job_path):
     sfx = os.path.join(ROOT, 'assets', 'sfx', 'whoosh.wav')
     audio = os.path.join(tmp, 'mix.wav')
     ins = ['-i', narr]; fl = []; mixin = ['[0:a]']
-    if os.path.exists(music):
+    if os.path.exists(music) and not CALM:   # 29.11 Tal: regs = clean voice, no music
         ins += ['-stream_loop', '-1', '-i', music]
         fl.append('[1:a]volume=0.26,afade=t=in:d=0.5,afade=t=out:st=%.2f:d=2[m]' % (total - 2)); mixin.append('[m]')
     if os.path.exists(sfx):
