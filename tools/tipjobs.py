@@ -31,20 +31,28 @@ KW = [(r'סולם|סולמות', 'ladder'), (r'רתמ|חגור|בולם|נפיל
       (r'מנוף|מנופ|הרמה|עומס|מטען|הנפה|תמיכ|רגלי', 'crane'), (r'הדרכ|אישור|הסמכ|תעוד|קורס|מדריך', 'course'), (r'עץ|עצים|גיזום|דקל', 'tree'),
       (r'איתות|סימני יד|אתת|מכוון|משגיח', 'signal'), (r'קרקע|שיפוע|פילוס|שטח|יציב|משטח', 'ground')]
 import re
-def pick(text, seed):
-    m = []
-    for he, en in KW:
-        if re.search(he, text): m += [p for p in TAGS[en] if p not in m]
-    cand = m if len(m) >= 2 else m + [p for p in TAGS['crane'] + TAGS['platform'] if p not in m]
-    cand.sort(key=lambda p: (USED.get(p, 0), random.Random(seed + p).random()))
-    out = cand[:2]
+def pick(text, seed, title=''):
+    # title categories first (the subject), then the rest of the text; least-used photo first inside each
+    order = []
+    for src in (title, text):
+        for he, en in KW:
+            if re.search(he, src) and en not in order: order.append(en)
+    out = []
+    for cat in order:
+        c = [p for p in TAGS[cat] if p not in out]
+        c.sort(key=lambda p: (USED.get(p, 0), random.Random(seed + p).random()))
+        out += c[:2 - len(out)]
+        if len(out) >= 2: break
+    if len(out) < 2:
+        c = [p for p in TAGS['crane'] + TAGS['platform'] if p not in out]
+        c.sort(key=lambda p: (USED.get(p, 0), random.Random(seed + p).random())); out += c[:2 - len(out)]
     for p in out: USED[p] = USED.get(p, 0) + 1
     return out
 def bgs_local(b): return []   # photos are fetched by fetch_photos.py from 'photos'
 made = []
 for tip in sorted(data, key=lambda x: x['date'], reverse=True):
     if tip['id'] in done or len(made) >= N * 8: continue
-    bgs = pick(tip['t']['he'][0] + ' ' + tip['t']['he'][1], tip['id'])
+    bgs = pick(tip['t']['he'][0] + ' ' + tip['t']['he'][1], tip['id'], tip['t']['he'][0])
     for l, (title, body) in tip['t'].items():
         if l not in V: continue
         jid = tip['id'] if l == 'he' else '%s-%s' % (l, tip['id'])
