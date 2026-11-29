@@ -17,5 +17,6 @@
  "voice": "ar-SA-HamedNeural",
  "rate": "+0%",
  "presenter": true,
- "kind": "regs"
+ "kind": "regs",
+ "calm": true
 }
