@@ -305,7 +305,7 @@ def main(job_path):
     TR = job.get('transitions') or ['smoothleft', 'zoomin', 'slideup', 'circleopen', 'smoothright', 'radial']
     global CALM
     CALM = bool(job.get('calm') or job.get('kind') == 'regs')   # 29.11 Tal: regulations = steady: max 2 photos, no zoom, soft fade, no whoosh, still cartoon
-    if CALM: n = 1; per = body; XF = 0.8; TR = ['fade']; photos = [os.path.join(ROOT, job['bg'])] if job.get('bg') else photos[:1]   # 29.11 Tal: one steady quality background
+    if CALM: n = 1; per = body; XF = 0.8; TR = ['fade']; photos = [os.path.join(ROOT, b) for b in (job.get('bgs') or [job['bg']])] if (job.get('bgs') or job.get('bg')) else photos[:1]; n = len(photos); per = body / n; XF = 1.2   # 29.11 Tal: one steady quality background
     clips = []
     for k in range(n):
         c = os.path.join(tmp, 'p%02d.mp4' % k)
