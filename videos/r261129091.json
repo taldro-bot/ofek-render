@@ -1,0 +1,23 @@
+{
+ "id": "r261129091",
+ "title": "כשהמקצוענות פוגשת את הנאמנות ללקוח",
+ "lines": [
+  "כשלקוח כזה מתקשר עם בקשה דחופה \"מעכשיו לעכשיו\", האינסטינקט הראשון שלי הוא תמיד לומר \"כן\" ולצאת לדרך.",
+  "אך דווקא כמי שאמון על בטיחות ועבודה בגובה, מוטלת עליי האחריות לעצור ולשאול: באיזה מחיר?",
+  "האחריות למשפחה ולצוות: מאחורי כל מפעיל מנוף עומדת משפחה שמחכה לו בבית.",
+  "הדאגה של הקרובים לנו היא תזכורת לכך ששום עבודה, דחופה ככל תהיה, לא שווה סיכון מיותר.",
+  "המאמר המלא באתר טל שמונים ושלוש."
+ ],
+ "photos": [
+  "assets/cities/tlv-atarim.jpg",
+  "https://www.tal83.com/img/crane-signalman-safety-guidelines.jpg",
+  "https://www.tal83.com/img/ground-spotter-height-safety-tip.jpg",
+  "https://www.tal83.com/img/risk-assessment-safety-tip-height-work.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "audio_url": "https://drive.google.com/uc?export=download&id=1GcFMu_XjAzCyg7zREnlhtLatjmTHCORm",
+ "dub_voice": "Nora"
+}
