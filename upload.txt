@@ -574,3 +574,11 @@ ar-regs08
 r261129712
 r261129713
 r261128082
+sulam
+en-sulam
+ar-sulam
+ru-sulam
+fr-sulam
+hi-sulam
+si-sulam
+am-sulam
