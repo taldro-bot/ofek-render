@@ -18,5 +18,6 @@
  "voice": "si-LK-SameeraNeural",
  "rate": "+0%",
  "presenter": true,
- "kind": "regs"
+ "kind": "regs",
+ "calm": true
 }
