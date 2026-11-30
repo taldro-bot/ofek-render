@@ -1,0 +1,24 @@
+{
+ "id": "en-promo-winter",
+ "title": "Ready for winter? Basket crane to your door",
+ "lines": [
+  "Getting ready for winter?",
+  "Gutter cleaning and roof sealing before the rain.",
+  "Installing AC units, signs and lighting.",
+  "And holiday decorations up high – safely.",
+  "Basket crane up to 18 meters, right to your door.",
+  "Ofek et Tal Cranes – call now!"
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-boom-ac-herzliya.jpg",
+  "https://www.tal83.com/img/t-crane-rothschild.jpg",
+  "https://www.tal83.com/img/manof-sal-guide-and-ordering.jpg",
+  "https://www.tal83.com/img/t-basket-night.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "promo",
+ "hook": "Getting ready for winter?"
+}

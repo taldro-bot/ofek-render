@@ -1,0 +1,24 @@
+{
+ "id": "promo-winter",
+ "title": "מתכוננים לחורף? מנוף סל עד הבית",
+ "lines": [
+  "מתכוננים לחורף?",
+  "ניקוי מרזבים ואיטום גגות לפני הגשם.",
+  "התקנת מזגנים, שלטים ותאורה.",
+  "ותליית קישוטי חנוכה בגובה – בבטחה.",
+  "מנוף סל עד 18 מטר, עד הבית.",
+  "אופק את טל מנופים – התקשרו עכשיו!"
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-boom-ac-herzliya.jpg",
+  "https://www.tal83.com/img/t-crane-rothschild.jpg",
+  "https://www.tal83.com/img/manof-sal-guide-and-ordering.jpg",
+  "https://www.tal83.com/img/t-basket-night.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+0%",
+ "presenter": true,
+ "kind": "promo",
+ "hook": "מתכוננים לחורף?"
+}
