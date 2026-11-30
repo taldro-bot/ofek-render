@@ -14,10 +14,11 @@ jobs:
       - uses: actions/checkout@v4
         with: { ref: out, path: out }
       - run: |
-          # 29.11 Tal approved: ladders video (Hebrew + 7 languages) -> new ids, so nothing already queued is overwritten
+          # 30.11 Tal "מאשר": 7 regulation topics x 8 languages -> new ids tkNN (no clash with older chapter ids)
           cd out; git config user.name "ofek-bot"; git config user.email "bot@tal83.com"
-          cp ../main/media/regs/regs02.mp4 videos/sulam.mp4
-          for l in en ar ru fr hi si am; do cp ../main/media/regs/$l-regs02.mp4 videos/$l-sulam.mp4; done
-          for id in sulam en-sulam ar-sulam ru-sulam fr-sulam hi-sulam si-sulam am-sulam; do grep -qx "$id" upload.txt || echo "$id" >> upload.txt; done
-          git add videos upload.txt; git commit -qm "approved: ladders regulations video, 8 languages"
+          for n in 01 03 04 05 06 07 08; do
+            cp ../main/media/regs/regs$n.mp4 videos/tk$n.mp4; grep -qx "tk$n" upload.txt || echo "tk$n" >> upload.txt
+            for l in en ar ru fr hi si am; do cp ../main/media/regs/$l-regs$n.mp4 videos/$l-tk$n.mp4; grep -qx "$l-tk$n" upload.txt || echo "$l-tk$n" >> upload.txt; done
+          done
+          git add videos upload.txt; git commit -qm "approved: 7 regulation topics, 8 languages"
           for i in 1 2 3 4 5; do git push -q origin out && break; git pull -q --rebase origin out; sleep 5; done
