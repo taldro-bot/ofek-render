@@ -1,0 +1,24 @@
+{
+ "id": "ar-r261130095",
+ "title": "تدريب العمل على المرتفعات للعمال",
+ "lines": [
+  "العمل على المرتفعات يحتاج إلى تدريب رسمي.",
+  "حسب أنظمة وزارة العمل – تدريب وشهادة.",
+  "نتعلم الحزام، السلالم، الأسطح، والسقالات.",
+  "نظري وعملي، بلغة واضحة وسهلة.",
+  "للتسجيل: أوفيك إت طال، 050-9081114."
+ ],
+ "photos": [
+  "assets/cities/tal-jlm-old.jpg",
+  "https://www.tal83.com/img/boom-lift-tree-pruning-safety-electrical-lines.jpg",
+  "https://www.tal83.com/img/sign-install.jpg",
+  "https://www.tal83.com/img/crane-signalman-safety-guidelines.jpg"
+ ],
+ "lang": "ar",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "foreign",
+ "audio_url": "https://drive.google.com/uc?export=download&id=1QwmSfjyDRT8W2CkLKqv5Z2UrP2QvFkDR",
+ "dub_voice": "Brooke"
+}
