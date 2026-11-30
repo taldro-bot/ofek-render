@@ -1,6 +1,6 @@
 name: tip-videos
 on:
-  schedule: [{ cron: '41 3 * * 0-5' }]   # 05:41 Israel, not on Shabbat (photos by content, title first, rotate)
+  schedule: [{ cron: '41 3,7,11 * * 0-5' }]   # 05:41 Israel + 2 backups (GitHub cron sometimes skips), once a day, not on Shabbat (photos by content, title first, rotate)
   workflow_dispatch:
   push:
     paths: ['.github/workflows/tipvid.yml']
@@ -18,14 +18,14 @@ jobs:
           pip install -q edge-tts
       - name: make + render tip jobs (2 tips x 8 languages)
         run: |
-          python3 tools/tipjobs.py 2
+          if [ "$(cat state/tips_lastday.txt 2>/dev/null)" = "$(TZ=Asia/Jerusalem date +%F)" ] && [ "${{ github.event_name }}" = schedule ]; then echo already-today; : > tipjobs.txt; else python3 tools/tipjobs.py 2; TZ=Asia/Jerusalem date +%F > state/tips_lastday.txt; fi
           while read -r j; do [ -f "$j" ] || continue
             python3 fetch_photos.py "$j" < /dev/null && { python3 render.py "$j.local" < /dev/null || python3 render.py "$j.local" < /dev/null || echo "FAILED $j"; }
           done < tipjobs.txt
       - name: save state
         run: |
           git config user.name "ofek-bot"; git config user.email "bot@tal83.com"
-          git add state/tips_done.txt jobs/*tip*.json 2>/dev/null; git commit -qm "tip videos $(date +%F)" || true
+          git add state/tips_done.txt state/tips_lastday.txt state/tip_photos.json jobs/*tip*.json 2>/dev/null; git commit -qm "tip videos $(date +%F)" || true
           for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 7; done
       - name: publish to out branch
         run: |
