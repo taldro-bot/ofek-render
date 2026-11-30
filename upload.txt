@@ -693,3 +693,4 @@ en-promo-winter
 promo-winter
 ru-promo-winter
 en-r261130096
+hi-r261130100
