@@ -1,0 +1,23 @@
+{
+ "id": "fr-tipc552bc6",
+ "title": "Intégrité et validité du harnais de sécurité",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Intégrité et validité du harnais de sécurité",
+  "Assurez-vous que le harnais est étiqueté et en bon état. Vérifiez l'état des sangles : déchirures",
+  "coutures lâches, dommages causés par le soleil ou des produits chimiques",
+  "et assurez-vous que les boucles et les anneaux sont bien ajustés.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/ziud-2.jpg",
+  "https://www.tal83.com/img/ziud-3.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}

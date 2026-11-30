@@ -1,0 +1,22 @@
+{
+ "id": "tipb5623d9d",
+ "title": "מרחק זהיר מקווי חשמל",
+ "lines": [
+  "טיפ יומי לעבודה בגובה: מרחק זהיר מקווי חשמל",
+  "תאונה היא מפגש בין הבלתי צפוי לבלתי מתוכנן. מול קווי חשמל שומרים מקדמי ביטחון",
+  "עוצרים ומתאמים עם חברת החשמל.",
+  "אופק את טל מנופים – הדרכות עבודה בגובה."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/bucket-crane-petah-tikva.jpg",
+  "https://www.tal83.com/img/street-reach.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "טיפ יומי לעבודה בגובה",
+ "maxlines": 8
+}

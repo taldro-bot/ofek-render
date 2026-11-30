@@ -1,0 +1,22 @@
+{
+ "id": "fr-tipb5623d9d",
+ "title": "Gardez une distance de sécurité par rapport aux lignes électriques.",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Gardez une distance de sécurité par rapport aux lignes électriques.",
+  "Un accident survient lors d'une rencontre entre l'inattendu et l'imprévu. Devant les lignes électriques",
+  "des agents de sécurité sont en place ; ils arrêtent la circulation et se coordonnent avec la compagnie d'électricité.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/bucket-crane-petah-tikva.jpg",
+  "https://www.tal83.com/img/street-reach.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}

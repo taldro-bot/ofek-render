@@ -1,0 +1,21 @@
+{
+ "id": "am-tipb5623d9d",
+ "title": "ከኤሌክትሪክ መስመሮች ደህንነቱ የተጠበቀ ርቀት ይጠብቁ።",
+ "lines": [
+  "የዕለቱ ምክር: በከፍታ ላይ ሥራ: ከኤሌክትሪክ መስመሮች ደህንነቱ የተጠበቀ ርቀት ይጠብቁ።",
+  "አደጋ ማለት ባልተጠበቀ እና ባልተጠበቀው መካከል የሚደረግ ግጭት ነው። ከኤሌክትሪክ መስመሮች ፊት ለፊት የደህንነት ጠባቂዎች በቦታው ላይ ቆመው ከኤሌክትሪክ ኩባንያው ጋር በመተባበር ይሰራሉ።",
+  "ኦፌክ ኤት ታል ክሬንስ – በከፍታ ላይ የሥራ ስልጠና።"
+ ],
+ "photos": [
+  "https://www.tal83.com/img/bucket-crane-petah-tikva.jpg",
+  "https://www.tal83.com/img/street-reach.jpg"
+ ],
+ "lang": "am",
+ "voice": "am-ET-AmehaNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "የዕለቱ ምክር: በከፍታ ላይ ሥራ",
+ "maxlines": 8
+}

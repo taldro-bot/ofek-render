@@ -1,0 +1,22 @@
+{
+ "id": "en-tipb5623d9d",
+ "title": "Keep a safe distance from power lines.",
+ "lines": [
+  "Daily work-at-height tip: Keep a safe distance from power lines.",
+  "An accident is an encounter between the unexpected and the unplanned. In front of power lines",
+  "safety guards are in place, stopping and coordinating with the electric company.",
+  "Ofek et Tal Cranes – work at height training."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/bucket-crane-petah-tikva.jpg",
+  "https://www.tal83.com/img/street-reach.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Daily work-at-height tip",
+ "maxlines": 8
+}
