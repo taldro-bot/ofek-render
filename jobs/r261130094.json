@@ -1,0 +1,21 @@
+{
+ "id": "r261130094",
+ "title": "טיפ יומי: שעון לחץ לפעולה תקינה",
+ "lines": [
+  "טיפ יומי מאופק את טל.",
+  "שעון לחץ לפעולה תקינה.",
+  "בבקרה שוטפת של מטפה עם שעון לחץ, מוודאים שהציוד נמצא במקומו ושהוא במצב תקין לפעולה.",
+  "טיפ ביום – שומר עליכם. אופק את טל מנופים."
+ ],
+ "photos": [
+  "assets/cities/at-jaffa-gate-a3eb.jpg",
+  "https://www.tal83.com/img/crane-hand-signals-guide.jpg",
+  "https://www.tal83.com/img/palm-trim.jpg",
+  "https://www.tal83.com/img/manof-sal-guide-and-ordering.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "tip"
+}

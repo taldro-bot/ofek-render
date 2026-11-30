@@ -1,0 +1,22 @@
+{
+ "id": "r261130099",
+ "title": "קבלן? 3 שאלות לפני שמזמינים מנוף",
+ "lines": [
+  "קבלן, לפני שאתה מזמין מנוף – שלוש שאלות.",
+  "מה המשקל המדויק, כולל המשטח?",
+  "מה המרחק מהמדרכה לנקודת ההנחה?",
+  "יש חשמל או עצים בדרך?",
+  "ענית? תתקשר, ונסגור תוך דקה. אופק את טל מנופים."
+ ],
+ "photos": [
+  "assets/cities/haifa-bahai.jpg",
+  "https://www.tal83.com/img/safety-tip-height-training-never-stand-under-load.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/safety-tip-working-at-height-basket-harness.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "question"
+}
