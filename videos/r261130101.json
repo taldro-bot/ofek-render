@@ -1,0 +1,23 @@
+{
+ "id": "r261130101",
+ "title": "דוד שמש חדש בסחנין",
+ "lines": [
+  "דוד שמש חדש עולה לגג בסחנין.",
+  "מורידים את הישן, מעלים את החדש.",
+  "רצועות תקינות, וו נעול, אף אחד מתחת למטען.",
+  "עבודה נקייה ומהירה.",
+  "אופק את טל מנופים – 050-9081114."
+ ],
+ "photos": [
+  "assets/cities/herzliya-marina-sculpture.jpg",
+  "https://www.tal83.com/img/safety-tip-height-training-never-stand-under-load.jpg",
+  "https://www.tal83.com/img/palm-trim.jpg",
+  "https://www.tal83.com/img/crane-basket-safety-tip-leveling-slopes.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "audio_url": "https://drive.google.com/uc?export=download&id=1Q4V-zTOrN_7VVD3TkRRHqgKJC7FOy8Ii",
+ "dub_voice": "Camila"
+}
