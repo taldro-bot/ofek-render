@@ -664,3 +664,11 @@ fr-tk08
 hi-tk08
 si-tk08
 am-tk08
+tkfull
+en-tkfull
+ar-tkfull
+ru-tkfull
+fr-tkfull
+hi-tkfull
+si-tkfull
+am-tkfull
