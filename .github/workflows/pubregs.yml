@@ -14,11 +14,15 @@ jobs:
       - uses: actions/checkout@v4
         with: { ref: out, path: out }
       - run: |
-          # 30.11 Tal "מאשר": 7 regulation topics x 8 languages -> new ids tkNN (no clash with older chapter ids)
+          # 30.11 Tal: one FULL regulations video per language (all 8 topics in a row) -> ids tkfull / <lang>-tkfull
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
           cd out; git config user.name "ofek-bot"; git config user.email "bot@tal83.com"
-          for n in 01 03 04 05 06 07 08; do
-            cp ../main/media/regs/regs$n.mp4 videos/tk$n.mp4; grep -qx "tk$n" upload.txt || echo "tk$n" >> upload.txt
-            for l in en ar ru fr hi si am; do cp ../main/media/regs/$l-regs$n.mp4 videos/$l-tk$n.mp4; grep -qx "$l-tk$n" upload.txt || echo "$l-tk$n" >> upload.txt; done
+          for l in he en ar ru fr hi si am; do
+            p=""; [ $l = he ] || p="$l-"; s="${p}sulam"; [ $l = he ] && s="sulam"
+            : > /tmp/l.txt
+            for v in ${p}tk01 $s ${p}tk03 ${p}tk04 ${p}tk05 ${p}tk06 ${p}tk07 ${p}tk08; do echo "file '$PWD/videos/$v.mp4'" >> /tmp/l.txt; done
+            ffmpeg -loglevel error -y -f concat -safe 0 -i /tmp/l.txt -c copy videos/${p}tkfull.mp4 && { grep -qx "${p}tkfull" upload.txt || echo "${p}tkfull" >> upload.txt; }
           done
-          git add videos upload.txt; git commit -qm "approved: 7 regulation topics, 8 languages"
+          ls -la videos/*tkfull.mp4
+          git add videos upload.txt; git commit -qm "full regulations video per language"
           for i in 1 2 3 4 5; do git push -q origin out && break; git pull -q --rebase origin out; sleep 5; done
