@@ -1,0 +1,21 @@
+{
+ "id": "am-tipb6b98938",
+ "title": "በቀላሉ በሚሰበር ጣሪያ ላይ ደህንነቱ የተጠበቀ ደረጃ",
+ "lines": [
+  "የዕለቱ ምክር: በከፍታ ላይ ሥራ: በቀላሉ በሚሰበር ጣሪያ ላይ ደህንነቱ የተጠበቀ ደረጃ",
+  "በቀላሉ በሚሰበር ጣሪያ ላይ፣ በተረጋጋ የደረጃ ሰሌዳዎች ላይ ብቻ ይንቀሳቀሱ፣ እና ከደህንነት ማሰሪያ እና ገመድ ጋር ወደ መልህቅ ነጥብ ያገናኙ።",
+  "ኦፌክ ኤት ታል ክሬንስ – በከፍታ ላይ የሥራ ስልጠና።"
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-basket-night.jpg",
+  "https://www.tal83.com/img/ziud-1.jpg"
+ ],
+ "lang": "am",
+ "voice": "am-ET-AmehaNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "የዕለቱ ምክር: በከፍታ ላይ ሥራ",
+ "maxlines": 8
+}

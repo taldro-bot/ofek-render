@@ -1,0 +1,21 @@
+{
+ "id": "fr-tipe384a31b",
+ "title": "Un évaluateur indépendant pour vos intérêts",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Un évaluateur indépendant pour vos intérêts",
+  "En cas de dommages matériels, un expert mandaté par vos soins examine minutieusement toutes les zones endommagées et veille à ce que l'évaluation représente fidèlement vos seuls intérêts.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-crane-jlm-street.jpg",
+  "https://www.tal83.com/img/crane-signalman-safety-guidelines.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}

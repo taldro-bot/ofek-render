@@ -1,0 +1,22 @@
+{
+ "id": "si-tipe384a31b",
+ "title": "ඔබේ උනන්දුව සඳහා ස්වාධීන තක්සේරුකරුවෙක්",
+ "lines": [
+  "අද දින උපදෙස: උස වැඩ: ඔබේ උනන්දුව සඳහා ස්වාධීන තක්සේරුකරුවෙක්",
+  "දේපල හානි සම්බන්ධයෙන්, ඔබ වෙනුවෙන් තක්සේරුකරුවෙකු හානියේ සියලු අංශ හොඳින් පරීක්ෂා කර",
+  "තක්සේරුව විශ්වාසවන්තව ඔබේ අවශ්‍යතා පමණක් නියෝජනය කරන බව සහතික කරයි.",
+  "ඔෆෙක් ඇට් ටාල් ක්‍රේන්ස් – උස වැඩ පුහුණුව."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-crane-jlm-street.jpg",
+  "https://www.tal83.com/img/crane-signalman-safety-guidelines.jpg"
+ ],
+ "lang": "si",
+ "voice": "si-LK-SameeraNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "අද දින උපදෙස: උස වැඩ",
+ "maxlines": 8
+}

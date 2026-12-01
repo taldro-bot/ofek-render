@@ -1,0 +1,21 @@
+{
+ "id": "tipb6b98938",
+ "title": "צעד בטוח על גג שביר",
+ "lines": [
+  "טיפ יומי לעבודה בגובה: צעד בטוח על גג שביר",
+  "בגג שביר נעים רק על גבי לוחות דריכה יציבים, ומתחברים עם רתמת בטיחות וחבל לנקודת עיגון.",
+  "אופק את טל מנופים – הדרכות עבודה בגובה."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-basket-night.jpg",
+  "https://www.tal83.com/img/ziud-1.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "טיפ יומי לעבודה בגובה",
+ "maxlines": 8
+}

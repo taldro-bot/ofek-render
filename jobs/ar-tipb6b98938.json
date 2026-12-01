@@ -1,0 +1,21 @@
+{
+ "id": "ar-tipb6b98938",
+ "title": "خطوة آمنة على سطح هش",
+ "lines": [
+  "نصيحة اليوم للعمل على ارتفاع: خطوة آمنة على سطح هش",
+  "على سطح هش، تحرك فقط على ألواح ثابتة، وقم بالربط بحزام أمان وحبل إلى نقطة تثبيت.",
+  "أوفيك وطال للرافعات – تدريب العمل على ارتفاع."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-basket-night.jpg",
+  "https://www.tal83.com/img/ziud-1.jpg"
+ ],
+ "lang": "ar",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "نصيحة اليوم للعمل على ارتفاع",
+ "maxlines": 8
+}
