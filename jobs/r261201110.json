@@ -1,0 +1,21 @@
+{
+ "id": "r261201110",
+ "title": "מנוף סל בבאר שבע – ככה עושים את זה נכון",
+ "lines": [
+  "קיבלנו קריאה מבאר שבע.",
+  "מודדים גובה ומרחק מהמדרכה, לא מהקיר.",
+  "מוסיפים שלושה עד ארבעה מטר ביטחון.",
+  "בודקים חוטי חשמל ומקום לתמיכות.",
+  "צריכים מנוף בבאר שבע? מתקשרים לטל."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-rehovot.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/bucket-crane-petah-tikva.jpg",
+  "https://www.tal83.com/img/safety-tip-working-at-height-basket-harness.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true
+}

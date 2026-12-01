@@ -1,0 +1,22 @@
+{
+ "id": "ru-r261201105",
+ "title": "Обучение работе на высоте для рабочих",
+ "lines": [
+  "Работа на высоте требует официального обучения.",
+  "По правилам Министерства труда – курс и удостоверение.",
+  "Страховочная привязь, лестницы, крыши, подъёмники и леса.",
+  "Теория и практика, понятно и просто.",
+  "Запись: Офек Эт Таль, 050-9081114."
+ ],
+ "photos": [
+  "assets/cities/ai2-place-c7230998-61b3-4a08-93f6-37ed9f986034.jpg",
+  "https://www.tal83.com/img/working-at-height-course-petah-tikva.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/crane-signalman-safety-guidelines.jpg"
+ ],
+ "lang": "ru",
+ "voice": "ru-RU-DmitryNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "foreign"
+}

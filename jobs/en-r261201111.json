@@ -1,0 +1,21 @@
+{
+ "id": "en-r261201111",
+ "title": "Cranes all over Israel",
+ "lines": [
+  "Today we are on a new job site.",
+  "We measure height and reach from the sidewalk, not the wall.",
+  "We check power lines and room for the outriggers.",
+  "Safe, fast and clean work.",
+  "Ofek et Tal Cranes — we come to you."
+ ],
+ "photos": [
+  "assets/cities/rehovot.jpg",
+  "https://www.tal83.com/img/boom-lift-rental-yehud.jpg",
+  "https://www.tal83.com/img/aerial-platform-rental-nes-ziona.jpg",
+  "https://www.tal83.com/img/boom-towers.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "+4%",
+ "presenter": true
+}
