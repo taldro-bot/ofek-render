@@ -1,0 +1,24 @@
+{
+ "id": "r261201108",
+ "title": "עבודה בגובה בלילה ובגשם",
+ "lines": [
+  "עבודה בגובה בלילה, ברוח או בגשם?",
+  "מותרת רק לפי הנחיות בטיחות בכתב מהמבצע.",
+  "וחייבת תאורה טובה – על המשטח, מהקרקע, או פנס על הקסדה.",
+  "מזג אוויר קשה? עוצרים וחושבים פעמיים.",
+  "אופק את טל מנופים."
+ ],
+ "photos": [
+  "assets/cities/ai3-petah-tikva.jpg",
+  "https://www.tal83.com/img/boom-lift-rental-yehud.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/aerial-lift-rental-shoham.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "regs",
+ "audio_url": "https://drive.google.com/uc?export=download&id=1WHSpmfijEJDeeQIM21yHaAA5c0w28aXa",
+ "dub_voice": "Bianca"
+}
