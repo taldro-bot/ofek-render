@@ -1,0 +1,24 @@
+{
+ "id": "r261202118",
+ "title": "נקודת עיגון – איפה?",
+ "lines": [
+  "איפה שמים נקודת עיגון?",
+  "גבוה ככל האפשר, ולא נמוך מהרגליים של העובד.",
+  "במקום שעומד בעומס של נפילה.",
+  "ובמיקום שלא יגרום לתנועת מטוטלת מסוכנת.",
+  "אופק את טל מנופים."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-modiin.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/hero-boom.jpg",
+  "https://www.tal83.com/img/aerial-work-platforms-tree-trimming-field-story.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "regs",
+ "audio_url": "https://drive.google.com/uc?export=download&id=1gOvdJU8y1v611PnusTrCQTz5uzsE98K3",
+ "dub_voice": "Hazel"
+}
