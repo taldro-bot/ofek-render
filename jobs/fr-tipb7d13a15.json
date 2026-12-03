@@ -1,0 +1,22 @@
+{
+ "id": "fr-tipb7d13a15",
+ "title": "Respect strict des procédures de travail",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Respect strict des procédures de travail",
+  "Travailler selon les procédures dans une installation de levage exige parfois des efforts",
+  "mais le respect des processus de travail corrects permet d'éviter les accidents et de sauver des vies.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/aerial-platform-rental-nes-ziona.jpg",
+  "https://www.tal83.com/img/aerial-lift-rental-shoham.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}

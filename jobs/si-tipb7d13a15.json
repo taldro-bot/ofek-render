@@ -1,0 +1,22 @@
+{
+ "id": "si-tipb7d13a15",
+ "title": "වැඩ පටිපාටි දැඩි ලෙස පිළිපැදීම",
+ "lines": [
+  "අද දින උපදෙස: උස වැඩ: වැඩ පටිපාටි දැඩි ලෙස පිළිපැදීම",
+  "එසවුම් පහසුකමක ක්‍රියා පටිපාටියට අනුව වැඩ කිරීමට සමහර විට උත්සාහයක් අවශ්‍ය වේ",
+  "නමුත් නිවැරදි වැඩ ක්‍රියාවලීන් පිළිපැදීමෙන් අනතුරු වළක්වන අතර ජීවිත බේරා ගනී.",
+  "ඔෆෙක් ඇට් ටාල් ක්‍රේන්ස් – උස වැඩ පුහුණුව."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/aerial-platform-rental-nes-ziona.jpg",
+  "https://www.tal83.com/img/aerial-lift-rental-shoham.jpg"
+ ],
+ "lang": "si",
+ "voice": "si-LK-SameeraNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "අද දින උපදෙස: උස වැඩ",
+ "maxlines": 8
+}

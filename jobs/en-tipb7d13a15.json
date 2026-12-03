@@ -1,0 +1,22 @@
+{
+ "id": "en-tipb7d13a15",
+ "title": "Strict adherence to work procedures",
+ "lines": [
+  "Daily work-at-height tip: Strict adherence to work procedures",
+  "Working according to procedure in a lifting facility sometimes requires effort",
+  "but adhering to correct work processes prevents accidents and saves lives.",
+  "Ofek et Tal Cranes – work at height training."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/aerial-platform-rental-nes-ziona.jpg",
+  "https://www.tal83.com/img/aerial-lift-rental-shoham.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Daily work-at-height tip",
+ "maxlines": 8
+}

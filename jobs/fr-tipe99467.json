@@ -1,0 +1,21 @@
+{
+ "id": "fr-tipe99467",
+ "title": "Collectez les factures pour chaque dépense",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Collectez les factures pour chaque dépense",
+  "Après un sinistre, conservez toutes les factures des travaux d'urgence et des réparations dans un dossier prévu à cet effet. Ces documents sont indispensables pour l'évaluation du bien immobilier.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-crane-jaffa-gate.jpg",
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}
