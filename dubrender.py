@@ -3,6 +3,10 @@ import json, os, sys, urllib.request
 MAN = os.environ.get('DUB_MANIFEST', '')
 done = set(open('state/dubbed.txt').read().split()) if os.path.exists('state/dubbed.txt') else set()
 pend = [x for x in open('state/pending.txt').read().split() if x not in done] if os.path.exists('state/pending.txt') else []
+# 4.12: non-Hebrew typewriter jobs (e.g. English parasha) use a free edge-tts voice – ready without Soniox
+edge = [x for x in open('state/pending_edge.txt').read().split() if x not in done] if os.path.exists('state/pending_edge.txt') else []
+for jid in edge:
+    if os.path.exists('jobs/%s.json' % jid): print(jid)
 if not MAN or not pend: sys.exit(0)
 man = json.loads(urllib.request.urlopen(urllib.request.Request('https://drive.google.com/uc?export=download&id=' + MAN, headers={'User-Agent': 'Mozilla/5.0'}), timeout=60).read() or b'{}')
 n = 0

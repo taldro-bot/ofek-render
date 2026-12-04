@@ -58,12 +58,14 @@ def render(j, voice):
     base = Image.new('RGB', (W, H), bg); d = ImageDraw.Draw(base)
     d.ellipse([W // 2 - 125, 150, W // 2 + 125, 400], fill=acc); circ = Image.new('RGBA', (230, 230), (255, 206, 60, 255)); circ.alpha_composite(head)
     base.paste(circ, (W // 2 - 115, 160), mask)
+    while d.textlength(j['title'], font=f_t) > W - 80 and f_t.size > 36: f_t = ImageFont.truetype(FONT, f_t.size - 4)   # 4.12 long titles fit
     tw = d.textlength(j['title'], font=f_t); d.text(((W - tw) / 2, 440), j['title'], font=f_t, fill=acc if dark else (176, 112, 0))
     d.rectangle([0, H - 170, W, H], fill=(18, 18, 20)); d.rectangle([0, H - 176, W, H - 170], fill=acc)
-    s = 'אופק את טל מנופים · 050-9081114 · tal83.com'; f_f = ImageFont.truetype(FONT, 42); sw = d.textlength(s, font=f_f)
+    he = j.get('lang', 'he') == 'he'
+    s = 'אופק את טל מנופים · 050-9081114 · tal83.com' if he else 'Ofek et Tal Cranes · +972-50-9081114 · tal83.com'; f_f = ImageFont.truetype(FONT, 42); sw = d.textlength(s, font=f_f)
     d.text(((W - sw) / 2, H - 122), s, font=f_f, fill=(255, 255, 255))
     frames = int(T * FPS); fdir = f'{TMP}/f'; os.makedirs(fdir, exist_ok=True)
-    def wrap(txt):   # wrap one Hebrew line to the width
+    def wrap(txt):   # wrap one line to the width (Hebrew RTL / English LTR)
         out, cur = [], ''
         for w_ in txt.split(' '):
             c2 = (cur + ' ' + w_).strip()
@@ -81,9 +83,9 @@ def render(j, voice):
         while rows and 600 + sum(h for _, h in rows) > H - 230: rows.pop(0)   # 21.11 scroll up when the page is full (long texts)
         y = 600
         for wl, h in rows:
-            lw = dr.textlength(wl, font=f_l); dr.text((W - 80 - lw, y), wl, font=f_l, fill=fg); y += h
+            lw = dr.textlength(wl, font=f_l); dr.text(((W - 80 - lw) if he else 80, y), wl, font=f_l, fill=fg); y += h
         y += 26
-        if (fi // 15) % 2 == 0 and k < len(sched): dr.rectangle([W - 86 - (0 if not k else 0), y - 104, W - 80, y - 40], fill=acc)   # blinking cursor
+        if (fi // 15) % 2 == 0 and k < len(sched): dr.rectangle([W - 86, y - 104, W - 80, y - 40] if he else [80, y - 104, 86, y - 40], fill=acc)   # blinking cursor
         im.save(f'{fdir}/{fi:05d}.jpg', quality=90)
     ck = f'{TMP}/clicks.wav'; clicks(ck, times, T)
     out = os.path.join(OUT, j['id'] + '.mp4')
@@ -91,11 +93,15 @@ def render(j, voice):
          '[1:a]adelay=500|500,volume=1.5[v];[2:a]volume=0.45[c];[v][c]amix=inputs=2:duration=longest:normalize=0[a]',
          '-map', '0:v', '-map', '[a]', '-t', f'{T:.2f}', '-c:v', 'libx264', '-preset', 'medium', '-crf', '22', '-pix_fmt', 'yuv420p',
          '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', out])
-    json.dump({'id': j['id'], 'title': j['title'] + ' | טל מאופק את טל מנופים', 'lines': j['lines'], 'lang': 'he', 'kind': 'diary'},
+    json.dump({'id': j['id'], 'title': j['title'] + (' | טל מאופק את טל מנופים' if he else ' | Tal, Ofek et Tal Cranes'), 'lines': j['lines'], 'lang': j.get('lang', 'he'), 'kind': 'diary'},
               open(os.path.join(OUT, j['id'] + '.json'), 'w', encoding='utf-8'), ensure_ascii=False)
 
 
 if __name__ == '__main__':
     if sys.argv[1] == 'new': new_job()
     else:
-        j = json.load(open(sys.argv[2])); v = f'{TMP}/voice.mp3'; urllib.request.urlretrieve(j['audio_url'], v); render(j, v)
+        j = json.load(open(sys.argv[2])); v = f'{TMP}/voice.mp3'
+        if j.get('tts') == 'edge':   # 4.12: free male voice for non-Hebrew versions (English parasha)
+            run(['edge-tts', '--voice', j.get('voice', 'en-US-GuyNeural'), '--rate=-4%', '--text', ' '.join(j['lines']), '--write-media', v])
+        else: urllib.request.urlretrieve(j['audio_url'], v)
+        render(j, v)
