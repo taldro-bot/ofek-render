@@ -1,0 +1,19 @@
+# 4.12 Tal: every music/font file and where it comes from. tools/copyright_check.py fails if anything is missing.
+# own: <generator>  = synthesized by our code (no samples, original melodies)
+# public-domain: <what> · ofl: / apache: = free font licences
+music/arabic1.mp3 own: tools/arabic_music.py
+music/arabic2.mp3 own: tools/arabic_music.py
+music/arabic3.mp3 own: tools/arabic_music.py
+music/maoz1.mp3 own: tools/maoz.py (Maoz Tzur – traditional melody, public domain)
+music/maoz2.mp3 own: tools/maoz.py (Maoz Tzur – traditional melody, public domain)
+music/maoz3.mp3 own: tools/maoz.py (Maoz Tzur – traditional melody, public domain)
+music/synth80s1.mp3 own: tools/synth80s.py
+music/synth80s2.mp3 own: tools/synth80s.py
+music/synth80s3.mp3 own: tools/synth80s.py
+music/upbeat1.wav own: tools/synth80s.py
+fonts/Heebo.ttf ofl: Google Fonts
+fonts/OpenSans.ttf ofl: Google Fonts
+fonts/NotoSansArabic.ttf ofl: Google Fonts
+fonts/NotoSansEthiopic.ttf ofl: Google Fonts
+fonts/NotoSansDevanagari.ttf ofl: Google Fonts
+fonts/NotoSansThai.ttf ofl: Google Fonts

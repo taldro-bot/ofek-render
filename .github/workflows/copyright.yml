@@ -1,0 +1,13 @@
+# 4.12 Tal: copyright check on every change of music/fonts (and weekly). A failure shows in healthCloud -> mail to Tal.
+name: copyright
+on:
+  push:
+    paths: ['assets/music/**', 'assets/fonts/**', 'assets/LICENSES.txt']
+  schedule: [{ cron: '17 5 * * 0' }]
+  workflow_dispatch:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/copyright_check.py

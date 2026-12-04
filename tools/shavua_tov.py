@@ -1,6 +1,6 @@
 """4.12 Tal: weekly "שבוע טוב" TikToks, posted 30 min after Shabbat ends (Buffer script shavuaFill_).
 Two versions: crane available tomorrow (c) / working-at-height instructor (t), 12 languages.
-Output media/shavua/shavua-{c,t}-{lang}.mp4 (12 s, 1080x1920).
+Output media/shavua/sv30-{c,t}-{lang}.mp4 (30 s, 1080x1920, 3 photos, original 80s synth music tools/synth80s.py).
   python3 tools/shavua_tov.py [c|t] [lang]"""
 import os, sys, subprocess, random
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -74,7 +74,7 @@ def block(d, y, text, lang, size, fill, maxw=940, w='Bold', shadow=True):
     return y
 
 
-def card(kind, lang):
+def card(kind, lang, parts='abc'):
     t = T[lang]
     im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     # night gradient panel (motzaei Shabbat)
@@ -82,25 +82,30 @@ def card(kind, lang):
     for yy in range(H):
         a = int(150 + 70 * (yy / H) ** 0.8)
         pd.line([(0, yy), (W, yy)], fill=(8, 18, 48, min(a, 215)))
-    im.alpha_composite(pan)
+    if 'a' in parts: im.alpha_composite(pan)
     # stars
     rnd = random.Random(hash(lang) & 0xffff)
-    for _ in range(70):
+    for _ in range(70 if 'a' in parts else 0):
         x, y, r = rnd.randint(0, W), rnd.randint(0, 520), rnd.choice([1, 1, 2, 2, 3])
         d.ellipse([x - r, y - r, x + r, y + r], fill=(255, 250, 220, rnd.randint(120, 255)))
     try:
         logo = Image.open(os.path.join(ROOT, 'assets', 'logo_badge.png')).convert('RGBA'); logo.thumbnail((230, 230))
-        im.alpha_composite(logo, ((W - logo.width) // 2, 120))
+        if 'a' in parts: im.alpha_composite(logo, ((W - logo.width) // 2, 120))
     except Exception: pass
     y = 400
+    full = d
+    dn = ImageDraw.Draw(Image.new('RGBA', (W, H)))   # measuring-only canvas for parts not drawn
+    d = full if 'a' in parts else dn
     y = block(d, y, t[0], lang, 118, (255, 214, 64, 255))
     y += 50
+    d = full if 'b' in parts else dn
     if kind == 'c':
         y = block(d, y, t[1], lang, 92, (255, 255, 255, 255))
     else:
         y = block(d, y, t[2], lang, 76, (255, 255, 255, 255))
         y += 20
         y = block(d, y, t[3], lang, 50, (220, 232, 255, 255), w='Medium')
+    d = full if 'c' in parts else dn
     # phone pill
     y = max(y + 60, 1180)
     pf = font('en', 96); pw = d.textlength(PHONE, font=pf)
@@ -114,18 +119,27 @@ def card(kind, lang):
     return im
 
 
-def render(kind, lang, bg):
+def render(kind, lang, bgs, secs=30):
     os.makedirs(OUT, exist_ok=True)
-    tmp = os.path.join(OUT, '_card-%s-%s.png' % (kind, lang)); card(kind, lang).save(tmp)
-    out = os.path.join(OUT, 'shavua-%s-%s.mp4' % (kind, lang))
-    music = os.path.join(ROOT, 'assets', 'music', 'arabic%d.mp3' % (1 + LANGS.index(lang) % 3) if lang in ('ar', 'fa') else 'upbeat1.wav')
-    fc = ("[0:v]scale=1188:2112:force_original_aspect_ratio=increase,crop=1188:2112,zoompan=z='min(zoom+0.0007,1.08)':d=360:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=1080x1920:fps=30,"
-          "boxblur=2:1[bg];[1:v]format=rgba,fade=in:st=0.4:d=1.0:alpha=1[c];[bg][c]overlay=0:0,format=yuv420p,fade=in:st=0:d=0.5,fade=out:st=11.4:d=0.6[v]")
-    cmd = ['ffmpeg', '-v', 'error', '-y', '-loop', '1', '-framerate', '30', '-i', bg, '-loop', '1', '-framerate', '30', '-i', tmp,
-           '-stream_loop', '-1', '-i', music, '-filter_complex', fc, '-map', '[v]', '-map', '2:a', '-t', '12',
-           '-af', 'afade=in:d=0.5,afade=out:st=11:d=1,volume=0.8', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '22', '-c:a', 'aac', '-b:a', '128k',
-           '-movflags', '+faststart', out]
-    subprocess.run(cmd, check=True); os.remove(tmp); return out
+    tmp = [os.path.join(OUT, '_card-%s-%s-%s.png' % (kind, lang, p)) for p in 'abc']
+    for p, f in zip('abc', tmp): card(kind, lang, p).save(f)
+    out = os.path.join(OUT, 'sv30-%s-%s.mp4' % (kind, lang))
+    music = os.path.join(ROOT, 'assets', 'music', 'synth80s%d.mp3' % (1 + (LANGS.index(lang) + (kind == 't')) % 3))
+    seg = secs / 3 + 1
+    zp = "scale=1188:2112:force_original_aspect_ratio=increase,crop=1188:2112,zoompan=z='min(zoom+0.0006,1.08)':d=%d:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=1080x1920:fps=30,boxblur=2:1,setsar=1" % int(seg * 30)
+    fc = ("[0:v]%s[b0];[1:v]%s[b1];[2:v]%s[b2];" % (zp, zp, zp) +
+          "[b0][b1]xfade=transition=fade:duration=1:offset=%.2f[x1];[x1][b2]xfade=transition=fade:duration=1:offset=%.2f[bg];" % (secs / 3 - .5, 2 * secs / 3 - 1) +
+          "[3:v]format=rgba,fade=in:st=0.3:d=0.9:alpha=1[ca];[4:v]format=rgba,fade=in:st=1.6:d=0.8:alpha=1[cb];[5:v]format=rgba,fade=in:st=3.0:d=0.8:alpha=1[cc];"
+          "[bg][ca]overlay=0:0[o1];[o1][cb]overlay=0:0[o2];[o2][cc]overlay=0:0,format=yuv420p,fade=in:st=0:d=0.5,fade=out:st=%.2f:d=0.8[v]" % (secs - .8))
+    cmd = ['ffmpeg', '-v', 'error', '-y']
+    for bg in bgs: cmd += ['-loop', '1', '-framerate', '30', '-t', str(seg), '-i', bg]
+    for f in tmp: cmd += ['-loop', '1', '-framerate', '30', '-i', f]
+    cmd += ['-i', music, '-filter_complex', fc, '-map', '[v]', '-map', '6:a', '-t', str(secs),
+            '-af', 'afade=in:d=0.3,afade=out:st=%d:d=1.5,volume=0.9' % (secs - 1.5), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '23', '-c:a', 'aac', '-b:a', '160k',
+            '-movflags', '+faststart', out]
+    subprocess.run(cmd, check=True)
+    for f in tmp: os.remove(f)
+    return out
 
 
 if __name__ == '__main__':
@@ -133,5 +147,6 @@ if __name__ == '__main__':
     langs = [sys.argv[2]] if len(sys.argv) > 2 else LANGS
     bgs = sorted(f for f in os.listdir(os.path.join(ROOT, 'assets', 'cities')) if f.startswith('ai4-bama'))
     for k in kinds:
-        for i, l in enumerate(langs):
-            print(render(k, l, os.path.join(ROOT, 'assets', 'cities', bgs[(i + (k == 't') * 5) % len(bgs)])))
+        for l in langs:
+            i = LANGS.index(l) * 3 + (k == 't') * 7
+            print(render(k, l, [os.path.join(ROOT, 'assets', 'cities', bgs[(i + j) % len(bgs)]) for j in range(3)]))
