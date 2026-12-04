@@ -33,6 +33,22 @@ T = {
 }
 LANGS = list(T)
 
+# 5.12 Tal: Thursday night "חמישי שמח" (kind h): [greeting, headline, sub, closing]
+TH = {
+ 'he': ['חמישי שמח!', 'מנוף לשישי – רק במקרים דחופים', 'רק אם אין חניה ביום חול, המקום בעייתי והעבודה מורכבת. אחרת – שחררו, לכו לנוח, תאגרו כוחות!', 'יום ראשון חוזרים בעוצמה!'],
+ 'en': ['Happy Thursday!', 'Crane for Friday – urgent cases only', "Only if there's no weekday parking, the site is tricky and the job is complex. Otherwise – relax, rest, recharge!", "Sunday we're back at full power!"],
+ 'ar': ['خميس سعيد!', 'رافعة ليوم الجمعة – للحالات العاجلة فقط', 'فقط إذا لم يتوفر موقف في أيام الأسبوع، والمكان صعب والعمل معقد. غير ذلك – استرخوا، ارتاحوا واجمعوا قواكم!', 'يوم الأحد نعود بكل قوة!'],
+ 'ru': ['Счастливого четверга!', 'Автовышка на пятницу – только срочно', 'Только если в будни нет парковки, место сложное и работа непростая. Иначе – отдыхайте и набирайтесь сил!', 'В воскресенье возвращаемся с новой силой!'],
+ 'fr': ['Bon jeudi !', 'Nacelle pour vendredi – urgences uniquement', "Seulement s'il n'y a pas de stationnement en semaine, que l'endroit est difficile et le travail complexe. Sinon – reposez-vous, rechargez les batteries !", 'Dimanche, on revient en force !'],
+ 'am': ['መልካም ሐሙስ!', 'ለአርብ ክሬን – ለአስቸኳይ ጉዳዮች ብቻ', 'በሳምንቱ ቀናት ማቆሚያ ከሌለ፣ ቦታው አስቸጋሪ እና ሥራው ውስብስብ ከሆነ ብቻ። ካልሆነ – ዘና በሉ፣ እረፉ፣ ኃይል አሰባስቡ!', 'እሑድ በሙሉ ኃይል እንመለሳለን!'],
+ 'hi': ['गुरुवार मुबारक!', 'शुक्रवार के लिए क्रेन – केवल आपात स्थिति में', 'केवल तभी जब सप्ताह के दिनों में पार्किंग न हो, जगह मुश्किल हो और काम जटिल हो। वरना – आराम कीजिए, ताकत जुटाइए!', 'रविवार को हम पूरी ताकत से लौटेंगे!'],
+ 'ro': ['Joi fericită!', 'Macara pentru vineri – doar urgențe', 'Doar dacă nu există parcare în zilele lucrătoare, locul e dificil și lucrarea complexă. Altfel – odihniți-vă, adunați puteri!', 'Duminică revenim în forță!'],
+ 'zh': ['周四快乐！', '周五吊车——仅限紧急情况', '仅当工作日无法停车、场地困难且工程复杂时。否则——放松休息，养精蓄锐！', '周日我们全力回归！'],
+ 'th': ['สุขสันต์วันพฤหัสบดี!', 'เครนวันศุกร์ – เฉพาะกรณีเร่งด่วน', 'เฉพาะเมื่อไม่มีที่จอดในวันธรรมดา สถานที่ยากและงานซับซ้อน มิฉะนั้น – พักผ่อน เติมพลังให้เต็มที่!', 'วันอาทิตย์เรากลับมาเต็มกำลัง!'],
+ 'es': ['¡Feliz jueves!', 'Grúa para el viernes – solo urgencias', 'Solo si no hay estacionamiento entre semana, el lugar es complicado y el trabajo complejo. Si no – descansen, ¡recarguen energías!', '¡El domingo volvemos con toda la fuerza!'],
+ 'fa': ['پنجشنبه خوش!', 'جرثقیل برای جمعه – فقط موارد فوری', 'فقط اگر در روزهای کاری جای پارک نیست، محل دشوار است و کار پیچیده. وگرنه – استراحت کنید و انرژی بگیرید!', 'یکشنبه با تمام قوا برمی‌گردیم!'],
+}
+
 
 def font(lang, size, w='Bold'):
     name = FONT.get(lang, 'OpenSans')
@@ -96,10 +112,14 @@ def card(kind, lang, parts='abc'):
     full = d
     dn = ImageDraw.Draw(Image.new('RGBA', (W, H)))   # measuring-only canvas for parts not drawn
     d = full if 'a' in parts else dn
-    y = block(d, y, t[0], lang, 118, (255, 214, 64, 255))
+    y = block(d, y, (TH[lang][0] if kind == 'h' else t[0]), lang, 118, (255, 214, 64, 255))
     y += 50
     d = full if 'b' in parts else dn
-    if kind == 'c':
+    if kind == 'h':
+        y = block(d, y - 20, TH[lang][1], lang, 74, (255, 255, 255, 255))
+        y = block(d, y + 14, TH[lang][2], lang, 44, (220, 232, 255, 255), w='Medium')
+        y = block(d, y + 14, TH[lang][3], lang, 60, (255, 214, 64, 255))
+    elif kind == 'c':
         y = block(d, y, t[1], lang, 92, (255, 255, 255, 255))
     else:
         y = block(d, y, t[2], lang, 76, (255, 255, 255, 255))
@@ -107,7 +127,7 @@ def card(kind, lang, parts='abc'):
         y = block(d, y, t[3], lang, 50, (220, 232, 255, 255), w='Medium')
     d = full if 'c' in parts else dn
     # phone pill
-    y = max(y + 60, 1180)
+    y = max(y + 50, 1180)
     pf = font('en', 96); pw = d.textlength(PHONE, font=pf)
     d.rounded_rectangle([(W - pw) / 2 - 50, y, (W + pw) / 2 + 50, y + 150], 75, fill=(255, 196, 0, 255))
     d.text(((W - pw) / 2, y + 14), PHONE, font=pf, fill=(10, 20, 50, 255))
@@ -124,7 +144,7 @@ def render(kind, lang, bgs, secs=30):
     tmp = [os.path.join(OUT, '_card-%s-%s-%s.png' % (kind, lang, p)) for p in 'abc']
     for p, f in zip('abc', tmp): card(kind, lang, p).save(f)
     out = os.path.join(OUT, 'sv30-%s-%s.mp4' % (kind, lang))
-    music = os.path.join(ROOT, 'assets', 'music', 'synth80s%d.mp3' % (1 + (LANGS.index(lang) + (kind == 't')) % 3))
+    music = os.path.join(ROOT, 'assets', 'music', 'synth80s%d.mp3' % (1 + (LANGS.index(lang) + {'c': 0, 't': 1, 'h': 2}[kind]) % 3))
     seg = secs / 3 + 1
     zp = "scale=1188:2112:force_original_aspect_ratio=increase,crop=1188:2112,zoompan=z='min(zoom+0.0006,1.08)':d=%d:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=1080x1920:fps=30,boxblur=2:1,setsar=1" % int(seg * 30)
     fc = ("[0:v]%s[b0];[1:v]%s[b1];[2:v]%s[b2];" % (zp, zp, zp) +
@@ -143,10 +163,10 @@ def render(kind, lang, bgs, secs=30):
 
 
 if __name__ == '__main__':
-    kinds = [sys.argv[1]] if len(sys.argv) > 1 else ['c', 't']
+    kinds = [sys.argv[1]] if len(sys.argv) > 1 else ['c', 't', 'h']
     langs = [sys.argv[2]] if len(sys.argv) > 2 else LANGS
     bgs = sorted(f for f in os.listdir(os.path.join(ROOT, 'assets', 'cities')) if f.startswith('ai4-bama'))
     for k in kinds:
         for l in langs:
-            i = LANGS.index(l) * 3 + (k == 't') * 7
+            i = LANGS.index(l) * 3 + {'c': 0, 't': 7, 'h': 4}[k]
             print(render(k, l, [os.path.join(ROOT, 'assets', 'cities', bgs[(i + j) % len(bgs)]) for j in range(3)]))
