@@ -349,7 +349,10 @@ def main(job_path):
              '-map', '[x]', '-ar', '44100', '-ac', '2', n2])
         narr = n2
     # music (quiet, under the voice) + whoosh on every transition
-    music = os.path.join(ROOT, job.get('music', 'assets/music/upbeat1.wav'))
+    dm = 'assets/music/upbeat1.wav'
+    if job.get('lang') == 'ar' or str(job.get('id', '')).startswith('ar-'):   # 4.12 Tal: Arabic videos get original Mediterranean/Arabic music (tools/arabic_music.py)
+        dm = 'assets/music/arabic%d.mp3' % (1 + sum(map(ord, str(job.get('id', '')))) % 3)
+    music = os.path.join(ROOT, job.get('music', dm))
     sfx = os.path.join(ROOT, 'assets', 'sfx', 'whoosh.wav')
     audio = os.path.join(tmp, 'mix.wav')
     ins = ['-i', narr]; fl = []; mixin = ['[0:a]']
