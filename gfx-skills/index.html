@@ -1,0 +1,139 @@
+<title>סקילים לגרפיקה</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;800&family=Secular+One&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday work tool for Tal, a crane operator who makes his own AI graphics
+   IDEA a crane operator's job board: black-yellow boom stripes, each skill a work card with its sample shot
+   PICTURE the chosen skill's sample image, large, beside its prompt
+   COLOUR asphalt #16181c ground, crane yellow #f5b800, off-white paper, one safety orange accent
+   TYPE Secular One display + Heebo text
+   LAYOUT laptop: list of skills on the right, big sample + prompt on the left; phone: chips row, sample, prompt */
+:root{color-scheme:light dark;--bg:light-dark(#f4f1ea,#16181c);--ink:light-dark(#16181c,#f1eee6);--paper:light-dark(#ffffff,#22252b);--line:light-dark(#d9d3c4,#3a3e46);--y:#f5b800;--o:#ff6a1a;--mut:light-dark(#5b5f66,#a9adb5)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Heebo,Arial,sans-serif;overflow-x:clip;direction:rtl}
+.top{background:#16181c;color:#f1eee6;padding-block:18px 14px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));border-bottom:10px solid;border-image:repeating-linear-gradient(-45deg,#f5b800 0 18px,#16181c 18px 36px) 10}
+h1{font:400 clamp(30px,4.4vw,46px)/1.05 'Secular One',Heebo,sans-serif;margin:0;letter-spacing:-.01em}
+.top p{margin:6px 0 0;color:#c9ccd2;max-width:70ch}
+.wrap{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:22px;padding-block:22px 40px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));max-width:1340px;margin:0 auto}
+nav{display:flex;flex-direction:column;gap:14px}
+.cat{font-weight:800;font-size:15px;margin:4px 0 2px;color:var(--mut)}
+.sk{display:flex;gap:10px;align-items:center;width:100%;text-align:right;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:6px;cursor:pointer;color:inherit;font:inherit}
+.sk img{width:52px;height:64px;object-fit:cover;border-radius:6px;flex:none}
+.sk b{display:block;font-size:15px;line-height:1.25}
+.sk small{color:var(--mut);font-size:13px}
+.sk[aria-current=true]{border-color:var(--y);box-shadow:inset -5px 0 0 var(--y)}
+.sk:hover{border-color:var(--o)}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:22px;align-items:start}
+.shot{position:sticky;top:12px;background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.shot img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;background:#2a2d33}
+.shot .cap{padding:10px 14px;font-size:14px;color:var(--mut)}
+.tag{display:inline-block;background:var(--y);color:#16181c;font-weight:800;font-size:13px;border-radius:6px;padding:2px 8px;margin-left:6px}
+.tag.o{background:var(--o);color:#fff}
+.det h2{font:400 clamp(26px,3vw,36px)/1.1 'Secular One',Heebo,sans-serif;margin:0 0 6px}
+.det .use{margin:0 0 14px;color:var(--mut)}
+.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(12em,1fr));gap:10px;margin-bottom:12px}
+label{display:flex;flex-direction:column;gap:4px;font-weight:600;font-size:14px}
+input{font:16px Heebo,Arial,sans-serif;padding:9px 10px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink)}
+.pr{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px;white-space:pre-wrap;direction:ltr;text-align:left;font:14px/1.55 ui-monospace,Consolas,monospace;max-height:52vh;overflow:auto;overflow-wrap:anywhere}
+.bar{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
+.btn{background:var(--y);color:#16181c;border:0;border-radius:10px;padding:11px 18px;font:800 16px Heebo,Arial,sans-serif;cursor:pointer;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.btn.s{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn:active{transform:translateY(1px)}
+.rules{border-right:5px solid var(--o);background:var(--paper);border-radius:8px;padding:10px 14px;margin-top:14px;font-size:15px}
+.rules ul{margin:4px 0 0;padding-right:18px}
+.note{font-size:13px;color:var(--mut);margin-top:8px}
+@media(max-width:900px){.wrap{grid-template-columns:minmax(0,1fr)}nav{flex-direction:row;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.cat{display:none}.sk{flex:0 0 220px;scroll-snap-align:start}}
+@media(max-width:640px){main{grid-template-columns:minmax(0,1fr)}.shot{position:static}.shot img{aspect-ratio:4/3}}
+</style>
+
+<header class="top">
+  <h1>סקילים לגרפיקה – אופק את טל</h1>
+  <p>בוחרים סקיל, ממלאים פרטים, מעתיקים את הפרומפט ל-Gemini או ל-Dreamina. ליד כל סקיל יש דוגמה.</p>
+</header>
+
+<div class="wrap">
+  <nav id="nav" aria-label="רשימת סקילים"></nav>
+  <main>
+    <figure class="shot" style="margin:0"><img id="img" alt=""><figcaption class="cap" id="cap"></figcaption></figure>
+    <section class="det">
+      <h2 id="ttl"></h2>
+      <p class="use" id="use"></p>
+      <div class="fields" id="fields"></div>
+      <div class="pr" id="pr"></div>
+      <div class="bar">
+        <button class="btn" id="copy" type="button">העתקת הפרומפט</button>
+        <a class="btn s" id="open" href="https://gemini.google.com/app" target="_blank" rel="noopener">פתיחה ב-Gemini</a>
+      </div>
+      <div class="rules"><b>חוקי ברזל לכל תמונה של העסק</b>
+        <ul>
+          <li>בלי לוגו, בלי שם מותג ובלי טקסט מומצא. סמלי יצרן על המשאית – טשטוש אליפטי רך.</li>
+          <li>עובד בגובה: קסדה ורתמה מלאה מחוברת, תמיד רואים. הסל מחובר ישר לקצה הזרוע, בלי שרשראות.</li>
+          <li>מנוף לא עומד עם הגב לכותל או לחומות. באתר כותבים "הדמיה".</li>
+          <li>אחרי ההורדה: מיתוג – הקריקטורה של טל בפינה + פס "אופק את טל מנופים · 050-9081114".</li>
+        </ul>
+      </div>
+      <p class="note">תמונות עם "סקיצת סגנון" הן ציור הדגמה שלי, לא תוצאה אמיתית. כשתייצר תמונה טובה – שלח לי ואחליף.</p>
+    </section>
+  </main>
+</div>
+
+<script>
+{
+const S = [
+ {c:'מנופים – השטח שלנו',id:'sugei',t:'צילום שטח – מנוף זרוע ישראלי',img:'img/sugei-ai-hiab.jpg',tool:'Gemini · 4:5',use:'לדפי שירות, סוגי מנופים ומאמרים. הסגנון שאישרת כ"מושלם".',f:[['LOAD','מה מרימים','ארגז רעפים'],['TARGET','לאן','מרפסת בקומה 3']],
+  p:'Ultra-realistic photo, 4:5. A truck-mounted knuckle-boom loader crane typical of Israel: black boom sections with bright yellow parts, folding articulated arm, lifting {LOAD} with a hook and chain slings onto {TARGET} of a 3-story Jerusalem-stone building. No personnel basket. White truck, hydraulic outriggers deployed on steel pads, orange cones, operator standing beside with a radio remote. Israeli city street, morning light. Shot on a 35mm lens, natural colors. No logos, no brand names, no text anywhere.'},
+ {c:'מנופים – השטח שלנו',id:'city',t:'הפרומפט המושלם – עיר',img:'img/ai-jib-telaviv.jpg',tool:'Gemini · 4:5',use:'לדפי ערים (כל הארץ). מחליפים עיר ונוף מזוהה.',f:[['CITY','עיר','Tel Aviv'],['SCENE','נוף העיר','white Bauhaus-style building, palm trees']],
+  p:'Ultra-realistic photo, 4:5. Large truck-mounted knuckle-boom crane typical of Israel, black boom with bright yellow parts, with an extra folding jib, reaching over a wall to lift an air-conditioning unit onto the rooftop of a {SCENE} in {CITY}. Outriggers on steel pads, orange cones, operator with radio remote, {CITY} street, morning light, 35mm. No logos, no brand names, no text.'},
+ {c:'מנופים – השטח שלנו',id:'sign',t:'מנוף סל – עבודה בגובה',img:'img/ai-basket-sign.jpg',tool:'Gemini · 4:5',use:'לשלטים, גיזום, תאורה ועבודות גובה.',f:[['JOB','העבודה','installing a large shop sign'],['CITY','עיר','Jerusalem']],
+  p:'Ultra-realistic photo, 4:5. Truck-mounted crane with a personnel basket attached directly to the boom tip (no chains), black and yellow boom, {JOB} on a building in {CITY}. The worker in the basket wears a helmet and a full-body harness clipped to the basket anchor point. Outriggers on steel pads, orange cones, Israeli street, morning light, 35mm. No logos, no brand names, no text.'},
+ {c:'מנופים – השטח שלנו',id:'brand',t:'תמונת עיר ממותגת',img:'img/city-branded.jpg',tool:'אחרי ההפקה',use:'כל תמונה שעולה לרשתות עוברת מיתוג. Claude עושה את זה בקוד (brand_image.py).',f:[],
+  p:'שלבים:\n1. מייצרים תמונה באחד הסקילים.\n2. שולחים ל-Claude: "תמתג".\n3. מתקבלת: קריקטורת טל בפינה שמאל (כל השיער נראה), פס שחור-צהוב "אופק את טל מנופים", tal83.com · 050-9081114.\n4. סמלי יצרן על המשאית מטושטשים.'},
+ {c:'מנופים – השטח שלנו',id:'blow',t:'הפקה מקצועית / BLOW MIND',img:'img/blow-tlv.jpg',tool:'Gemini · 3–4 תמונות באותה שיחה',use:'3–4 תמונות של אותו אדם ואותו מנוף, ו-Claude עורך מהן סרטון עם האצה, זום וסאונד אמיתי.',f:[['CITY','עיר','Tel Aviv'],['MOMENT','רגע השיא','the basket rises above the rooftops at sunset']],
+  p:'Ultra-realistic cinematic photo, 9:16. Same man, same crane in every image of this chat. A worker in a helmet and full harness clipped to a personnel basket attached directly to the tip of a black-and-yellow truck crane, {CITY}. Image 1: wide street shot, outriggers on pads. Image 2: close-up of the carabiner clicking onto the anchor. Image 3: {MOMENT}. Image 4: low angle hero shot of the operator with radio remote. Natural light, 35mm, film grain. No logos, no brand names, no text.'},
+ {c:'מנופים – השטח שלנו',id:'dreamina',t:'Dreamina – וידאו 5 שניות',img:'img/dreamina-jlm.jpg',tool:'Dreamina · 9:16 · 720P · 5 שנ׳',use:'מעלים תמונה מהשטח ומקבלים קטע וידאו. 4 קטעים = סרטון 30 שניות עם סלוגן.',f:[['CITY','עיר','Jerusalem']],
+  p:'Realistic slow camera move in {CITY}. The personnel basket is attached directly to the end of the crane arm, no chains. The worker wears a helmet and a harness clipped to the basket. The arm rises slowly and smoothly. Real street sound, light wind, distant traffic. No text, no logo.'},
+ {c:'חגים',id:'hreal',t:'חנוכה ריאליסטי בירושלים',img:'img/hanukkah-real.jpg',tool:'Gemini · 9:16',use:'סל מדליק חנוכייה ענקית. המנוף לא עם הגב לכותל.',f:[['NIGHT','נר','third']],
+  p:'Ultra-realistic night photo, 9:16. Old City walls of Jerusalem lit golden. A truck crane with a personnel basket raises a worker in a helmet and full harness to light the {NIGHT} candle of a giant golden public Hanukkiah. The crane faces the walls respectfully. Families watching, warm light, 35mm, film grain. No logos, no brand names, no text.'},
+ {c:'חגים',id:'hpro',t:'חנוכה – הפקה מקצועית',img:'img/hanukkah-pro.jpg',tool:'Gemini · 4 סצנות',use:'4 סצנות לסרטון עם קריינות והבהוב אש.',f:[],
+  p:'Four ultra-realistic cinematic 9:16 images, same place and same people: 1) dusk over Jerusalem stone, 2) a crane basket rising toward a giant Hanukkiah, 3) close-up of the flame being lit by a worker in helmet and harness, 4) wide shot of all candles burning and the crowd. Warm gold and deep blue. No logos, no text.'},
+ {c:'חגים',id:'hdraw',t:'חנוכה מצויר – נר ליום',img:'img/hanukkah-drawn.jpg',tool:'קוד (Claude)',use:'סדרת 8 ימים, כל נר ביומו. Claude מייצר בקוד, בלי עלות.',f:[],
+  p:'לבקש מ-Claude: "סרטון נר X מצויר" – רקע לילה, קו רקיע, חנוכייה זהובה, מנוף לבן עם סל מדליק, קריקטורה + פס מותג.'},
+ {c:'חגים',id:'candle',t:'מטפס מיניאטורי על נר חנוכה',img:'img/sk-candle.jpg',sk:1,tool:'Gemini / ChatGPT · 4:5 · תמונת פנים',use:'מעלים תמונת פנים. מתאים לנו: חבל, רתמה, עבודה בגובה.',f:[],
+  p:'Create an ultra-photorealistic cinematic miniature climbing adventure using the uploaded face as the sole identity reference. The miniature adventurer is rappelling down the vertical wax wall of an enormous royal-blue Hanukkah candle. Both boots pressed against the candle, knees bent, leaning back in a realistic rappelling position, hands on a climbing rope connected to his safety harness, helmet on. Streams of melted wax flow down like waterfalls, a huge golden flame burns above. Glowing golden Hanukkiah in the background, dramatic low-angle macro photography, blue-and-gold lighting, vertical 4:5. Ropes only: no surfboard, no skis.'},
+ {c:'חגים',id:'sufg',t:'סופגניות ברחוב – וידאו',img:'img/sk-sufganiyot.jpg',sk:1,tool:'וידאו · 9:16',use:'סצנת חג חמה עם תנועה עדינה.',f:[['WHO','מי בתמונה','a joyful woman in her late 30s with shoulder-length brown hair']],
+  p:'Vertical cinematic shot of {WHO}, wearing a long camel coat and scarf, standing on a cobblestone street at evening in front of illuminated historic stone arches and festive market stalls with warm string lights. Powdered-sugar sufganiyot with red jam bounce and float playfully around; she laughs and catches one in both hands, smiling toward the camera. Hebrew text "חנוכה שמח" in the upper sky, warm festive light, subtle camera push-in, realistic motion.'},
+ {c:'חגים',id:'cal',t:'לוח שנה מיניאטורי – דצמבר 2026',img:'img/sk-calendar.jpg',sk:1,tool:'Gemini · 3:4 · תמונת פנים',use:'31 מיניאטורות שלך, לוח עברי מימין לשמאל. ראשון בימין.',f:[],
+  p:'Using the uploaded photo as the ONLY identity reference, create a humorous ultra-photorealistic Israeli miniature calendar poster for December 2026 with 31 miniature versions of the same person.\nHeader: Jerusalem at golden hour. Exact Hebrew title "דצמבר 2026", subtitle "כסלו – טבת תשפ״ז".\nRight-to-left, columns: ראשון | שני | שלישי | רביעי | חמישי | שישי | שבת.\nRow 1: Empty, Empty, 1, 2, 3, 4, 5. Row 2: 6–12. Row 3: 13–19. Row 4: 20–26. Row 5: 27, 28, 29, 30, 31, Empty, Empty.\nHebrew dates: 1–10 Dec = כ״א–ל׳ בכסלו; 11–31 Dec = א׳–כ״א בטבת.\nHanukkah 4–11 Dec (first candle 4 Dec evening). Fridays: Shabbat candles and challah. 20 Dec: quiet scene for עשרה בטבת. 31 Dec: sign "להתראות 2026".\nEvery date appears exactly once. Vertical 3:4, ivory paper, navy type.'},
+ {c:'אמנות ואישי',id:'bauhaus',t:'אמנות מודרנית – קולאז׳ באוהאוס',img:'img/sk-bauhaus.jpg',sk:1,tool:'Gemini · 4:5',use:'פוסטר אמנותי. אפשר גם עם מנוף כנושא.',f:[['SUBJ','נושא מרכזי','a crane operator with a radio remote']],
+  p:'Surrealist Bauhaus collage poster, vintage black-and-white halftone cutout of {SUBJ} as the main subject, geometric shapes: bold yellow circle, deep blue half-circle, off-white rectangle, thin black architectural lines and dots, light pastel blue background, textured paper, retro magazine collage.'},
+ {c:'אמנות ואישי',id:'born',t:'היום שבו נולדתי – פוסטר רטרו',img:'img/sk-birthday.jpg',sk:1,tool:'Gemini / ChatGPT · תמונת פנים',use:'פוסטר מגזין רטרו עם אירועים אמיתיים מיום הלידה.',f:[['DATE','תאריך לידה','12.12.1983']],
+  p:'Create an ultra-detailed, colorful, vintage retro magazine poster titled in Hebrew: "היום שבו נולדתי".\nBirth date: {DATE}. Language: Hebrew. Use the uploaded photograph as the STRICT facial identity reference (do not beautify or change the face).\nPerson in the center (~45%), dressed in fashion of the birth decade.\nTurquoise, magenta, yellow, orange, cream and black; halftone print, torn paper, stickers, bold type.\nUnder the headline, the date {DATE} in huge bold type.\nAround the portrait: 5–7 real historical highlights from that exact date or month (world news, Israel, technology, music and TV, famous people born that day, sports), each as a small clipping with a Hebrew headline and date. Retro objects of that decade.\nUse only real, accurate events and dates. Do not invent anything.'},
+ {c:'אמנות ואישי',id:'hero',t:'גיבור-על עם פיצה (הומור)',img:'img/sk-hero.jpg',sk:1,tool:'Gemini · 9:16 · תמונת פנים',use:'תמונה מצחיקה מתמונת פנים שלך.',f:[['CITY','עיר','a European city']],
+  p:'Use the latest uploaded portrait as the ONLY facial identity reference; preserve the exact face, hair and beard.\nStocky superhero with a round belly, short legs and enormous red boots, patched blue suit, yellow star emblem, yellow gloves and a flowing red cape, flying chaotically above {CITY} at sunset, desperately protecting a pizza from hungry pigeons. Shocked funny expression, fisheye perspective, flying toppings, vibrant photorealistic textures. Vertical 9:16.'},
+ {c:'אמנות ואישי',id:'reveal',t:'חשיפה קולנועית – 2 פריימים + וידאו',img:'img/sk-reveal.jpg',sk:1,tool:'תמונות + וידאו 10 שנ׳',use:'פריים פתיחה (מאקרו) ופריים סיום (חשיפה), ואז וידאו שמחבר ביניהם. בלי דמויות אמיתיות.',f:[['CHAR','מי נחשף','a fictional 1980s crime-drama character with a mustache']],
+  p:'Two ultra-photorealistic 9:16 frames of one continuous 10-second shot.\nFRAME 1: extreme macro of a sufganiyah with strawberry jam on a worn steel table; hands sprinkle powdered sugar, particles glowing in dramatic light; face out of frame; no text.\nFRAME 2: same scene from a wider, higher angle: the man is {CHAR}, smiling mischievously at the camera, a golden Hanukkiah with nine burning candles behind him, Hebrew greeting "חנוכה שמח!" in gold, right-to-left, spelled correctly.\nIdentical donut, hands, table, lighting and grading in both.\nVIDEO: one continuous slow pull-back from frame 1 to frame 2, sugar keeps falling, candles flicker, the greeting fades in at the top. No cuts, no extra people, no extra text.'}
+];
+const nav=document.getElementById('nav'), $=id=>document.getElementById(id), esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let cur=S[0], vals={};
+function list(){let last='',h='';S.forEach(s=>{if(s.c!==last){h+='<div class="cat">'+esc(s.c)+'</div>';last=s.c}h+='<button class="sk" type="button" data-id="'+s.id+'"><img src="'+s.img+'" alt="" loading="lazy"><span><b>'+esc(s.t)+'</b><small>'+esc(s.tool)+'</small></span></button>'});nav.innerHTML=h}
+function fill(){let p=cur.p;cur.f.forEach(([k,l,d])=>{const v=(vals[cur.id+k]??'').trim()||d;p=p.split('{'+k+'}').join(v)});$('pr').textContent=p}
+function show(id){cur=S.find(s=>s.id===id)||S[0];
+ nav.querySelectorAll('.sk').forEach(b=>b.setAttribute('aria-current',b.dataset.id===cur.id));
+ $('img').src=cur.img;$('img').alt=cur.t;$('cap').innerHTML=(cur.sk?'<span class="tag o">סקיצת סגנון</span>':'<span class="tag">דוגמה אמיתית</span>')+esc(cur.tool);
+ $('ttl').textContent=cur.t;$('use').textContent=cur.use;
+ $('fields').innerHTML=cur.f.map(([k,l,d])=>'<label for="f_'+k+'">'+esc(l)+'<input id="f_'+k+'" data-k="'+k+'" placeholder="'+esc(d)+'" value="'+esc(vals[cur.id+k]||'')+'"></label>').join('');
+ $('fields').querySelectorAll('input').forEach(i=>i.addEventListener('input',()=>{vals[cur.id+i.dataset.k]=i.value;fill()}));
+ $('open').href=/Dreamina/.test(cur.tool)?'https://dreamina.capcut.com/ai-tool/generate/?type=video':'https://gemini.google.com/app';
+ $('open').textContent=/Dreamina/.test(cur.tool)?'פתיחה ב-Dreamina':'פתיחה ב-Gemini';
+ fill();try{localStorage.setItem('gfx-last',cur.id)}catch(e){}
+ if(location.hash!=='#'+cur.id)history.replaceState(null,'','#'+cur.id)}
+list();
+nav.addEventListener('click',e=>{const b=e.target.closest('.sk');if(b)show(b.dataset.id)});
+$('copy').addEventListener('click',async()=>{const b=$('copy');try{await navigator.clipboard.writeText($('pr').textContent);b.textContent='הועתק ✓'}catch(e){const r=document.createRange();r.selectNodeContents($('pr'));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='מסומן – Ctrl+C'}setTimeout(()=>b.textContent='העתקת הפרומפט',1800)});
+let start=location.hash.slice(1);if(!start){try{start=localStorage.getItem('gfx-last')||''}catch(e){}}
+show(start);
+addEventListener('hashchange',()=>show(location.hash.slice(1)));
+}
+</script>
