@@ -1,0 +1,24 @@
+{
+ "id": "r261204132",
+ "title": "קבלן, הקרקע יציבה?",
+ "lines": [
+  "קבלן, איפה המנוף עומד?",
+  "דשא, חול או אדמה רכה – שוקעים.",
+  "צריך משטח יציב או פלטות.",
+  "בודקים לפני שפותחים רגליים.",
+  "עבודה בטוחה. אופק את טל מנופים."
+ ],
+ "photos": [
+  "assets/cities/ai2-place-dd895f75-9c60-4d55-a6d7-bbede63a2804.jpg",
+  "https://www.tal83.com/img/safety-tip-height-training-never-stand-under-load.jpg",
+  "https://www.tal83.com/img/bucket-truck-services-nes-ziona.jpg",
+  "https://www.tal83.com/img/aerial-lift-rental-shoham.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "question",
+ "audio_url": "https://drive.google.com/uc?export=download&id=1ryU9Jv0mSWYxDBQGdbV16mkr_toS6-wP",
+ "dub_voice": "Divya"
+}
