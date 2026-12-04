@@ -316,6 +316,13 @@ def main(job_path):
             photo_clip(src, per + XF, c, k)
         clips.append(c)
     e = os.path.join(tmp, 'end.mp4'); end_card(e, END + XF); clips.append(e)
+    offs = [k * per for k in range(1, len(clips))]
+    MSGC = os.path.join(ROOT, 'assets', 'outro', 'msg-%s.png' % job.get('lang', 'he'))
+    if os.path.exists(MSGC) and not job.get('nomsg'):   # 5.12 Tal: every video ends with "למנופאי לא מצלצלים, הודעה שולחים ✔" (tools/shavua_tov.py end)
+        mc = os.path.join(tmp, 'msg.mp4')
+        run(['ffmpeg', '-y', '-loglevel', 'error', '-loop', '1', '-t', '%.2f' % (3.0 + XF), '-i', MSGC, '-vf', 'scale=%d:%d,format=yuv420p' % (W, H),
+             '-r', str(FPS), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '21', mc])
+        clips.append(mc); offs.append(body + END); total += 3.0
     silent = os.path.join(tmp, 'silent.mp4')
     args = ['ffmpeg', '-y', '-loglevel', 'error']
     for c in clips:
@@ -323,10 +330,10 @@ def main(job_path):
     fc, prev = [], '[0:v]'
     for k in range(1, len(clips)):
         out = '[x%d]' % k
-        fc.append('%s[%d:v]xfade=transition=%s:duration=%.2f:offset=%.3f%s' % (prev, k, TR[(k - 1) % len(TR)], XF, k * per, out))
+        fc.append('%s[%d:v]xfade=transition=%s:duration=%.2f:offset=%.3f%s' % (prev, k, TR[(k - 1) % len(TR)] if k < len(clips) - 1 or len(offs) == n else 'fade', XF, offs[k - 1], out))
         prev = out
     run(args + ['-filter_complex', ';'.join(fc), '-map', prev, '-r', str(FPS), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '21', silent])
-    whooshes = [] if CALM else [k * per - 0.15 for k in range(1, len(clips))]
+    whooshes = [] if CALM else [o - 0.15 for o in offs]
 
     # narration track
     narr = os.path.join(tmp, 'narr.wav')

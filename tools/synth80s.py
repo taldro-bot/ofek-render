@@ -57,7 +57,7 @@ def place(buf, s, at):
     e = min(len(buf), a + len(s)); buf[a:e] += s[:e - a]
 
 
-def song(name, key, bpm, prog, seed, secs=30):
+def song(name, key, bpm, prog, seed, secs=30, calm=False):
     rnd = np.random.default_rng(seed); pr = random.Random(seed)
     n = int(secs * SR); L = np.zeros(n + SR); R = np.zeros(n + SR)
     beat = 60 / bpm; bar = beat * 4
@@ -76,7 +76,7 @@ def song(name, key, bpm, prog, seed, secs=30):
         chord = [key + root, key + root + third, key + root + 7]
         intro = b < 2
         # drums
-        for k in range(4):
+        for k in (range(4) if not calm else []):
             if not (intro and b == 0):
                 place(L, kick(rnd) * .9, t0 + k * beat) if k in (0, 2) or (k == 3 and b % 4 == 3) else None
             if k in (1, 3) and not intro: s = snare(rnd) * .45; place(L, s, t0 + k * beat); place(R, s, t0 + k * beat)
@@ -94,7 +94,7 @@ def song(name, key, bpm, prog, seed, secs=30):
         pad = lp(pad, .05) * adsr(d, .25, .3, .8, .25) * .07
         place(L, pad, t0); place(R, np.roll(pad, int(.011 * SR)), t0)
         # 16th arpeggio (from bar 2)
-        if b >= 1:
+        if b >= 1 and not calm:
             for e in range(16):
                 c = chord[[0, 1, 2, 1][e % 4]] + 12 * (1 + (e // 8) % 2)
                 d = int(beat / 4 * SR)
@@ -134,3 +134,5 @@ if __name__ == '__main__':
     # 4.12: upbeat1.wav (default music of render.py / ffmix.py) had no known source -> replaced by our own track
     up = song('upbeat1', 55, 126, [(0, ''), (5, ''), (9, 'm'), (7, '')], 44, secs=16)   # G major, bright
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', up, os.path.join(OUT, 'upbeat1.wav')], check=True); os.remove(up)
+    # 5.12: calm pads + soft lead, no drums (safety message "למנופאי לא מצלצלים")
+    print(song('calm80s1', 53, 84, [(0, ''), (9, 'm'), (5, ''), (7, '')], 55, calm=True))

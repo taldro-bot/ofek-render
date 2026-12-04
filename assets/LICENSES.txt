@@ -17,3 +17,4 @@ fonts/NotoSansArabic.ttf ofl: Google Fonts
 fonts/NotoSansEthiopic.ttf ofl: Google Fonts
 fonts/NotoSansDevanagari.ttf ofl: Google Fonts
 fonts/NotoSansThai.ttf ofl: Google Fonts
+music/calm80s1.mp3 own: tools/synth80s.py
