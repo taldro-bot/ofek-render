@@ -1,0 +1,19 @@
+1
+00:00:00,600 --> 00:00:05,910
+Conseil du jour : travail en hauteur: Arrêt des travaux en cas de vents forts
+
+2
+00:00:06,010 --> 00:00:10,720
+En cas de vents violents, de fortes pluies ou de faible visibilité
+
+3
+00:00:10,820 --> 00:00:18,482
+les travaux ne sont effectués que sur instruction écrite de l'opérateur. En cas de risque pour la sécurité
+
+4
+00:00:18,582 --> 00:00:21,924
+les travaux sont immédiatement interrompus.
+
+5
+00:00:22,024 --> 00:00:25,702
+Ofek et Tal Grues – formation travail en hauteur.
