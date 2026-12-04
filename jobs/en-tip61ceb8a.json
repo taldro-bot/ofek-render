@@ -1,0 +1,23 @@
+{
+ "id": "en-tip61ceb8a",
+ "title": "Stopping work in strong winds",
+ "lines": [
+  "Daily work-at-height tip: Stopping work in strong winds",
+  "During strong winds, heavy rain, or poor visibility",
+  "work is only carried out with written instructions from the operator. If there is any concern about a safety risk",
+  "work is stopped.",
+  "Ofek et Tal Cranes – work at height training."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/manof-sal-guide-and-ordering.jpg",
+  "https://www.tal83.com/img/t-crane-port.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Daily work-at-height tip",
+ "maxlines": 8
+}

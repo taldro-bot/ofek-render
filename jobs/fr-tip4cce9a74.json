@@ -1,0 +1,23 @@
+{
+ "id": "fr-tip4cce9a74",
+ "title": "Maintenir les limites de la scène",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Maintenir les limites de la scène",
+  "Lorsque vous travaillez sur une plateforme élévatrice",
+  "ne grimpez pas sur la rambarde et ne vous penchez pas par-dessus. Veillez à travailler depuis l'intérieur de la plateforme",
+  "en étant relié(e) au point d'ancrage.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/boom-lift-rental-yehud.jpg",
+  "https://www.tal83.com/img/ai-basket-sign.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}
