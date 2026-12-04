@@ -1,0 +1,22 @@
+{
+ "id": "hi-r261204125",
+ "title": "विदेशी कामगारों के लिए ऊँचाई पर काम का प्रशिक्षण",
+ "lines": [
+  "ऊँचाई पर काम के लिए आधिकारिक प्रशिक्षण ज़रूरी है।",
+  "इज़राइल के श्रम मंत्रालय के नियम – कोर्स और प्रमाणपत्र।",
+  "हार्नेस, सीढ़ी, छत, लिफ्ट और मचान।",
+  "सिद्धांत और अभ्यास, आसान भाषा में।",
+  "संपर्क: ओफ़ेक एट ताल, 050-9081114।"
+ ],
+ "photos": [
+  "assets/cities/jerusalem.png",
+  "https://www.tal83.com/img/street-reach.jpg",
+  "https://www.tal83.com/img/safety-tip-height-training-anchor-point.jpg",
+  "https://www.tal83.com/img/working-at-height-course-petah-tikva.jpg"
+ ],
+ "lang": "hi",
+ "voice": "hi-IN-MadhurNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "foreign"
+}
