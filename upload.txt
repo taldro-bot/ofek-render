@@ -835,3 +835,13 @@ ar-safe17
 ar-safe18
 ar-safe19
 ar-safe20
+ar-safe31
+ar-safe32
+en-safe01
+en-safe02
+en-safe03
+en-safe04
+en-safe05
+en-safe06
+en-safe07
+en-safe08
