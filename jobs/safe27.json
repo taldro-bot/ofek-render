@@ -1,0 +1,22 @@
+{
+ "id": "safe27",
+ "title": "מודיעין: עובד בגובה? תחשוב שוב",
+ "lines": [
+  "עובד בגובה ליד מרכז העיר במודיעין?",
+  "מסתכן עם סולם? עובד לא בטוח?",
+  "יש לך ילדים בבית… תחשוב שוב.",
+  "תזמין מנוף סל, ותעבוד מתוך סל בטוח.",
+  "או תזמין מדריך לעבודה בגובה, שידריך אותך וייתן לך אישור.",
+  "אופק את טל מנופים – 050-9081114."
+ ],
+ "photos": [
+  "assets/cities/ai3-modiin.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/crane-basket-safety-tip-leveling-slopes.jpg",
+  "assets/cities/ai3-modiin.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+0%",
+ "presenter": true
+}
