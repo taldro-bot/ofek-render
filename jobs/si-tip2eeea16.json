@@ -1,0 +1,22 @@
+{
+ "id": "si-tip2eeea16",
+ "title": "ගිනි නිවන උපකරණයේ නිසි දර්ශකය",
+ "lines": [
+  "අද දින උපදෙස: උස වැඩ: ගිනි නිවන උපකරණයේ නිසි දර්ශකය",
+  "පීඩන මානයකින් හෝ දර්ශකයකින් ගිනි නිවන යන්ත්‍රය නිතිපතා පරීක්ෂා කරන්න",
+  "එය නිසි ක්‍රියාකාරී තත්ත්වයේ පවතින බවත් භාවිතයට සූදානම් බවත් සහතික කර ගන්න.",
+  "ඔෆෙක් ඇට් ටාල් ක්‍රේන්ස් – උස වැඩ පුහුණුව."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/fire-extinguisher-inspector-petah-tikva.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg"
+ ],
+ "lang": "si",
+ "voice": "si-LK-SameeraNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "අද දින උපදෙස: උස වැඩ",
+ "maxlines": 8
+}

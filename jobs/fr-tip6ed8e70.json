@@ -1,0 +1,22 @@
+{
+ "id": "fr-tip6ed8e70",
+ "title": "Disponibilité d'un extincteur et du matériel nécessaire dans le véhicule",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Disponibilité d'un extincteur et du matériel nécessaire dans le véhicule",
+  "Vérifier l'équipement et l'extincteur du véhicule de travail permet d'éviter les dysfonctionnements et les solutions de fortune. Assurez-vous que tout est utilisable",
+  "en bon état et à sa place avant de partir sur le terrain.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/teken-eropi-sini-american-ratma.jpg",
+  "https://www.tal83.com/img/t-harness-hook.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}

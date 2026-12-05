@@ -1,0 +1,22 @@
+{
+ "id": "hi-tip2eeea16",
+ "title": "अग्निशामक यंत्र पर उचित संकेतक",
+ "lines": [
+  "आज की सलाह: ऊँचाई पर काम: अग्निशामक यंत्र पर उचित संकेतक",
+  "प्रेशर गेज या इंडिकेटर की मदद से फायर एक्सटिंग्विशर की नियमित रूप से जांच करें",
+  "यह सुनिश्चित करते हुए कि यह सही कार्यशील स्थिति में है और उपयोग के लिए तैयार है।",
+  "ओफ़ेक एट ताल क्रेन्स – ऊँचाई पर काम का प्रशिक्षण।"
+ ],
+ "photos": [
+  "https://www.tal83.com/img/fire-extinguisher-inspector-petah-tikva.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg"
+ ],
+ "lang": "hi",
+ "voice": "hi-IN-MadhurNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "आज की सलाह: ऊँचाई पर काम",
+ "maxlines": 8
+}

@@ -1,0 +1,21 @@
+{
+ "id": "ar-tip2eeea16",
+ "title": "مؤشر مناسب على طفاية الحريق",
+ "lines": [
+  "نصيحة اليوم للعمل على ارتفاع: مؤشر مناسب على طفاية الحريق",
+  "قم بفحص طفاية الحريق بانتظام باستخدام مقياس ضغط أو مؤشر، وتأكد من أنها في حالة تشغيل مناسبة وجاهزة للاستخدام.",
+  "أوفيك وطال للرافعات – تدريب العمل على ارتفاع."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/fire-extinguisher-inspector-petah-tikva.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg"
+ ],
+ "lang": "ar",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "نصيحة اليوم للعمل على ارتفاع",
+ "maxlines": 8
+}

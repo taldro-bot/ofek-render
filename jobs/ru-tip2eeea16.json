@@ -1,0 +1,22 @@
+{
+ "id": "ru-tip2eeea16",
+ "title": "Надлежащий индикатор на огнетушителе",
+ "lines": [
+  "Совет дня: работа на высоте: Надлежащий индикатор на огнетушителе",
+  "Регулярно проверяйте огнетушитель с помощью манометра или индикатора",
+  "убеждаясь, что он находится в исправном состоянии и готов к использованию.",
+  "Офек и Таль, краны – обучение работе на высоте."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/fire-extinguisher-inspector-petah-tikva.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg"
+ ],
+ "lang": "ru",
+ "voice": "ru-RU-DmitryNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Совет дня: работа на высоте",
+ "maxlines": 8
+}

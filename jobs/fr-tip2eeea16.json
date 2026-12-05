@@ -1,0 +1,22 @@
+{
+ "id": "fr-tip2eeea16",
+ "title": "Indicateur approprié sur l'extincteur",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Indicateur approprié sur l'extincteur",
+  "Vérifiez régulièrement l'extincteur à l'aide d'un manomètre ou d'un indicateur de pression",
+  "afin de vous assurer qu'il est en bon état de fonctionnement et prêt à l'emploi.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/fire-extinguisher-inspector-petah-tikva.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}

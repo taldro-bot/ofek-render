@@ -1,0 +1,21 @@
+{
+ "id": "tip2eeea16",
+ "title": "מחוון תקין במטפה הכיבוי",
+ "lines": [
+  "טיפ יומי לעבודה בגובה: מחוון תקין במטפה הכיבוי",
+  "בצעו בקרה שוטפת למטפה עם שעון לחץ או מחוון, וודאו שהוא במצב תקין לפעולה ומוכן לשימוש.",
+  "אופק את טל מנופים – הדרכות עבודה בגובה."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/fire-extinguisher-inspector-petah-tikva.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "טיפ יומי לעבודה בגובה",
+ "maxlines": 8
+}

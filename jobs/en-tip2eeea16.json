@@ -1,0 +1,22 @@
+{
+ "id": "en-tip2eeea16",
+ "title": "Proper indicator on the fire extinguisher",
+ "lines": [
+  "Daily work-at-height tip: Proper indicator on the fire extinguisher",
+  "Regularly check the fire extinguisher with a pressure gauge or indicator",
+  "making sure it is in proper operating condition and ready for use.",
+  "Ofek et Tal Cranes – work at height training."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/fire-extinguisher-inspector-petah-tikva.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Daily work-at-height tip",
+ "maxlines": 8
+}
