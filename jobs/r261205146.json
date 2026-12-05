@@ -1,0 +1,21 @@
+{
+ "id": "r261205146",
+ "title": "מנוף סל בשדרות – ככה עושים את זה נכון",
+ "lines": [
+  "קיבלנו קריאה משדרות.",
+  "מודדים גובה ומרחק מהמדרכה, לא מהקיר.",
+  "מוסיפים שלושה עד ארבעה מטר ביטחון.",
+  "בודקים חוטי חשמל ומקום לתמיכות.",
+  "צריכים מנוף בשדרות? מתקשרים לטל."
+ ],
+ "photos": [
+  "assets/cities/jerusalem-crane-operation-at-chords-bridge-a0ef.jpg",
+  "https://www.tal83.com/img/boom-towers.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/crane-basket-safety-tip-leveling-slopes.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true
+}

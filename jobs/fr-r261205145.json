@@ -1,0 +1,22 @@
+{
+ "id": "fr-r261205145",
+ "title": "Formation travail en hauteur pour ouvriers",
+ "lines": [
+  "Le travail en hauteur exige une formation officielle.",
+  "Selon le ministère du Travail – cours et certificat.",
+  "Harnais, échelles, toits, nacelles et échafaudages.",
+  "Théorie et pratique, en langage simple.",
+  "Réservez : Ofek et Tal, 050-9081114."
+ ],
+ "photos": [
+  "assets/cities/at-atlit-fortress-912b.jpg",
+  "https://www.tal83.com/img/bucket-truck-crane-hadera.jpg",
+  "https://www.tal83.com/img/boom-lift-tree-pruning-safety-electrical-lines.jpg",
+  "https://www.tal83.com/img/tree-lift-ramat-aviv-idan.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "foreign"
+}
