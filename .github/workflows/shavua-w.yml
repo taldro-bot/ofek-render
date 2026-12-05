@@ -1,0 +1,31 @@
+# 5.12 Tal: weekly "שבוע טוב – מדריך עבודה בגובה פנוי למחר" with next Sunday's date, 12 languages, 80s music.
+# Runs Wednesday + Thursday; the Buffer script also dispatches it on Thursday if the files are missing (GitHub skips crons).
+name: shavua-w
+on:
+  schedule: [{ cron: '23 6 * * 3' }, { cron: '47 9 * * 4' }]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - name: deps
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-cjk >/dev/null
+          pip install -q pillow
+      - name: render (skip languages already done for this Sunday)
+        run: |
+          SUN=$(python3 -c "import sys;sys.path.insert(0,'tools');import shavua_w as w;print(w.next_sunday())")
+          D=$(echo $SUN | tr -d -)
+          for l in he en ar ru fr am hi ro zh th es fa; do
+            [ -f media/shavua/sv30-w-$l-$D.mp4 ] && continue
+            python3 tools/shavua_w.py $l $SUN || echo "FAILED $l"
+          done
+      - name: commit
+        run: |
+          git config user.name "ofek-bot"; git config user.email "bot@tal83.com"
+          git add media/shavua/sv30-w-*.mp4 && git commit -qm "shavua-w: weekly training videos [skip ci]" || exit 0
+          for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 15; done
