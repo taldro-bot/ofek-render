@@ -1,0 +1,22 @@
+{
+ "id": "safe09",
+ "title": "פתח תקווה: עובד בגובה? תחשוב שוב",
+ "lines": [
+  "עובד בגובה ליד העירייה בפתח תקווה?",
+  "מסתכן עם סולם? עובד לא בטוח?",
+  "יש לך ילדים בבית… תחשוב שוב.",
+  "תזמין מנוף סל, ותעבוד מתוך סל בטוח.",
+  "או תזמין מדריך לעבודה בגובה, שידריך אותך וייתן לך אישור.",
+  "אופק את טל מנופים – 050-9081114."
+ ],
+ "photos": [
+  "assets/cities/ai3-petah-tikva.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/crane-basket-safety-tip-leveling-slopes.jpg",
+  "assets/cities/ai3-petah-tikva.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+0%",
+ "presenter": true
+}
