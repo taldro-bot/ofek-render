@@ -1,0 +1,24 @@
+{
+ "id": "r261205147",
+ "title": "מי מותר לו לעבוד בגובה?",
+ "lines": [
+  "מי מותר לו לעבוד בגובה?",
+  "רק עובד בגיר, מעל גיל 18.",
+  "שעבר הדרכה אצל מדריך עבודה בגובה מוסמך.",
+  "ושאינו תחת השפעת אלכוהול, סמים, או במצב שמסכן אותו.",
+  "הדרכות מוסמכות: אופק את טל, 050-9081114."
+ ],
+ "photos": [
+  "assets/cities/jerusalem-crane-construction-scene-da03.jpg",
+  "https://www.tal83.com/img/safety-tip-height-training-anchor-point.jpg",
+  "https://www.tal83.com/img/street-reach.jpg",
+  "https://www.tal83.com/img/basket-crane-rental-price-factors.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "regs",
+ "audio_url": "https://drive.google.com/uc?export=download&id=19w8BWFodjCYEkiywekTNDIC8Vn7Dyx_F",
+ "dub_voice": "Deepa"
+}
