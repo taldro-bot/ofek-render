@@ -18,3 +18,8 @@ fonts/NotoSansEthiopic.ttf ofl: Google Fonts
 fonts/NotoSansDevanagari.ttf ofl: Google Fonts
 fonts/NotoSansThai.ttf ofl: Google Fonts
 music/calm80s1.mp3 own: tools/synth80s.py
+music/synth80s4.mp3 own: tools/synth80s.py
+music/synth80s5.mp3 own: tools/synth80s.py
+music/synth80s6.mp3 own: tools/synth80s.py
+music/synth80s7.mp3 own: tools/synth80s.py
+music/synth80s8.mp3 own: tools/synth80s.py

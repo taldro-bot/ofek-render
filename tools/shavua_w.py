@@ -65,7 +65,7 @@ def render(lang, sunday, secs=30):
     for k, im in enumerate(scenes(lang, sunday)):
         f = os.path.join(S.OUT, '_w-%s-%d.png' % (lang, k)); im.save(f); cards.append(f)
     out = os.path.join(S.OUT, 'sv30-w-%s-%s.mp4' % (lang, sunday.strftime('%Y%m%d')))
-    music = os.path.join(S.ROOT, 'assets', 'music', 'synth80s%d.mp3' % (1 + S.LANGS.index(lang) % 3))
+    music = os.path.join(S.ROOT, 'assets', 'music', 'synth80s%d.mp3' % (1 + (S.LANGS.index(lang) + sunday.isocalendar()[1]) % 8))   # 6.12 Tal: vary – 8 own tracks, rotate weekly
     bgs = sorted(f for f in os.listdir(os.path.join(S.ROOT, 'assets', 'cities')) if f.startswith('ai4-bama'))
     i = S.LANGS.index(lang) * 3 + 2
     bgs = [os.path.join(S.ROOT, 'assets', 'cities', bgs[(i + j) % len(bgs)]) for j in range(3)]

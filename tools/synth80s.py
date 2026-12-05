@@ -134,5 +134,12 @@ if __name__ == '__main__':
     # 4.12: upbeat1.wav (default music of render.py / ffmix.py) had no known source -> replaced by our own track
     up = song('upbeat1', 55, 126, [(0, ''), (5, ''), (9, 'm'), (7, '')], 44, secs=16)   # G major, bright
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', up, os.path.join(OUT, 'upbeat1.wav')], check=True); os.remove(up)
+    # 6.12 Tal: "בוא נגוון" – more original 80s tracks in the same style (different keys, tempos, progressions)
+    for name, key, bpm, prog, seed in [('synth80s4', 53, 120, [(0, 'm'), (-4, ''), (-2, ''), (3, '')], 41),     # F minor, night drive
+                                       ('synth80s5', 59, 128, [(0, ''), (-3, 'm'), (5, ''), (7, '')], 52),     # B major, bright anthem
+                                       ('synth80s6', 56, 110, [(0, 'm'), (3, ''), (-2, ''), (5, 'm')], 63),    # G# minor, moody
+                                       ('synth80s7', 51, 132, [(0, ''), (7, ''), (5, ''), (7, '')], 74),       # Eb major, fast and happy
+                                       ('synth80s8', 54, 116, [(0, 'm'), (-4, ''), (3, ''), (-2, '')], 85)]:   # F# minor, cinematic
+        print(song(name, key, bpm, prog, seed))
     # 5.12: calm pads + soft lead, no drums (safety message "למנופאי לא מצלצלים")
     print(song('calm80s1', 53, 84, [(0, ''), (9, 'm'), (5, ''), (7, '')], 55, calm=True))

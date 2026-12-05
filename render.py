@@ -357,6 +357,8 @@ def main(job_path):
         narr = n2
     # music (quiet, under the voice) + whoosh on every transition
     dm = 'assets/music/upbeat1.wav'
+    _tr = ['assets/music/upbeat1.wav'] + ['assets/music/synth80s%d.mp3' % k for k in range(1, 9)]   # 6.12 Tal: vary the music – our own 80s tracks
+    dm = _tr[sum(map(ord, str(job.get('id', '')))) % len(_tr)]
     if job.get('lang') == 'ar' or str(job.get('id', '')).startswith('ar-'):   # 4.12 Tal: Arabic videos get original Mediterranean/Arabic music (tools/arabic_music.py)
         dm = 'assets/music/arabic%d.mp3' % (1 + sum(map(ord, str(job.get('id', '')))) % 3)
     music = os.path.join(ROOT, job.get('music', dm))
