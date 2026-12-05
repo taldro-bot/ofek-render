@@ -1,0 +1,21 @@
+{
+ "id": "r261205136",
+ "title": "השכרת מנוף סל בחדרה בארבע בבוקר",
+ "lines": [
+  "אחרי לא מעט תיאומים, וטלפונים, דבר עם ההוא, דבר עם זה, הלקוח קיבל אישור....",
+  "שעות של מפני הפחים אבל מה לעשות.",
+  "התחלה מוקדמת מאפשרת לסיים את העבודה הקשה לפני שהרחוב מתמלא.",
+  "ומה שחשוב באמת: וידוא בבוקר שהלקוח בדרך, והגעה כמה דקות לפני הזמן.",
+  "המאמר המלא באתר טל שמונים ושלוש."
+ ],
+ "photos": [
+  "assets/cities/ai3-modiin.jpg",
+  "https://www.tal83.com/img/tree-lift-ramat-aviv-idan.jpg",
+  "https://www.tal83.com/img/palm-trim.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-tip-ground-inspection-before-setup.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true
+}

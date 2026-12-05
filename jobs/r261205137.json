@@ -1,0 +1,22 @@
+{
+ "id": "r261205137",
+ "title": "3 נקודות אחיזה בסולם",
+ "lines": [
+  "איך מטפסים בסולם לפי החוק?",
+  "פנים אל הסולם, שתי ידיים פנויות.",
+  "תמיד שלוש נקודות אחיזה.",
+  "ובסולם ארוך משני מטר – לא עולים עד השלב העליון.",
+  "אופק את טל מנופים – בטיחות בגובה."
+ ],
+ "photos": [
+  "assets/cities/ai2-place-708a33c6-72d0-45df-815e-5e53f72d04b6.jpg",
+  "https://www.tal83.com/img/truck-street.jpg",
+  "https://www.tal83.com/img/bucket-crane-petah-tikva.jpg",
+  "https://www.tal83.com/img/risk-assessment-safety-tip-height-work.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "regs"
+}
