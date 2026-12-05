@@ -1,0 +1,22 @@
+{
+ "id": "ar-safe19",
+ "title": "بئر السبع: تعمل على ارتفاع؟ فكّر مرة ثانية",
+ "lines": [
+  "تعمل على ارتفاع قرب البلدة القديمة في بئر السبع؟",
+  "تخاطر بالسلّم؟ تعمل بلا أمان؟",
+  "عندك أولاد في البيت… فكّر مرة ثانية.",
+  "اطلب رافعة سلّة – واعمل من سلّة آمنة.",
+  "أو اطلب مدرّب عمل على المرتفعات، يدرّبك ويعطيك تصريحًا.",
+  "أوفيك وطال للرافعات – 050-9081114."
+ ],
+ "photos": [
+  "assets/cities/beersheba.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/crane-basket-safety-tip-leveling-slopes.jpg",
+  "assets/cities/beersheba.jpg"
+ ],
+ "lang": "ar",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "+0%",
+ "presenter": true
+}
