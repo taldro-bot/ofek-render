@@ -1,0 +1,22 @@
+{
+ "id": "fr-tip6c794e49",
+ "title": "La caméra est avant le nettoyage et la rénovation",
+ "lines": [
+  "Conseil du jour : travail en hauteur: La caméra est avant le nettoyage et la rénovation",
+  "Des dégâts sont survenus ? Prenez votre téléphone et documentez la situation avec des vidéos et des photos sous tous les angles avant de déplacer",
+  "nettoyer ou réparer quoi que ce soit. Ces documents sont essentiels pour l’expert.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/ai-jib-telaviv.jpg",
+  "https://www.tal83.com/img/t-boom-ac-herzliya.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}

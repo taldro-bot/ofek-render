@@ -1,0 +1,21 @@
+{
+ "id": "am-tip6c794e49",
+ "title": "ካሜራው ከጽዳትና እድሳት በፊት ነው",
+ "lines": [
+  "የዕለቱ ምክር: በከፍታ ላይ ሥራ: ካሜራው ከጽዳትና እድሳት በፊት ነው",
+  "ጉዳት ደርሶብዎታል? ማንኛውንም ነገር ከማንቀሳቀስዎ፣ ከማጽዳትዎ ወይም ከማስተካከልዎ በፊት ሞባይል ስልክዎን አውጥተው ከየትኛውም አቅጣጫ ቪዲዮ እና ፎቶ ጋር ይመዝግቡ። ይህ ሰነድ ለገምጋሚው ወሳኝ ነው።",
+  "ኦፌክ ኤት ታል ክሬንስ – በከፍታ ላይ የሥራ ስልጠና።"
+ ],
+ "photos": [
+  "https://www.tal83.com/img/ai-jib-telaviv.jpg",
+  "https://www.tal83.com/img/t-boom-ac-herzliya.jpg"
+ ],
+ "lang": "am",
+ "voice": "am-ET-AmehaNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "የዕለቱ ምክር: በከፍታ ላይ ሥራ",
+ "maxlines": 8
+}

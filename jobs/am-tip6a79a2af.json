@@ -1,0 +1,21 @@
+{
+ "id": "am-tip6a79a2af",
+ "title": "በማንሳት መድረክ ላይ የግል ደህንነት",
+ "lines": [
+  "የዕለቱ ምክር: በከፍታ ላይ ሥራ: በማንሳት መድረክ ላይ የግል ደህንነት",
+  "በማንሳት መድረክ ላይ፣ በቅርጫቱ ውስጥ በሚቆዩበት ጊዜ ሁሉ፣ ለአጭር ጊዜም ቢሆን፣ ከመውደቅ መከላከያ ስርዓት ጋር በተመደበው የመልህቅ ነጥብ ላይ መቆየት ግዴታ ነው።",
+  "ኦፌክ ኤት ታል ክሬንስ – በከፍታ ላይ የሥራ ስልጠና።"
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-boom-ac-haifa.jpg",
+  "https://www.tal83.com/img/t-boom-ac-rehovot.jpg"
+ ],
+ "lang": "am",
+ "voice": "am-ET-AmehaNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "የዕለቱ ምክር: በከፍታ ላይ ሥራ",
+ "maxlines": 8
+}
