@@ -1,0 +1,22 @@
+{
+ "id": "ar-safe26",
+ "title": "هود هشارون: تعمل على ارتفاع؟ فكّر مرة ثانية",
+ "lines": [
+  "تعمل على ارتفاع قرب مركز المدينة في هود هشارون؟",
+  "تخاطر بالسلّم؟ تعمل بلا أمان؟",
+  "عندك أولاد في البيت… فكّر مرة ثانية.",
+  "اطلب رافعة سلّة – واعمل من سلّة آمنة.",
+  "أو اطلب مدرّب عمل على المرتفعات، يدرّبك ويعطيك تصريحًا.",
+  "أوفيك وطال للرافعات – 050-9081114."
+ ],
+ "photos": [
+  "assets/cities/ai3-hod-hasharon.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/crane-basket-safety-tip-leveling-slopes.jpg",
+  "assets/cities/ai3-hod-hasharon.jpg"
+ ],
+ "lang": "ar",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "+0%",
+ "presenter": true
+}
