@@ -1,0 +1,24 @@
+{
+ "id": "r261205142",
+ "title": "קבלן, איפה המשגיח שלך?",
+ "lines": [
+  "קבלן, מי עומד למטה בזמן ההנפה?",
+  "צריך משגיח קרקע שמרחיק אנשים.",
+  "אף אחד לא עומד מתחת למטען.",
+  "זה החוק, וזה גם השכל הישר.",
+  "בטיחות קודם. אופק את טל מנופים."
+ ],
+ "photos": [
+  "assets/cities/in-zichron-yaakov-10f9.jpg",
+  "https://www.tal83.com/img/risk-assessment-safety-tip-height-work.jpg",
+  "https://www.tal83.com/img/working-at-height-course-petah-tikva.jpg",
+  "https://www.tal83.com/img/safety-tip-height-training-never-stand-under-load.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "question",
+ "audio_url": "https://drive.google.com/uc?export=download&id=1Z0GtJwlgH2d-4qlPJdaq294grXJe0o_e",
+ "dub_voice": "Bianca"
+}
