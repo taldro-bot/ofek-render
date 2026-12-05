@@ -1,0 +1,23 @@
+{
+ "id": "r261205140",
+ "title": "עבודה בגובה בשוהם – בלי פיגום",
+ "lines": [
+  "שלט, חזית, תאורה או גיזום בשוהם?",
+  "מנוף סל מגיע, נפתח ועובד תוך דקות.",
+  "רתמה, קסדה, ומשגיח קרקע למטה.",
+  "בלי פיגום, בלי בלגן, בלי לחסום יום שלם.",
+  "אופק את טל מנופים – עובדים בגובה, בבטחה."
+ ],
+ "photos": [
+  "assets/cities/ai2-place-d3569a70-1a6f-42b8-b678-7007be4758b8.jpg",
+  "https://www.tal83.com/img/aerial-platform-rental-nes-ziona.jpg",
+  "https://www.tal83.com/img/crane-hand-signals-guide.jpg",
+  "https://www.tal83.com/img/tree-lift-ramat-aviv-idan.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "audio_url": "https://drive.google.com/uc?export=download&id=1ITWROkVDly2DhkzmjYWBTncFzVwowDev",
+ "dub_voice": "Nora"
+}
