@@ -1,0 +1,22 @@
+{
+ "id": "en-tip7f2d648c",
+ "title": "Slow movement and safe distance",
+ "lines": [
+  "Daily work-at-height tip: Slow movement and safe distance",
+  "When moving the stage and arm, perform each movement slowly and in a controlled manner",
+  "while maintaining a safe distance from power lines and site restrictions.",
+  "Ofek et Tal Cranes – work at height training."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/bucket-crane-petah-tikva.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Daily work-at-height tip",
+ "maxlines": 8
+}

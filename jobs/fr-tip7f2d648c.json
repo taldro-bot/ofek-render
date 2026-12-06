@@ -1,0 +1,22 @@
+{
+ "id": "fr-tip7f2d648c",
+ "title": "Mouvements lents et distance de sécurité",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Mouvements lents et distance de sécurité",
+  "Lors du déplacement de la scène et du bras, effectuez chaque mouvement lentement et de manière contrôlée",
+  "tout en maintenant une distance de sécurité par rapport aux lignes électriques et aux restrictions du site.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/bucket-crane-petah-tikva.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}

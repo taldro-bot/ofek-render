@@ -1,0 +1,22 @@
+{
+ "id": "tip946fc829",
+ "title": "בדיקת הנעה והורדה בחירום",
+ "lines": [
+  "טיפ יומי לעבודה בגובה: בדיקת הנעה והורדה בחירום",
+  "לפני תחילת העבודה, בדקו את תקינות המערכות בבמה: הנעה",
+  "גלגלים, פיקוד תחתון ועליון ומנגנון הורדה בחירום.",
+  "אופק את טל מנופים – הדרכות עבודה בגובה."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/aerial-work-platforms-tree-trimming-field-story.jpg",
+  "https://www.tal83.com/img/bucket-truck-services-nes-ziona.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "טיפ יומי לעבודה בגובה",
+ "maxlines": 8
+}

@@ -1,0 +1,21 @@
+{
+ "id": "ar-tip946fc829",
+ "title": "اختبار الدفع والإنزال في حالات الطوارئ",
+ "lines": [
+  "نصيحة اليوم للعمل على ارتفاع: اختبار الدفع والإنزال في حالات الطوارئ",
+  "قبل بدء العمل، تحقق من سلامة أنظمة المنصة: الدفع، والعجلات، والتحكم السفلي والعلوي، وآلية الخفض في حالات الطوارئ.",
+  "أوفيك وطال للرافعات – تدريب العمل على ارتفاع."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/aerial-work-platforms-tree-trimming-field-story.jpg",
+  "https://www.tal83.com/img/bucket-truck-services-nes-ziona.jpg"
+ ],
+ "lang": "ar",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "نصيحة اليوم للعمل على ارتفاع",
+ "maxlines": 8
+}

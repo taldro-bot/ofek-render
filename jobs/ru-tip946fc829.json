@@ -1,0 +1,22 @@
+{
+ "id": "ru-tip946fc829",
+ "title": "Испытание аварийного привода и спуска",
+ "lines": [
+  "Совет дня: работа на высоте: Испытание аварийного привода и спуска",
+  "Перед началом работы проверьте целостность систем платформы: привода",
+  "колес, нижнего и верхнего управления, а также механизма аварийного опускания.",
+  "Офек и Таль, краны – обучение работе на высоте."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/aerial-work-platforms-tree-trimming-field-story.jpg",
+  "https://www.tal83.com/img/bucket-truck-services-nes-ziona.jpg"
+ ],
+ "lang": "ru",
+ "voice": "ru-RU-DmitryNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Совет дня: работа на высоте",
+ "maxlines": 8
+}

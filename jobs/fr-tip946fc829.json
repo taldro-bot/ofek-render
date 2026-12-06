@@ -1,0 +1,22 @@
+{
+ "id": "fr-tip946fc829",
+ "title": "Essai de propulsion et d'abaissement d'urgence",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Essai de propulsion et d'abaissement d'urgence",
+  "Avant de commencer les travaux, vérifiez l'intégrité des systèmes de la plateforme : propulsion",
+  "roues, commandes inférieure et supérieure, et mécanisme de descente d'urgence.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/aerial-work-platforms-tree-trimming-field-story.jpg",
+  "https://www.tal83.com/img/bucket-truck-services-nes-ziona.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}

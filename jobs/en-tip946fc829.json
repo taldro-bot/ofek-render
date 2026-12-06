@@ -1,0 +1,22 @@
+{
+ "id": "en-tip946fc829",
+ "title": "Emergency propulsion and lowering test",
+ "lines": [
+  "Daily work-at-height tip: Emergency propulsion and lowering test",
+  "Before starting work, check the integrity of the platform systems: propulsion",
+  "wheels, lower and upper control, and emergency lowering mechanism.",
+  "Ofek et Tal Cranes – work at height training."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/aerial-work-platforms-tree-trimming-field-story.jpg",
+  "https://www.tal83.com/img/bucket-truck-services-nes-ziona.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Daily work-at-height tip",
+ "maxlines": 8
+}
