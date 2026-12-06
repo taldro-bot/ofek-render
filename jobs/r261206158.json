@@ -1,0 +1,22 @@
+{
+ "id": "r261206158",
+ "title": "מה זה \"עבודה בגובה\" לפי החוק?",
+ "lines": [
+  "מה זה עבודה בגובה לפי החוק?",
+  "כל עבודה שבה אפשר ליפול יותר משני מטרים.",
+  "כולל עבודה בלי מעקה, או התכופפות מעבר למעקה.",
+  "וכולל כל עבודה מתוך במה, סל הרמה או פיגום ממוכן.",
+  "תקנות עבודה בגובה, תשס\"ז 2007. אופק את טל מנופים."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-holon.jpg",
+  "https://www.tal83.com/img/safety-tip-working-at-height-basket-harness.jpg",
+  "https://www.tal83.com/img/crane-basket-safety-tip-power-lines.jpg",
+  "https://www.tal83.com/img/quick-response-access-solutions-gedera.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "regs"
+}
