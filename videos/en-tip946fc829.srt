@@ -1,0 +1,15 @@
+1
+00:00:00,600 --> 00:00:05,430
+Daily work-at-height tip: Emergency propulsion and lowering test
+
+2
+00:00:05,530 --> 00:00:11,176
+Before starting work, check the integrity of the platform systems: propulsion
+
+3
+00:00:11,276 --> 00:00:16,346
+wheels, lower and upper control, and emergency lowering mechanism.
+
+4
+00:00:16,446 --> 00:00:20,364
+Ofek et Tal Cranes – work at height training.
