@@ -1,0 +1,21 @@
+{
+ "id": "en-tip7f03cf9",
+ "title": "Risk mapping and early response",
+ "lines": [
+  "Daily work-at-height tip: Risk mapping and early response",
+  "Conduct a preliminary site tour and document the risk assessment. Examine the risks expected for the team during the mission and provide them with an appropriate response.",
+  "Ofek et Tal Cranes – work at height training."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/crane-hand-signals-guide.jpg",
+  "https://www.tal83.com/img/sugei-ai-hiab.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Daily work-at-height tip",
+ "maxlines": 8
+}

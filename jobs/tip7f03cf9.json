@@ -1,0 +1,21 @@
+{
+ "id": "tip7f03cf9",
+ "title": "מיפוי סיכונים ומענה מקדים",
+ "lines": [
+  "טיפ יומי לעבודה בגובה: מיפוי סיכונים ומענה מקדים",
+  "בצעו סיור מקדים באתר ותעדו את הערכת הסיכונים. בדקו את הסיכונים הצפויים לצוות בעת המשימה ותנו להם מענה מתאים.",
+  "אופק את טל מנופים – הדרכות עבודה בגובה."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/crane-hand-signals-guide.jpg",
+  "https://www.tal83.com/img/sugei-ai-hiab.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "טיפ יומי לעבודה בגובה",
+ "maxlines": 8
+}

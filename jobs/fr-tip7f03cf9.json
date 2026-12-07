@@ -1,0 +1,21 @@
+{
+ "id": "fr-tip7f03cf9",
+ "title": "Cartographie des risques et intervention précoce",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Cartographie des risques et intervention précoce",
+  "Effectuez une visite préliminaire du site et documentez l'évaluation des risques. Examinez les risques auxquels l'équipe est exposée durant la mission et proposez-lui une réponse adaptée.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/crane-hand-signals-guide.jpg",
+  "https://www.tal83.com/img/sugei-ai-hiab.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}
