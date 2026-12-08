@@ -1,0 +1,22 @@
+{
+ "id": "r261208180",
+ "title": "את זה כולם עושים לא נכון",
+ "lines": [
+  "את זה כמעט כולם עושים לא נכון.",
+  "עומדים מתחת למטען \"רק לשנייה\".",
+  "שנייה אחת זה כל מה שצריך כדי שיקרה אסון.",
+  "תשלחו את זה לחבר מהעבודה. כי כמעט כולם –"
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-tel-aviv.jpg",
+  "https://www.tal83.com/img/risk-assessment-safety-tip-height-work.jpg",
+  "https://www.tal83.com/img/sign-install.jpg",
+  "https://www.tal83.com/img/boom-lift-tree-pruning-safety-electrical-lines.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "audio_url": "https://drive.google.com/uc?export=download&id=1I_hMgUHgP1x-yt2OI4XWTs-GQqvke1Dn",
+ "dub_voice": "Madhura"
+}
