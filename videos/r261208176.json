@@ -1,0 +1,23 @@
+{
+ "id": "r261208176",
+ "title": "גיזום עץ גבוה בפתח תקווה",
+ "lines": [
+  "עץ גבוה ליד הבית בפתח תקווה?",
+  "מנוף סל מעלה את הגוזם בדיוק למקום.",
+  "מורידים ענפים בשליטה, בלי לפגוע בגג.",
+  "הלקוח רק מכין קפה. אנחנו עושים את השאר.",
+  "אופק את טל מנופים, שירות בכל הארץ."
+ ],
+ "photos": [
+  "assets/cities/ai3-givatayim.jpg",
+  "https://www.tal83.com/img/bucket-crane-rental-yehud.jpg",
+  "https://www.tal83.com/img/manof-sal-guide-and-ordering.jpg",
+  "https://www.tal83.com/img/aerial-work-platforms-tree-trimming-field-story.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "audio_url": "https://drive.google.com/uc?export=download&id=1Vh6c3uUlaltGQxU26xaB3VzsRlZJjHG7",
+ "dub_voice": "Ishita"
+}
