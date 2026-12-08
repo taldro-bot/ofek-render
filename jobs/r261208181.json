@@ -1,0 +1,21 @@
+{
+ "id": "r261208181",
+ "title": "המדריך המלא לבטיחות בעבודה בגובה",
+ "lines": [
+  "תסקיר בדיקה תקופתי: כל כלי הרמה חייב לעבור בדיקה של בודק מוסמך אחת לשישה חודשים.",
+  "יש לוודא שקיים \"תסקיר בדיקה\" חתום ובתוקף המוצמד לכלי.",
+  "עומס עבודה בטוח (SWL): לעולם אין לחרוג מהמשקל המותר המצוין על סל ההרמה.",
+  "חריגה עלולה להוביל להתהפכות או לקריסה מבנית.",
+  "המאמר המלא באתר טל שמונים ושלוש."
+ ],
+ "photos": [
+  "assets/cities/bneibrak.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/bucket-truck-crane-hadera.jpg",
+  "https://www.tal83.com/img/safety-tip-height-training-never-stand-under-load.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true
+}

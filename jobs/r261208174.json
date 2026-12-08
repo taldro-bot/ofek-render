@@ -1,0 +1,21 @@
+{
+ "id": "r261208174",
+ "title": "טיפ יומי: מיקום מוגדר למטפה הכיבוי",
+ "lines": [
+  "טיפ יומי מאופק את טל.",
+  "מיקום מוגדר למטפה הכיבוי.",
+  "בצעו בקרה שוטפת כדי לוודא שהמטפה מצוי במקום שנקבע לו ושהוא במצב תקין לפעולה.",
+  "טיפ ביום – שומר עליכם. אופק את טל מנופים."
+ ],
+ "photos": [
+  "assets/cities/ai3-rothschild-street.jpg",
+  "https://www.tal83.com/img/quick-response-access-solutions-gedera.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/crane-hand-signals-guide.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "tip"
+}
