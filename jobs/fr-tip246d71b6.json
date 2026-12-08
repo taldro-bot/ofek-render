@@ -1,0 +1,21 @@
+{
+ "id": "fr-tip246d71b6",
+ "title": "Réglage de la charge le long du bras",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Réglage de la charge le long du bras",
+  "Avant tout levage à la grue, les charges de travail sont examinées en fonction de la structure du bras et des coefficients de sécurité sont pris en compte afin d'éviter toute défaillance ou rupture du dispositif de levage.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-crane-rothschild.jpg",
+  "https://www.tal83.com/img/hero-boom.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}

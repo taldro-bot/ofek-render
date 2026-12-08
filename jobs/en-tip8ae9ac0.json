@@ -1,0 +1,21 @@
+{
+ "id": "en-tip8ae9ac0",
+ "title": "A neat binder for repair expenses",
+ "lines": [
+  "Daily work-at-height tip: A neat binder for repair expenses",
+  "After damage to property, immediately collect any payment confirmation and invoice for the purchase of materials or work - this is the basis for the assessor's inspection.",
+  "Ofek et Tal Cranes – work at height training."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/ladder-course.jpg",
+  "https://www.tal83.com/img/teuda-mevaker-matafim.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Daily work-at-height tip",
+ "maxlines": 8
+}

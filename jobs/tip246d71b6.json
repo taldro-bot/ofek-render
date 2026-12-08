@@ -1,0 +1,22 @@
+{
+ "id": "tip246d71b6",
+ "title": "התאמת עומס לאורך הזרוע",
+ "lines": [
+  "טיפ יומי לעבודה בגובה: התאמת עומס לאורך הזרוע",
+  "לפני הנפה במנוף בוחנים את עומסי העבודה לפי מבנה הזרוע ונוקטים מקדמי ביטחון",
+  "כדי למנוע כשל ושבר במתקן ההרמה.",
+  "אופק את טל מנופים – הדרכות עבודה בגובה."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-crane-rothschild.jpg",
+  "https://www.tal83.com/img/hero-boom.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "טיפ יומי לעבודה בגובה",
+ "maxlines": 8
+}

@@ -1,0 +1,21 @@
+{
+ "id": "am-tip8ae9ac0",
+ "title": "ለጥገና ወጪዎች የተጣራ ማያያዣ",
+ "lines": [
+  "የዕለቱ ምክር: በከፍታ ላይ ሥራ: ለጥገና ወጪዎች የተጣራ ማያያዣ",
+  "በንብረት ላይ ጉዳት ከደረሰ በኋላ ወዲያውኑ ማንኛውንም የክፍያ ማረጋገጫ እና የቁሳቁስ ወይም የሥራ ግዢ ደረሰኝ ይሰብስቡ - ይህ ለገምጋሚው ምርመራ መሠረት ነው።",
+  "ኦፌክ ኤት ታል ክሬንስ – በከፍታ ላይ የሥራ ስልጠና።"
+ ],
+ "photos": [
+  "https://www.tal83.com/img/ladder-course.jpg",
+  "https://www.tal83.com/img/teuda-mevaker-matafim.jpg"
+ ],
+ "lang": "am",
+ "voice": "am-ET-AmehaNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "የዕለቱ ምክር: በከፍታ ላይ ሥራ",
+ "maxlines": 8
+}
