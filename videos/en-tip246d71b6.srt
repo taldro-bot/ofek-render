@@ -1,0 +1,15 @@
+1
+00:00:00,600 --> 00:00:04,734
+Daily work-at-height tip: Load adjustment along the arm
+
+2
+00:00:04,834 --> 00:00:12,832
+Before lifting with a crane, the working loads are examined according to the structure of the arm and safety factors are taken into account
+
+3
+00:00:12,932 --> 00:00:16,994
+to prevent failure and breakage of the lifting device.
+
+4
+00:00:17,094 --> 00:00:21,012
+Ofek et Tal Cranes – work at height training.
