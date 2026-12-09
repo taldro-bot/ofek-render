@@ -1,0 +1,22 @@
+{
+ "id": "r261209187",
+ "title": "בדיקה יומית למתקן הרמה",
+ "lines": [
+  "לפני כל יום עבודה עם במה או סל הרמה:",
+  "המפעיל בודק צמיגים, כבלים, מעקות ושלטים.",
+  "בודק את מערכות ההפעלה וכפתורי החירום.",
+  "ואת דרך הגישה ומכשולים בשטח.",
+  "משהו חריג? לא מפעילים. אופק את טל מנופים."
+ ],
+ "photos": [
+  "assets/cities/petahtikva.jpg",
+  "https://www.tal83.com/img/crane-hand-signals-guide.jpg",
+  "https://www.tal83.com/img/hero-boom.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "regs"
+}
