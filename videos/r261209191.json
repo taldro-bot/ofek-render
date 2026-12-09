@@ -1,0 +1,23 @@
+{
+ "id": "r261209191",
+ "title": "כמה זמן לוקחת הנפה בעכו?",
+ "lines": [
+  "הגענו, פתחנו תמיכות, ובדקנו את השטח.",
+  "הנפה רגילה לוקחת פחות ממה שחושבים.",
+  "מה שלוקח זמן זה ההכנה. ועליה לא מתפשרים.",
+  "שעתיים של עבודה בטוחה, בלי הפתעות.",
+  "רוצים לתאם בעכו? דברו עם טל."
+ ],
+ "photos": [
+  "assets/cities/kfarsaba.jpg",
+  "https://www.tal83.com/img/boom-towers.jpg",
+  "https://www.tal83.com/img/truck-street.jpg",
+  "https://www.tal83.com/img/crane-hand-signals-guide.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "audio_url": "https://drive.google.com/uc?export=download&id=1k6Mtxf73VNpqfkClhJsQxWkCpzz_9o8Q",
+ "dub_voice": "Bianca"
+}
