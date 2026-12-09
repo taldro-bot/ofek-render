@@ -1,0 +1,21 @@
+{
+ "id": "fr-tip70c08feb",
+ "title": "Un travailleur compétent et vigilant sur le terrain",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Un travailleur compétent et vigilant sur le terrain",
+  "Sur un chantier, les choses évoluent constamment et un accident résulte de la rencontre d'éléments imprévus. Un travailleur formé reste vigilant et attentif sur le terrain.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/crane-signalman-safety-guidelines.jpg",
+  "https://www.tal83.com/img/t-crane-jaffa-gate.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}

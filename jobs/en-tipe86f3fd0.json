@@ -1,0 +1,22 @@
+{
+ "id": "en-tipe86f3fd0",
+ "title": "Did you stop the water? Now we're documenting",
+ "lines": [
+  "Daily work-at-height tip: Did you stop the water? Now we're documenting",
+  "When a property floods, the source of the flow is first isolated to prevent further damage",
+  "and only when the area is safe are photographs taken and documented for the appraiser.",
+  "Ofek et Tal Cranes – work at height training."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/sign-install.jpg",
+  "https://www.tal83.com/img/quick-response-access-solutions-gedera.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Daily work-at-height tip",
+ "maxlines": 8
+}

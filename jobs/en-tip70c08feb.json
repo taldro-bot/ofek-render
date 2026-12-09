@@ -1,0 +1,21 @@
+{
+ "id": "en-tip70c08feb",
+ "title": "A competent and alert worker in the field",
+ "lines": [
+  "Daily work-at-height tip: A competent and alert worker in the field",
+  "A construction site changes frequently and an accident is a meeting of the unexpected and the unplanned. A trained worker maintains alertness and attention in the field.",
+  "Ofek et Tal Cranes – work at height training."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/crane-signalman-safety-guidelines.jpg",
+  "https://www.tal83.com/img/t-crane-jaffa-gate.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Daily work-at-height tip",
+ "maxlines": 8
+}

@@ -1,0 +1,22 @@
+{
+ "id": "fr-tipe86f3fd0",
+ "title": "Avez-vous coupé l'eau ? Nous sommes en train de documenter la situation.",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Avez-vous coupé l'eau ? Nous sommes en train de documenter la situation.",
+  "Lorsqu'une propriété est inondée, la source de l'écoulement est d'abord isolée afin d'éviter d'autres dommages",
+  "et ce n'est que lorsque la zone est sécurisée que des photographies sont prises et documentées pour l'expert.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/sign-install.jpg",
+  "https://www.tal83.com/img/quick-response-access-solutions-gedera.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}

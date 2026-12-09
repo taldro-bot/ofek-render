@@ -1,0 +1,21 @@
+{
+ "id": "am-tipe86f3fd0",
+ "title": "ውሃውን አቁመሃል? አሁን እየመዘገብን ነው",
+ "lines": [
+  "የዕለቱ ምክር: በከፍታ ላይ ሥራ: ውሃውን አቁመሃል? አሁን እየመዘገብን ነው",
+  "አንድ ንብረት በጎርፍ ሲጥለቀለቅ፣ የፍሰቱ ምንጭ በመጀመሪያ ተለይቶ ተጨማሪ ጉዳት እንዳይደርስበት ይደረጋል፣ እና ቦታው ደህንነቱ የተጠበቀ ሲሆን ብቻ ነው ለገምጋሚው ፎቶግራፎች የሚነሱትና የተመዘገቡት።",
+  "ኦፌክ ኤት ታል ክሬንስ – በከፍታ ላይ የሥራ ስልጠና።"
+ ],
+ "photos": [
+  "https://www.tal83.com/img/sign-install.jpg",
+  "https://www.tal83.com/img/quick-response-access-solutions-gedera.jpg"
+ ],
+ "lang": "am",
+ "voice": "am-ET-AmehaNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "የዕለቱ ምክር: በከፍታ ላይ ሥራ",
+ "maxlines": 8
+}

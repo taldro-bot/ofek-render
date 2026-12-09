@@ -1,0 +1,21 @@
+{
+ "id": "tip70c08feb",
+ "title": "עובד מוכשר וערני בשטח",
+ "lines": [
+  "טיפ יומי לעבודה בגובה: עובד מוכשר וערני בשטח",
+  "אתר בנייה משתנה לעתים תכופות ותאונה היא מפגש בין בלתי צפוי לבלתי מתוכנן. עובד שהוכשר לכך שומר על ערנות ותשומת לב בשטח.",
+  "אופק את טל מנופים – הדרכות עבודה בגובה."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/crane-signalman-safety-guidelines.jpg",
+  "https://www.tal83.com/img/t-crane-jaffa-gate.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "טיפ יומי לעבודה בגובה",
+ "maxlines": 8
+}

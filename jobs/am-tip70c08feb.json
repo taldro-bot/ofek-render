@@ -1,0 +1,21 @@
+{
+ "id": "am-tip70c08feb",
+ "title": "በዘርፉ ውስጥ ብቃት ያለው እና ንቁ ሰራተኛ",
+ "lines": [
+  "የዕለቱ ምክር: በከፍታ ላይ ሥራ: በዘርፉ ውስጥ ብቃት ያለው እና ንቁ ሰራተኛ",
+  "የግንባታ ቦታ በተደጋጋሚ ይቀየራል፤ አደጋ ደግሞ ያልተጠበቁ እና ያልታቀዱ ስብሰባዎችን ያካትታል። የሰለጠነ ሠራተኛ በሜዳው ውስጥ ንቁ እና ትኩረትን ይጠብቃል።",
+  "ኦፌክ ኤት ታል ክሬንስ – በከፍታ ላይ የሥራ ስልጠና።"
+ ],
+ "photos": [
+  "https://www.tal83.com/img/crane-signalman-safety-guidelines.jpg",
+  "https://www.tal83.com/img/t-crane-jaffa-gate.jpg"
+ ],
+ "lang": "am",
+ "voice": "am-ET-AmehaNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "የዕለቱ ምክር: በከፍታ ላይ ሥራ",
+ "maxlines": 8
+}
