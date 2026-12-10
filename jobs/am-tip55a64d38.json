@@ -1,0 +1,21 @@
+{
+ "id": "am-tip55a64d38",
+ "title": "የግፊት መለኪያውን መደበኛ ክትትል",
+ "lines": [
+  "የዕለቱ ምክር: በከፍታ ላይ ሥራ: የግፊት መለኪያውን መደበኛ ክትትል",
+  "በመደበኛ ፍተሻዎች ወቅት፣ በማጥፊያው ላይ ያለው የግፊት መለኪያ ወይም አመልካች በአግባቡ እየሰራ መሆኑን ለማረጋገጥ ይፈተሻል።",
+  "ኦፌክ ኤት ታል ክሬንስ – በከፍታ ላይ የሥራ ስልጠና።"
+ ],
+ "photos": [
+  "https://www.tal83.com/img/boom-towers.jpg",
+  "https://www.tal83.com/img/truck-street.jpg"
+ ],
+ "lang": "am",
+ "voice": "am-ET-AmehaNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "የዕለቱ ምክር: በከፍታ ላይ ሥራ",
+ "maxlines": 8
+}

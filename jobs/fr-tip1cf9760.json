@@ -1,0 +1,24 @@
+{
+ "id": "fr-tip1cf9760",
+ "title": "Inspection visuelle du harnais",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Inspection visuelle du harnais",
+  "Assurez-vous que le harnais est bien en place et que l'étiquette est lisible",
+  "puis inspectez-le visuellement : vérifiez l'absence de déchirures",
+  "de coutures qui se défont, de dommages causés par la chaleur ou des produits chimiques",
+  "et assurez-vous de l'intégrité des boucles et des anneaux.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-boom-ac-herzliya.jpg",
+  "https://www.tal83.com/img/t-harness-hook.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}

@@ -1,0 +1,21 @@
+{
+ "id": "en-tip55a64d38",
+ "title": "Regular monitoring of the pressure gauge",
+ "lines": [
+  "Daily work-at-height tip: Regular monitoring of the pressure gauge",
+  "During regular inspections, the pressure gauge or indicator on the extinguisher is checked to ensure that it is in proper operating condition.",
+  "Ofek et Tal Cranes – work at height training."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/boom-towers.jpg",
+  "https://www.tal83.com/img/truck-street.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Daily work-at-height tip",
+ "maxlines": 8
+}

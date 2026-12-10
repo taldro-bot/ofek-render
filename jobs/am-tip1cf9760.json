@@ -1,0 +1,21 @@
+{
+ "id": "am-tip1cf9760",
+ "title": "የገመድ ማሰሪያውን የእይታ ምርመራ",
+ "lines": [
+  "የዕለቱ ምክር: በከፍታ ላይ ሥራ: የገመድ ማሰሪያውን የእይታ ምርመራ",
+  "ማሰሪያው በቦታው መቀመጡን እና መለያው ሊነበብ የሚችል መሆኑን ያረጋግጡ፣ እና በእይታ ይመርምሩ፡- እንባዎችን፣ ስፌቶችን መፍታትን፣ ሙቀትን ወይም የኬሚካል ጉዳትን ያስወግዱ፣ እና የመያዣዎቹን እና የቀለበቶቹን ትክክለኛነት ያረጋግጡ።",
+  "ኦፌክ ኤት ታል ክሬንስ – በከፍታ ላይ የሥራ ስልጠና።"
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-boom-ac-herzliya.jpg",
+  "https://www.tal83.com/img/t-harness-hook.jpg"
+ ],
+ "lang": "am",
+ "voice": "am-ET-AmehaNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "የዕለቱ ምክር: በከፍታ ላይ ሥራ",
+ "maxlines": 8
+}

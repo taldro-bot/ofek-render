@@ -1,0 +1,23 @@
+{
+ "id": "en-tip1cf9760",
+ "title": "Visual inspection of the harness",
+ "lines": [
+  "Daily work-at-height tip: Visual inspection of the harness",
+  "Make sure the harness is in place and the label is legible",
+  "and visually inspect it: rule out tears, unraveling seams",
+  "heat or chemical damage, and verify the integrity of the buckles and rings.",
+  "Ofek et Tal Cranes – work at height training."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-boom-ac-herzliya.jpg",
+  "https://www.tal83.com/img/t-harness-hook.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Daily work-at-height tip",
+ "maxlines": 8
+}
