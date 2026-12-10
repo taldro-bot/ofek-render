@@ -1,0 +1,24 @@
+{
+ "id": "r261210194",
+ "title": "טיפ יומי: ייצוג מקצועי באומדן הנזק",
+ "lines": [
+  "טיפ יומי מאופק את טל.",
+  "ייצוג מקצועי באומדן הנזק.",
+  "בקרות נזק בנכס, שמאי מטעמכם בוחן את הפגיעה ביסודיות וללא ניגוד עניינים",
+  "כדי להבטיח אומדן מקיף וריאלי לשיקום.",
+  "טיפ ביום – שומר עליכם. אופק את טל מנופים."
+ ],
+ "photos": [
+  "assets/cities/tlv-neve-tzedek.jpg",
+  "https://www.tal83.com/img/manof-sal-guide-and-ordering.jpg",
+  "https://www.tal83.com/img/aerial-platform-rental-nes-ziona.jpg",
+  "https://www.tal83.com/img/safety-tip-height-training-anchor-point.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "tip",
+ "audio_url": "https://drive.google.com/uc?export=download&id=1pUQ11wSUCoc_vfCV2i2PNu5qfeWercY6",
+ "dub_voice": "Deepa"
+}
