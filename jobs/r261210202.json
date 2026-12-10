@@ -1,0 +1,22 @@
+{
+ "id": "r261210202",
+ "title": "קבלן, תמונה שווה אלף מילים",
+ "lines": [
+  "קבלן, לפני שמזמינים – שלח תמונה.",
+  "תמונה של הרחוב, של הגג, ושל הדרך.",
+  "ככה יודעים איזה מנוף מתאים.",
+  "בלי הפתעות ביום העבודה.",
+  "וואטסאפ 050-9081114. אופק את טל מנופים."
+ ],
+ "photos": [
+  "assets/cities/ashkelon.jpg",
+  "https://www.tal83.com/img/risk-assessment-safety-tip-height-work.jpg",
+  "https://www.tal83.com/img/aerial-work-platforms-tree-trimming-field-story.jpg",
+  "https://www.tal83.com/img/sign-install.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "question"
+}
