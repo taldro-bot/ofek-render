@@ -1,0 +1,21 @@
+{
+ "id": "sh04",
+ "title": "פרצו לכם הביתה? ככה בונים תביעה",
+ "lines": [
+  "פריצה זה רגע קשה. אבל צריך לפעול נכון.",
+  "מגישים תלונה במשטרה – רוב הפוליסות דורשות.",
+  "עושים רשימה של כל מה שנגנב.",
+  "אין קבלות? תמונות ודפי בנק עוזרים.",
+  "ולא לשכוח: דלת, חלון, מנעול – גם זה נזק.",
+  "שמאי מטעמכם עוזר לא להפסיד. טל – 050-9081114."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/water-damage-appraiser-givat-shmuel.jpg",
+  "https://www.tal83.com/img/property-appraiser-ramat-gan.jpg",
+  "https://www.tal83.com/img/property-appraiser-petah-tikva.jpg",
+  "https://www.tal83.com/img/water-damage-appraiser-tel-aviv.jpg"
+ ],
+ "voice": "he-IL-AvriNeural",
+ "presenter": true,
+ "v": 3
+}
