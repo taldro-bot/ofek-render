@@ -1,0 +1,21 @@
+{
+ "id": "am-tipdd64123",
+ "title": "በተሽከርካሪው ውስጥ የእሳት ማጥፊያውን በተደጋጋሚ መመርመር",
+ "lines": [
+  "የዕለቱ ምክር: በከፍታ ላይ ሥራ: በተሽከርካሪው ውስጥ የእሳት ማጥፊያውን በተደጋጋሚ መመርመር",
+  "እንደ ተሽከርካሪ ውስጥ ባሉ የንዝረት አካባቢዎች፣ የእሳት ማጥፊያው በተመደበለት ቦታ እና በጥሩ ሁኔታ ላይ መሆኑን ለማረጋገጥ በተደጋጋሚ ፍተሻዎችን ያድርጉ።",
+  "ኦፌክ ኤት ታል ክሬንስ – በከፍታ ላይ የሥራ ስልጠና።"
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-crane-tlv.jpg",
+  "https://www.tal83.com/img/t-basket-night.jpg"
+ ],
+ "lang": "am",
+ "voice": "am-ET-AmehaNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "የዕለቱ ምክር: በከፍታ ላይ ሥራ",
+ "maxlines": 8
+}

@@ -3,7 +3,7 @@
 "street-reach": 1,
 "ziud-2": 1,
 "ziud-3": 1,
-"t-basket-night": 1,
+"t-basket-night": 2,
 "ziud-1": 1,
 "t-crane-jlm-street": 1,
 "crane-signalman-safety-guidelines": 2,
@@ -11,7 +11,7 @@
 "aerial-work-platform-rental-petah-tikva": 1,
 "aerial-platform-rental-nes-ziona": 1,
 "aerial-lift-rental-shoham": 1,
-"boom-lift-rental-yehud": 1,
+"boom-lift-rental-yehud": 2,
 "ai-basket-sign": 1,
 "manof-sal-guide-and-ordering": 1,
 "t-crane-port": 1,
@@ -33,9 +33,10 @@
 "ladder-course": 1,
 "teuda-mevaker-matafim": 1,
 "t-crane-rothschild": 1,
-"hero-boom": 1,
+"hero-boom": 2,
 "sign-install": 1,
 "quick-response-access-solutions-gedera": 1,
 "boom-towers": 1,
-"truck-street": 1
+"truck-street": 1,
+"t-crane-tlv": 1
 }

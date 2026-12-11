@@ -1,0 +1,22 @@
+{
+ "id": "fr-tipdd64123",
+ "title": "Inspection fréquente de l'extincteur dans le véhicule",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Inspection fréquente de l'extincteur dans le véhicule",
+  "Dans un environnement soumis à des vibrations, comme dans un véhicule",
+  "effectuez des vérifications régulières plus fréquentes pour vous assurer que l'extincteur se trouve à son emplacement désigné et qu'il est en bon état de fonctionnement.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-crane-tlv.jpg",
+  "https://www.tal83.com/img/t-basket-night.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}

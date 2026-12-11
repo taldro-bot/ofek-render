@@ -1,0 +1,22 @@
+{
+ "id": "en-tipdd64123",
+ "title": "Frequent inspection of the fire extinguisher in the vehicle",
+ "lines": [
+  "Daily work-at-height tip: Frequent inspection of the fire extinguisher in the vehicle",
+  "In a vibration environment such as in a vehicle",
+  "perform regular checks more frequently to ensure that the extinguisher is in its designated location and in good working order.",
+  "Ofek et Tal Cranes – work at height training."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-crane-tlv.jpg",
+  "https://www.tal83.com/img/t-basket-night.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Daily work-at-height tip",
+ "maxlines": 8
+}
