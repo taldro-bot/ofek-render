@@ -1,0 +1,20 @@
+{
+ "id": "sh09",
+ "title": "השמאי שלכם – על חשבון הביטוח?",
+ "lines": [
+  "הרבה לא יודעים את זה:",
+  "בפוליסה התקנית, הוצאות שמאי לתיקון הדירה נכללות בתגמולים.",
+  "התנאי – להודיע לחברת הביטוח מראש.",
+  "אז לפני שמזמינים שמאי – שולחים הודעה לביטוח.",
+  "טל צרור, שמאי רכוש מוסמך – 050-9081114."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/ai-shamai-appraiser.jpg",
+  "https://www.tal83.com/img/ai-shamai-pipe.jpg",
+  "https://www.tal83.com/img/ai-shamai-fire.jpg",
+  "https://www.tal83.com/img/ai-shamai-happy.jpg"
+ ],
+ "voice": "he-IL-AvriNeural",
+ "presenter": true,
+ "v": 3
+}

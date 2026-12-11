@@ -1,0 +1,20 @@
+{
+ "id": "sh08",
+ "title": "הביטוח מאחר לשלם? מגיעה לכם ריבית",
+ "lines": [
+  "הגשתם תביעה, והביטוח מושך זמן?",
+  "לפי הפוליסה התקנית – אחרי 30 יום מהגשת התביעה, נוספת ריבית והצמדה.",
+  "שמרו את תאריך ההגשה, וכל מכתב.",
+  "ושמאי מטעמכם עוזר להזיז את התיק קדימה.",
+  "טל צרור – 050-9081114."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/ai-shamai-appraiser.jpg",
+  "https://www.tal83.com/img/ai-shamai-ceiling.jpg",
+  "https://www.tal83.com/img/ai-shamai-happy.jpg",
+  "https://www.tal83.com/img/ai-shamai-happy.jpg"
+ ],
+ "voice": "he-IL-AvriNeural",
+ "presenter": true,
+ "v": 3
+}

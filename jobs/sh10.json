@@ -1,0 +1,20 @@
+{
+ "id": "sh10",
+ "title": "נשרף הבית? מגיע לכם שכר דירה",
+ "lines": [
+  "כשהדירה לא ראויה למגורים אחרי שריפה או הצפה –",
+  "הביטוח משלם שכר דירה חלופי.",
+  "בפוליסה הבסיסית: עד 12 חודשים, או עד 15% מסכום ביטוח הדירה – הנמוך מביניהם.",
+  "צריך קביעה של מהנדס, וקבלות על השכירות.",
+  "טל צרור, שמאי רכוש – 050-9081114."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/ai-shamai-fire.jpg",
+  "https://www.tal83.com/img/ai-shamai-fire.jpg",
+  "https://www.tal83.com/img/ai-shamai-appraiser.jpg",
+  "https://www.tal83.com/img/ai-shamai-happy.jpg"
+ ],
+ "voice": "he-IL-AvriNeural",
+ "presenter": true,
+ "v": 3
+}

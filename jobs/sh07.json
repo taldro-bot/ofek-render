@@ -1,0 +1,20 @@
+{
+ "id": "sh07",
+ "title": "ביטוח דירה בסיסי – בלי הרחבות!",
+ "lines": [
+  "ידעתם? הפוליסה הבסיסית לא כוללת הרחבות.",
+  "נזקי מים מצנרת? בדרך כלל זו הרחבה שצריך לקנות בנפרד.",
+  "יש חברות שמכסות גם נזקי איטום – אבל רק בהרחבה.",
+  "תבדקו עכשיו מה כתוב במפרט שלכם, לפני שקורה משהו.",
+  "טל צרור, שמאי רכוש – 050-9081114."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/ai-shamai-ceiling.jpg",
+  "https://www.tal83.com/img/ai-shamai-pipe.jpg",
+  "https://www.tal83.com/img/ai-shamai-appraiser.jpg",
+  "https://www.tal83.com/img/ai-shamai-happy.jpg"
+ ],
+ "voice": "he-IL-AvriNeural",
+ "presenter": true,
+ "v": 3
+}
