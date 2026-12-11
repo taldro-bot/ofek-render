@@ -1,0 +1,20 @@
+{
+ "id": "shq12",
+ "title": "מטף כיבוי – מבנה או תכולה?",
+ "lines": [
+  "שאלון השמאי: מטף הכיבוי בבית – מבנה או תכולה?",
+  "חשבו רגע…",
+  "התשובה: תכולה! אפשר לקחת אותו איתכם כשעוברים דירה.",
+  "כלל אצבע: מה שזז – תכולה. מה שמחובר קבוע – מבנה.",
+  "טל צרור, שמאי רכוש – 050-9081114."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/ai-shamai-fire.jpg",
+  "https://www.tal83.com/img/ai-shamai-appraiser.jpg",
+  "https://www.tal83.com/img/ai-shamai-happy.jpg",
+  "https://www.tal83.com/img/ai-shamai-happy.jpg"
+ ],
+ "voice": "he-IL-AvriNeural",
+ "presenter": true,
+ "v": 3
+}

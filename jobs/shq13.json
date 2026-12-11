@@ -1,0 +1,20 @@
+{
+ "id": "shq13",
+ "title": "ביטוח משכנתא – מכסה את הרהיטים?",
+ "lines": [
+  "שאלון השמאי: יש לכם ביטוח משכנתא. הספה והטלוויזיה מכוסות?",
+  "חשבו רגע…",
+  "התשובה: בדרך כלל לא. ביטוח משכנתא מכסה את המבנה בלבד.",
+  "לרהיטים ולמכשירי חשמל צריך ביטוח תכולה.",
+  "טל צרור, שמאי רכוש – 050-9081114."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/ai-shamai-appraiser.jpg",
+  "https://www.tal83.com/img/ai-shamai-fire.jpg",
+  "https://www.tal83.com/img/ai-shamai-happy.jpg",
+  "https://www.tal83.com/img/ai-shamai-happy.jpg"
+ ],
+ "voice": "he-IL-AvriNeural",
+ "presenter": true,
+ "v": 3
+}

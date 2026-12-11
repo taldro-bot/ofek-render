@@ -1,0 +1,20 @@
+{
+ "id": "shq11",
+ "title": "ארון חשמל – מבנה או תכולה?",
+ "lines": [
+  "שאלון השמאי: ארון החשמל בבית – מבנה או תכולה?",
+  "חשבו רגע…",
+  "התשובה: מבנה. מתקני החשמל של הדירה הם חלק מהמבנה.",
+  "כלל אצבע: מה שנשאר מחובר לדירה כשעוברים – מבנה.",
+  "טל צרור, שמאי רכוש – 050-9081114."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/ai-shamai-fire.jpg",
+  "https://www.tal83.com/img/ai-shamai-appraiser.jpg",
+  "https://www.tal83.com/img/ai-shamai-happy.jpg",
+  "https://www.tal83.com/img/ai-shamai-happy.jpg"
+ ],
+ "voice": "he-IL-AvriNeural",
+ "presenter": true,
+ "v": 3
+}
