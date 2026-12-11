@@ -1,0 +1,23 @@
+{
+ "id": "r261211206",
+ "title": "גיזום עץ גבוה בגדרה",
+ "lines": [
+  "עץ גבוה ליד הבית בגדרה?",
+  "מנוף סל מעלה את הגוזם בדיוק למקום.",
+  "מורידים ענפים בשליטה, בלי לפגוע בגג.",
+  "הלקוח רק מכין קפה. אנחנו עושים את השאר.",
+  "אופק את טל מנופים, שירות בכל הארץ."
+ ],
+ "photos": [
+  "assets/cities/at-jaffa-gate-a3eb.jpg",
+  "https://www.tal83.com/img/safety-tip-height-training-anchor-point.jpg",
+  "https://www.tal83.com/img/aerial-work-platforms-tree-trimming-field-story.jpg",
+  "https://www.tal83.com/img/crane-hand-signals-guide.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "audio_url": "https://drive.google.com/uc?export=download&id=1Om6isfWKL10HAD5Mt0xY6cPSxh1LiHtJ",
+ "dub_voice": "Bianca"
+}
