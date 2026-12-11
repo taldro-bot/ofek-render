@@ -1,0 +1,24 @@
+{
+ "id": "r261211208",
+ "title": "נושאי ההדרכה לפי החוק",
+ "lines": [
+  "מה לומדים בהדרכת עבודה בגובה?",
+  "ציוד ומערכות אבטחה, ובדיקת הציוד.",
+  "זיהוי סיכונים ומניעתם.",
+  "נקודות עיגון, והכוחות שפועלים בנפילה.",
+  "הדרכות לכל התחומים: אופק את טל, 050-9081114."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-netanya.jpg",
+  "https://www.tal83.com/img/aerial-work-platforms-tree-trimming-field-story.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/bucket-truck-crane-hadera.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "regs",
+ "audio_url": "https://drive.google.com/uc?export=download&id=1j6HC37fnKHQpcO8jFuHDq_H_vcXEYm8j",
+ "dub_voice": "Ishita"
+}
