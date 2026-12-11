@@ -2,6 +2,8 @@
 import json, os, sys, urllib.request
 MAN = os.environ.get('DUB_MANIFEST', '')
 done = set(open('state/dubbed.txt').read().split()) if os.path.exists('state/dubbed.txt') else set()
+# 11.12: ids whose dubbed audio is broken – skipped so one bad file doesn't fail every run
+done |= set(open('state/dub_bad.txt').read().split()) if os.path.exists('state/dub_bad.txt') else set()
 pend = [x for x in open('state/pending.txt').read().split() if x not in done] if os.path.exists('state/pending.txt') else []
 # 4.12: non-Hebrew typewriter jobs (e.g. English parasha) use a free edge-tts voice – ready without Soniox
 edge = [x for x in open('state/pending_edge.txt').read().split() if x not in done] if os.path.exists('state/pending_edge.txt') else []
