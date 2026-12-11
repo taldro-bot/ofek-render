@@ -18,6 +18,11 @@ for jid in pend:   # 21.11: take the first MAXN that are dubbed (not just the fi
     n += 1
     p = 'jobs/%s.json' % jid; j = json.load(open(p))
     j['audio_url'] = 'https://drive.google.com/uc?export=download&id=' + man[jid]['a']; j['dub_voice'] = man[jid]['v']
+    try:   # 11.12: check the dubbed audio is a real audio file before rendering (a broken one used to fail every run)
+        hd = urllib.request.urlopen(urllib.request.Request(j['audio_url'], headers={'User-Agent': 'Mozilla/5.0', 'Range': 'bytes=0-15'}), timeout=60).read(16)
+        ok = hd[:3] == b'ID3' or (len(hd) > 1 and hd[0] == 0xFF and (hd[1] & 0xE0) == 0xE0) or hd[:4] in (b'RIFF', b'OggS', b'fLaC') or hd[4:8] == b'ftyp'
+    except Exception: ok = False
+    if not ok: n -= 1; sys.stderr.write('skip broken audio ' + jid + '\n'); continue
     if man[jid].get('a2'): j['answer_url'] = 'https://drive.google.com/uc?export=download&id=' + man[jid]['a2']
     elif j.get('quizvid'): n -= 1; continue   # quiz needs both voices
     json.dump(j, open(p, 'w'), ensure_ascii=False, indent=1)
