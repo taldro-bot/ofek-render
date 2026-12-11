@@ -1,0 +1,20 @@
+{
+ "id": "shq07",
+ "title": "מזומן בבית – כמה מכוסה?",
+ "lines": [
+  "שאלון השמאי: פרצו לכם הביתה וגנבו מזומן. כמה הביטוח מחזיר?",
+  "חשבו רגע…",
+  "התשובה: מעט מאוד. בפוליסה הבסיסית – רק עד חצי אחוז מסכום ביטוח התכולה.",
+  "כסף גדול? לא שומרים בבית.",
+  "טל צרור, שמאי רכוש – 050-9081114."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/ai-shamai-breakin.jpg",
+  "https://www.tal83.com/img/ai-shamai-appraiser.jpg",
+  "https://www.tal83.com/img/ai-shamai-breakin.jpg",
+  "https://www.tal83.com/img/ai-shamai-happy.jpg"
+ ],
+ "voice": "he-IL-AvriNeural",
+ "presenter": true,
+ "v": 3
+}

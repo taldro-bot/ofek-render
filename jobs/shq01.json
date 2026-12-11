@@ -1,0 +1,20 @@
+{
+ "id": "shq01",
+ "title": "מבנה או תכולה – מה ההבדל?",
+ "lines": [
+  "שאלון השמאי: מה ההבדל בין ביטוח מבנה לביטוח תכולה?",
+  "חשבו רגע…",
+  "התשובה: מבנה זה הדירה עצמה – קירות, רצפה, צנרת, וכל מה שמחובר חיבור של קבע.",
+  "תכולה זה מה שאפשר להוציא מהבית: רהיטים, מכשירי חשמל, בגדים.",
+  "יש לכם ביטוח למבנה בלבד דרך המשכנתא? התכולה לא מכוסה."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/ai-shamai-appraiser.jpg",
+  "https://www.tal83.com/img/ai-shamai-ceiling.jpg",
+  "https://www.tal83.com/img/ai-shamai-happy.jpg",
+  "https://www.tal83.com/img/ai-shamai-happy.jpg"
+ ],
+ "voice": "he-IL-AvriNeural",
+ "presenter": true,
+ "v": 3
+}
