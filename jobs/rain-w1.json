@@ -1,0 +1,23 @@
+{
+ "id": "rain-w1",
+ "title": "חורף עכשיו – גם המנופאי בן אדם",
+ "lines": [
+  "חברים, מזג אוויר חורפי עכשיו.",
+  "המנוף עשוי ברזל, יוצר במקור בשוודיה, ועמיד בכל מזג אוויר.",
+  "אבל המנופאי שלנו? עדיין בן אדם. קר לו, וחם לו.",
+  "אם הוא חוזר הביתה רטוב מהגשם – הוא חולה, וסובל מאוד מהקור.",
+  "יורד גשם, או קר בצורה מוגזמת? תבדקו אם אפשר לדחות את העבודה.",
+  "רק אם אין ברירה – עובדים בקור או בחום קיצוני.",
+  "ובקיץ? דוחים בכיף לשעות הלילה, בלי בעיה."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/hero-boom.jpg",
+  "https://www.tal83.com/img/ai-jib-telaviv.jpg",
+  "https://www.tal83.com/img/bucket-crane-petah-tikva.jpg",
+  "https://www.tal83.com/img/boom-towers.jpg",
+  "https://www.tal83.com/img/crane-basket-safety-tip-power-lines.jpg"
+ ],
+ "voice": "he-IL-AvriNeural",
+ "presenter": true,
+ "v": 3
+}
