@@ -1,0 +1,24 @@
+{
+ "id": "r261212214",
+ "title": "טיפ יומי: הנפה מבוקרת ללא טלטול",
+ "lines": [
+  "טיפ יומי מאופק את טל.",
+  "הנפה מבוקרת ללא טלטול.",
+  "הקפידו על קשירה יציבה של המטען למניעת טלטול.",
+  "שינוי עומס פתאומי יוצר הלם שמזיק לכבלי ההרמה ומגביר סיכון לקריעתם.",
+  "טיפ ביום – שומר עליכם. אופק את טל מנופים."
+ ],
+ "photos": [
+  "assets/cities/ai3-hod-hasharon.jpg",
+  "https://www.tal83.com/img/street-reach.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/aerial-platform-rental-nes-ziona.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "tip",
+ "audio_url": "https://drive.google.com/uc?export=download&id=1ABK_eMB92U5pyyCa6snNlFZbaha5Dd9s",
+ "dub_voice": "Harper"
+}
