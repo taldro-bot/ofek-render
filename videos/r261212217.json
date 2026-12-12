@@ -1,0 +1,24 @@
+{
+ "id": "r261212217",
+ "title": "ציוד לפני עבודה בגובה",
+ "lines": [
+  "מה חובה ללבוש לעבודה בגובה?",
+  "נעלי בטיחות עם סוליה נגד החלקה.",
+  "קסדת מגן מתאימה, עם רצועת סנטר.",
+  "ורתמה שנבדקה לפי הוראות היצרן.",
+  "ציוד ודרכה: אופק את טל מנופים."
+ ],
+ "photos": [
+  "assets/cities/ai2-place-c7230998-61b3-4a08-93f6-37ed9f986034.jpg",
+  "https://www.tal83.com/img/bucket-crane-rental-yehud.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-tip-ground-inspection-before-setup.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "regs",
+ "audio_url": "https://drive.google.com/uc?export=download&id=16KI4FOz-WCSRsCN1uAPYqCFOmYqTSf5B",
+ "dub_voice": "Hazel"
+}
