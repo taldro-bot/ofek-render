@@ -1,0 +1,21 @@
+{
+ "id": "am-tip1f98a9a3",
+ "title": "የጉዳት ግምገማ ማጣቀሻ አቃፊ",
+ "lines": [
+  "የዕለቱ ምክር: በከፍታ ላይ ሥራ: የጉዳት ግምገማ ማጣቀሻ አቃፊ",
+  "የምትክ መሳሪያ ገዝተሃል ወይስ ለባለሙያ ክፍያ ፈጽመሃል? ፎቶ አንሳና እያንዳንዱን ደረሰኝ ወዲያውኑ በተመደበው አቃፊ ውስጥ አስቀምጠው፣ ይህም ለገምጋሚው የተሟላ ምስል ያሳያል።",
+  "ኦፌክ ኤት ታል ክሬንስ – በከፍታ ላይ የሥራ ስልጠና።"
+ ],
+ "photos": [
+  "https://www.tal83.com/img/ziud-3.jpg",
+  "https://www.tal83.com/img/ziud-2.jpg"
+ ],
+ "lang": "am",
+ "voice": "am-ET-AmehaNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "የዕለቱ ምክር: በከፍታ ላይ ሥራ",
+ "maxlines": 8
+}

@@ -1,0 +1,22 @@
+{
+ "id": "fr-tip862ff349",
+ "title": "Inspection de l'environnement du bâtiment depuis la scène",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Inspection de l'environnement du bâtiment depuis la scène",
+  "Avant d'escalader une structure, familiarisez-vous avec les limites du lieu",
+  "vérifiez l'état général de la structure et maintenez toujours une distance de sécurité par rapport aux lignes électriques et aux installations électriques.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/aerial-lift-rental-shoham.jpg",
+  "https://www.tal83.com/img/aerial-platform-rental-nes-ziona.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}

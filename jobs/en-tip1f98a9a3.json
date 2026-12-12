@@ -1,0 +1,22 @@
+{
+ "id": "en-tip1f98a9a3",
+ "title": "Damage assessment reference folder",
+ "lines": [
+  "Daily work-at-height tip: Damage assessment reference folder",
+  "Did you purchase replacement equipment or pay a professional? Take a photo and immediately save each receipt in a designated folder",
+  "to show the appraiser a complete picture.",
+  "Ofek et Tal Cranes – work at height training."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/ziud-3.jpg",
+  "https://www.tal83.com/img/ziud-2.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Daily work-at-height tip",
+ "maxlines": 8
+}

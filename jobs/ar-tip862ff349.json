@@ -1,0 +1,21 @@
+{
+ "id": "ar-tip862ff349",
+ "title": "معاينة بيئة المبنى من المسرح",
+ "lines": [
+  "نصيحة اليوم للعمل على ارتفاع: معاينة بيئة المبنى من المسرح",
+  "قبل تسلق أي هيكل، تعرف على حدود الموقع، وتحقق من الحالة العامة للهيكل، وحافظ دائمًا على مسافة آمنة من خطوط الكهرباء والمنشآت الكهربائية.",
+  "أوفيك وطال للرافعات – تدريب العمل على ارتفاع."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/aerial-lift-rental-shoham.jpg",
+  "https://www.tal83.com/img/aerial-platform-rental-nes-ziona.jpg"
+ ],
+ "lang": "ar",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "نصيحة اليوم للعمل على ارتفاع",
+ "maxlines": 8
+}

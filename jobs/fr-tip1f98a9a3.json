@@ -1,0 +1,22 @@
+{
+ "id": "fr-tip1f98a9a3",
+ "title": "Dossier de référence pour l'évaluation des dommages",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Dossier de référence pour l'évaluation des dommages",
+  "Avez-vous acheté du matériel de remplacement ou fait appel à un professionnel ? Prenez une photo et conservez immédiatement chaque reçu dans un dossier prévu à cet effet",
+  "afin de présenter à l’évaluateur un dossier complet.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/ziud-3.jpg",
+  "https://www.tal83.com/img/ziud-2.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}
