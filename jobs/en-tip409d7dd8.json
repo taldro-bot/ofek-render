@@ -1,0 +1,22 @@
+{
+ "id": "en-tip409d7dd8",
+ "title": "Proper locking of the helmet buckle",
+ "lines": [
+  "Daily work-at-height tip: Proper locking of the helmet buckle",
+  "Make sure the helmet buckle is fully and properly locked before work. Malfunctioning buckle locking invalidates the helmet",
+  "which protects the head in the danger zone.",
+  "Ofek et Tal Cranes – work at height training."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/teken-eropi-sini-american-ratma.jpg",
+  "https://www.tal83.com/img/ziud-1.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Daily work-at-height tip",
+ "maxlines": 8
+}

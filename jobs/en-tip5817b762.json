@@ -1,0 +1,21 @@
+{
+ "id": "en-tip5817b762",
+ "title": "Controlled swing without shaking",
+ "lines": [
+  "Daily work-at-height tip: Controlled swing without shaking",
+  "Make sure the load is securely tied to prevent shaking. Sudden load changes create shock that damages the lifting cables and increases the risk of them breaking.",
+  "Ofek et Tal Cranes – work at height training."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-crane-rothschild.jpg",
+  "https://www.tal83.com/img/t-crane-jlm-street.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Daily work-at-height tip",
+ "maxlines": 8
+}

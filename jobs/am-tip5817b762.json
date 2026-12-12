@@ -1,0 +1,21 @@
+{
+ "id": "am-tip5817b762",
+ "title": "ቁጥጥር የሚደረግበት ማወዛወዝ ሳይንቀጠቀጥ",
+ "lines": [
+  "የዕለቱ ምክር: በከፍታ ላይ ሥራ: ቁጥጥር የሚደረግበት ማወዛወዝ ሳይንቀጠቀጥ",
+  "ጭነቱ ከመንቀጥቀጥ ለመከላከል ደህንነቱ በተጠበቀ ሁኔታ መያያዙን ያረጋግጡ። ድንገተኛ የጭነት ለውጦች የማንሳት ገመዶችን የሚያበላሹ እና የመሰባበር አደጋን የሚጨምሩ ድንጋጤ ይፈጥራሉ።",
+  "ኦፌክ ኤት ታል ክሬንስ – በከፍታ ላይ የሥራ ስልጠና።"
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-crane-rothschild.jpg",
+  "https://www.tal83.com/img/t-crane-jlm-street.jpg"
+ ],
+ "lang": "am",
+ "voice": "am-ET-AmehaNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "የዕለቱ ምክር: በከፍታ ላይ ሥራ",
+ "maxlines": 8
+}

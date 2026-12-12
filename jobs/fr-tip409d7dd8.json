@@ -1,0 +1,22 @@
+{
+ "id": "fr-tip409d7dd8",
+ "title": "Verrouillage correct de la boucle du casque",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Verrouillage correct de la boucle du casque",
+  "Avant de travailler, assurez-vous que la boucle du casque est bien verrouillée. Un verrouillage défectueux rend le casque inutilisable",
+  "or ce dernier protège la tête dans la zone dangereuse.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/teken-eropi-sini-american-ratma.jpg",
+  "https://www.tal83.com/img/ziud-1.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}

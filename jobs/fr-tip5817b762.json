@@ -1,0 +1,21 @@
+{
+ "id": "fr-tip5817b762",
+ "title": "Balancement contrôlé sans secousses",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Balancement contrôlé sans secousses",
+  "Veillez à bien arrimer la charge pour éviter les vibrations. Les variations brusques de charge engendrent des chocs qui endommagent les câbles de levage et augmentent le risque de rupture.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-crane-rothschild.jpg",
+  "https://www.tal83.com/img/t-crane-jlm-street.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}
