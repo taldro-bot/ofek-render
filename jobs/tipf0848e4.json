@@ -1,0 +1,22 @@
+{
+ "id": "tipf0848e4",
+ "title": "עוצרים ומתאמים מול תשתיות",
+ "lines": [
+  "טיפ יומי לעבודה בגובה: עוצרים ומתאמים מול תשתיות",
+  "תאונה היא מפגש בין הבלתי צפוי לבלתי מתוכנן. בסביבת קווי חשמל עוצרים",
+  "מתאמים ופועלים עם מקדמי ביטחון ללא אלתורים בשטח.",
+  "אופק את טל מנופים – הדרכות עבודה בגובה."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/street-reach.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "טיפ יומי לעבודה בגובה",
+ "maxlines": 8
+}

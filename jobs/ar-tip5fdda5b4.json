@@ -1,0 +1,21 @@
+{
+ "id": "ar-tip5fdda5b4",
+ "title": "إيقاف التدفق قبل بدء التسجيل",
+ "lines": [
+  "نصيحة اليوم للعمل على ارتفاع: إيقاف التدفق قبل بدء التسجيل",
+  "إذا لاحظت تسربًا للمياه، توجه فورًا إلى الصنبور الرئيسي وأغلق تدفق المياه. وبعد التأكد من سلامة المنطقة وتوقف الفيضان، ابدأ بالتقاط الصور لتقديمها إلى مُقيّم العقارات.",
+  "أوفيك وطال للرافعات – تدريب العمل على ارتفاع."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/property-appraisal-safety-tip-harness-inspection.jpg",
+  "https://www.tal83.com/img/safety-tip-height-training-never-stand-under-load.jpg"
+ ],
+ "lang": "ar",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "نصيحة اليوم للعمل على ارتفاع",
+ "maxlines": 8
+}

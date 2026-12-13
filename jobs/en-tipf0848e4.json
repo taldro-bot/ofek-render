@@ -1,0 +1,22 @@
+{
+ "id": "en-tipf0848e4",
+ "title": "Stopping and coordinating with infrastructure",
+ "lines": [
+  "Daily work-at-height tip: Stopping and coordinating with infrastructure",
+  "An accident is an encounter between the unexpected and the unplanned. In the vicinity of power lines",
+  "people stop, coordinate, and operate with safety factors without improvising in the field.",
+  "Ofek et Tal Cranes – work at height training."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/street-reach.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Daily work-at-height tip",
+ "maxlines": 8
+}

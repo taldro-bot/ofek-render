@@ -1,0 +1,22 @@
+{
+ "id": "ru-tip5fdda5b4",
+ "title": "Остановка потока перед началом записи",
+ "lines": [
+  "Совет дня: работа на высоте: Остановка потока перед началом записи",
+  "Если вы обнаружили протечку воды, немедленно подойдите к главному крану и перекройте поток. Только когда территория станет безопасной и затопление прекратится",
+  "начинайте фотографировать для оценщика недвижимости.",
+  "Офек и Таль, краны – обучение работе на высоте."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/property-appraisal-safety-tip-harness-inspection.jpg",
+  "https://www.tal83.com/img/safety-tip-height-training-never-stand-under-load.jpg"
+ ],
+ "lang": "ru",
+ "voice": "ru-RU-DmitryNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Совет дня: работа на высоте",
+ "maxlines": 8
+}

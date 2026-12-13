@@ -1,0 +1,21 @@
+{
+ "id": "fr-tip5fdda5b4",
+ "title": "Arrêter le flux avant de commencer l'enregistrement",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Arrêter le flux avant de commencer l'enregistrement",
+  "Si vous constatez une fuite d'eau, fermez immédiatement le robinet d'arrêt principal. Ce n'est que lorsque la zone est sécurisée et que l'inondation est terminée que vous pourrez prendre des photos pour l'expert immobilier.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/property-appraisal-safety-tip-harness-inspection.jpg",
+  "https://www.tal83.com/img/safety-tip-height-training-never-stand-under-load.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}

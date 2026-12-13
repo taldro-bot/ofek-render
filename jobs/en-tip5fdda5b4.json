@@ -1,0 +1,22 @@
+{
+ "id": "en-tip5fdda5b4",
+ "title": "Stopping the flow before starting the recording",
+ "lines": [
+  "Daily work-at-height tip: Stopping the flow before starting the recording",
+  "If you spot a water leak, go to the main faucet immediately and stop the flow. Only when the area is safe and the flooding has stopped",
+  "start taking photos for the property appraiser.",
+  "Ofek et Tal Cranes – work at height training."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/property-appraisal-safety-tip-harness-inspection.jpg",
+  "https://www.tal83.com/img/safety-tip-height-training-never-stand-under-load.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Daily work-at-height tip",
+ "maxlines": 8
+}
