@@ -1,0 +1,24 @@
+{
+ "id": "r261214237",
+ "title": "לא זורקים מלמעלה!",
+ "lines": [
+  "מותר לזרוק חפצים מהגג?",
+  "לא! מעל שני מטר – אסור להשליך.",
+  "רק דרך שוקת סגורה עם אזור מגודר למטה.",
+  "או הורדה מבוקרת, גם עם כלי הרמה.",
+  "אופק את טל מנופים."
+ ],
+ "photos": [
+  "assets/cities/in-netanya-square-9693.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/boom-lift-tree-pruning-safety-electrical-lines.jpg",
+  "https://www.tal83.com/img/boom-towers.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "regs",
+ "audio_url": "https://drive.google.com/uc?export=download&id=10vmhdnGBhXWNwyFnRGPnSHxXAJzv8owq",
+ "dub_voice": "Freya"
+}
