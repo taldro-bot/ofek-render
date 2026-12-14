@@ -1,0 +1,21 @@
+{
+ "id": "fr-tip20db723a",
+ "title": "Protection lors de travaux sur un toit fragile",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Protection lors de travaux sur un toit fragile",
+  "Lorsque vous travaillez sur un toit fragile, déplacez-vous uniquement sur des plaques de marche stables et utilisez un harnais de sécurité et une longe pour vous ancrer. Ne travaillez jamais seul sur un toit fragile !",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/ziud-1.jpg",
+  "https://www.tal83.com/img/t-boom-ac-herzliya.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}

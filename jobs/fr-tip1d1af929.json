@@ -1,0 +1,22 @@
+{
+ "id": "fr-tip1d1af929",
+ "title": "Travail en hauteur sous supervision",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Travail en hauteur sous supervision",
+  "Ne travaillez jamais seul en hauteur. Assurez-vous qu'une autre personne se trouve au sol pour maintenir un contact visuel",
+  "éviter les attroupements et pouvoir intervenir en cas d'urgence.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/crane-hand-signals-guide.jpg",
+  "https://www.tal83.com/img/t-crane-rothschild.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}
