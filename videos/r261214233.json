@@ -1,0 +1,24 @@
+{
+ "id": "r261214233",
+ "title": "חידון לקבלן: כמה חניות?",
+ "lines": [
+  "חידון לקבלן! כמה חניות צריך לשמור למנוף?",
+  "אחת? שתיים? שלוש?",
+  "כתבו בתגובות.",
+  "בדרך כלל שתיים עד שלוש, בגלל הרגליים התומכות.",
+  "תשמרו מראש. אופק את טל מנופים."
+ ],
+ "photos": [
+  "assets/cities/at-mamilla-mall-d446.jpg",
+  "https://www.tal83.com/img/basket-crane-rental-price-factors.jpg",
+  "https://www.tal83.com/img/bucket-truck-crane-hadera.jpg",
+  "https://www.tal83.com/img/palm-trim.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "quiz",
+ "audio_url": "https://drive.google.com/uc?export=download&id=1KaZEXPloIUnXFu3RrAqYiR9TlXVnn5t7",
+ "dub_voice": "Hazel"
+}
