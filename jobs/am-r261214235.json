@@ -1,0 +1,22 @@
+{
+ "id": "am-r261214235",
+ "title": "ለውጭ ሠራተኞች በከፍታ ላይ የመሥራት ስልጠና",
+ "lines": [
+  "በከፍታ ላይ መሥራት ኦፊሴላዊ ስልጠና ይጠይቃል።",
+  "በእስራኤል የሠራተኛ ሚኒስቴር ደንብ መሠረት – ኮርስና የምስክር ወረቀት።",
+  "የደህንነት ቀበቶ፣ መሰላል፣ ጣሪያ፣ ማንሻዎችና ስካፎልዲንግ።",
+  "ንድፈ ሐሳብና ተግባር፣ በቀላል ቋንቋ።",
+  "ለመመዝገብ: ኦፌክ ኤት ታል፣ 050-9081114።"
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-tel-aviv.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-tip-ground-inspection-before-setup.jpg",
+  "https://www.tal83.com/img/safety-tip-height-training-anchor-point.jpg",
+  "https://www.tal83.com/img/crane-basket-safety-tip-leveling-slopes.jpg"
+ ],
+ "lang": "am",
+ "voice": "am-ET-AmehaNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "foreign"
+}

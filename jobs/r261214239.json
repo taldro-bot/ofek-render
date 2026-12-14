@@ -1,0 +1,22 @@
+{
+ "id": "r261214239",
+ "title": "קבלן, חניון תת-קרקעי מתחת?",
+ "lines": [
+  "קבלן, יש חניון מתחת למקום העמידה?",
+  "רגל תומכת על תקרת חניון – זה סיכון.",
+  "בודקים מראש, ושמים פלטות פיזור.",
+  "עדיף לשאול לפני מאשר להצטער אחרי.",
+  "שאלות? אופק את טל מנופים."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-jerusalem.jpg",
+  "https://www.tal83.com/img/sign-install.jpg",
+  "https://www.tal83.com/img/manof-sal-guide-and-ordering.jpg",
+  "https://www.tal83.com/img/risk-assessment-safety-tip-height-work.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "question"
+}
