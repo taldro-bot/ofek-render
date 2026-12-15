@@ -1,0 +1,23 @@
+{
+ "id": "r261215254",
+ "title": "טיפ יומי: הזזת במה במרחק מקווי מתח",
+ "lines": [
+  "טיפ יומי מאופק את טל.",
+  "הזזת במה במרחק מקווי מתח.",
+  "בזמן תפעול במת הרמה, הזיזו אותה באטיות ובצורה מבוקרת, ושמרו על מרחק בטיחות מקווי מתח וממגבלות סביבת העבודה.",
+  "טיפ ביום – שומר עליכם. אופק את טל מנופים."
+ ],
+ "photos": [
+  "assets/cities/tlv-port.jpg",
+  "https://www.tal83.com/img/crane-signalman-safety-guidelines.jpg",
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg",
+  "https://www.tal83.com/img/hero-boom.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "tip",
+ "audio_url": "https://drive.google.com/uc?export=download&id=1QUciAkFxVG9yLL7zCgO3f_iuMUbLfmU1",
+ "dub_voice": "Ishita"
+}
