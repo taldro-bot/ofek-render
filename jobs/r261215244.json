@@ -1,0 +1,21 @@
+{
+ "id": "r261215244",
+ "title": "טיפ יומי: שמאי אישי לבחינת הנזק",
+ "lines": [
+  "טיפ יומי מאופק את טל.",
+  "שמאי אישי לבחינת הנזק.",
+  "באירוע נזק, שמאי מטעמכם מתמקד באינטרס שלכם ומסייע לאתר פגיעות נסתרות כדי לקבל תמונה מלאה של המצב.",
+  "טיפ ביום – שומר עליכם. אופק את טל מנופים."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-tel-aviv.jpg",
+  "https://www.tal83.com/img/safety-tip-working-at-height-basket-harness.jpg",
+  "https://www.tal83.com/img/palm-trim.jpg",
+  "https://www.tal83.com/img/crane-basket-safety-tip-power-lines.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "tip"
+}
