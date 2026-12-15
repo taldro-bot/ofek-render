@@ -1,0 +1,23 @@
+{
+ "id": "r261215251",
+ "title": "מה בודק מנופאי ותיק לפני הנפה בסחנין",
+ "lines": [
+  "קרקע: לא שוקעת, לא חלולה, בלי מכסה ביוב.",
+  "חשמל: מרחק ביטחון מכל קו.",
+  "רוח: מעל מהירות מסוימת – לא מניפים.",
+  "מטען: יודעים כמה שוקל, ובאיזה מרחק.",
+  "ככה עובדים בסחנין וככה עובדים בכל הארץ."
+ ],
+ "photos": [
+  "assets/cities/jlm-mahane-yehuda.jpg",
+  "https://www.tal83.com/img/bucket-crane-rental-yehud.jpg",
+  "https://www.tal83.com/img/crane-basket-safety-tip-power-lines.jpg",
+  "https://www.tal83.com/img/aerial-work-platforms-tree-trimming-field-story.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "audio_url": "https://drive.google.com/uc?export=download&id=1-z3zbrlzN9zPV3UXtB-YRZs4yQTjS2YT",
+ "dub_voice": "Kayla"
+}
