@@ -1,8 +1,8 @@
 {
 "bucket-crane-petah-tikva": 2,
 "street-reach": 2,
-"ziud-2": 2,
-"ziud-3": 2,
+"ziud-2": 3,
+"ziud-3": 3,
 "t-basket-night": 2,
 "ziud-1": 3,
 "t-crane-jlm-street": 2,
@@ -15,7 +15,7 @@
 "ai-basket-sign": 1,
 "manof-sal-guide-and-ordering": 1,
 "t-crane-port": 1,
-"ai-jib-telaviv": 1,
+"ai-jib-telaviv": 2,
 "t-boom-ac-herzliya": 3,
 "t-boom-ac-haifa": 1,
 "t-boom-ac-rehovot": 1,
@@ -37,7 +37,7 @@
 "sign-install": 1,
 "quick-response-access-solutions-gedera": 1,
 "boom-towers": 1,
-"truck-street": 1,
+"truck-street": 2,
 "t-crane-tlv": 1,
 "property-appraisal-safety-tip-harness-inspection": 1,
 "safety-tip-height-training-never-stand-under-load": 1

@@ -1,0 +1,21 @@
+{
+ "id": "ar-tipc29cdb1f",
+ "title": "تنظيم البيئة أثناء الرفع",
+ "lines": [
+  "نصيحة اليوم للعمل على ارتفاع: تنظيم البيئة أثناء الرفع",
+  "في موقع منظم ومرتب، تدعم البيئة الإجراءات: اتبع عمليات العمل المناسبة لمنع وجود الأشخاص تحت المعدات المرتفعة.",
+  "أوفيك وطال للرافعات – تدريب العمل على ارتفاع."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/truck-street.jpg",
+  "https://www.tal83.com/img/ai-jib-telaviv.jpg"
+ ],
+ "lang": "ar",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "نصيحة اليوم للعمل على ارتفاع",
+ "maxlines": 8
+}

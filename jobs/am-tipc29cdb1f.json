@@ -1,0 +1,21 @@
+{
+ "id": "am-tipc29cdb1f",
+ "title": "በማንሳት ጊዜ አካባቢን ማደራጀት",
+ "lines": [
+  "የዕለቱ ምክር: በከፍታ ላይ ሥራ: በማንሳት ጊዜ አካባቢን ማደራጀት",
+  "በተደራጀ እና በተስተካከለ ቦታ ላይ፣ አካባቢው ሂደቶችን ይደግፋል፡- ሰዎች ከፍ ባለ መሳሪያ እንዳይያዙ ለመከላከል ተገቢውን የስራ ሂደቶችን ይከተሉ።",
+  "ኦፌክ ኤት ታል ክሬንስ – በከፍታ ላይ የሥራ ስልጠና።"
+ ],
+ "photos": [
+  "https://www.tal83.com/img/truck-street.jpg",
+  "https://www.tal83.com/img/ai-jib-telaviv.jpg"
+ ],
+ "lang": "am",
+ "voice": "am-ET-AmehaNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "የዕለቱ ምክር: በከፍታ ላይ ሥራ",
+ "maxlines": 8
+}

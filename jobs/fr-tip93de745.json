@@ -1,0 +1,23 @@
+{
+ "id": "fr-tip93de745",
+ "title": "Vérification des chevilles, du harnais et du casque",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Vérification des chevilles, du harnais et du casque",
+  "Avant toute intervention, vérifiez le casque, le harnais",
+  "les cordes et les points d'ancrage : assurez-vous qu'ils ne présentent ni déchirures",
+  "ni fissures, ni traces de rouille, et que les systèmes de verrouillage et les boucles sont en bon état. Tout matériel endommagé doit être immédiatement mis au rebut.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/ziud-3.jpg",
+  "https://www.tal83.com/img/ziud-2.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}

@@ -1,0 +1,21 @@
+{
+ "id": "fr-tipc29cdb1f",
+ "title": "Organiser l'environnement pendant le levage",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Organiser l'environnement pendant le levage",
+  "Sur un site organisé et propre, l'environnement favorise le respect des procédures : suivez les processus de travail appropriés pour éviter que des personnes ne se trouvent sous des équipements surélevés.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/truck-street.jpg",
+  "https://www.tal83.com/img/ai-jib-telaviv.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}
