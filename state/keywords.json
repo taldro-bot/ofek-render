@@ -1,0 +1,18 @@
+{
+ "updated": "2026-12-16",
+ "source": "Google Trends IL 12 months + Search Console tal83 28 days + Instagram insights 30 days",
+ "rules": "Instagram: up to 5 hashtags, the keyword goes in the FIRST line of the caption, text language = video language = hashtag language. Different keyword set per branch and per network. Keep a set 2 weeks before changing it.",
+ "branches": {
+  "gova":   {"main": "עבודה בגובה", "trend": 44.0, "more": ["אישור עבודה בגובה", "חידוש אישור עבודה בגובה", "ציוד לעבודה בגובה"], "page": "https://www.tal83.com/avoda-bagova",
+    "instagram": ["#עבודהבגובה", "#בטיחותבעבודה", "#קבלנים", "#הדרכתבטיחות", "#בנייה"], "tiktok": ["#עבודהבגובה", "#בטיחות", "#קבלן", "#workingatheight"], "youtube": ["עבודה בגובה", "אישור עבודה בגובה", "working at height"]},
+  "bamot":  {"main": "במת הרמה", "trend": 26.4, "more": ["במות הרמה להשכרה", "במת מספריים להשכרה", "במות הרמה פתח תקווה"], "page": "https://www.tal83.com/bamot-harama",
+    "instagram": ["#במתהרמה", "#במותהרמה", "#קבלנים", "#שיפוצים", "#פתחתקווה"], "tiktok": ["#במתהרמה", "#שיפוצים", "#boomlift"], "youtube": ["במת הרמה", "במות הרמה להשכרה", "boom lift"]},
+  "gizum":  {"main": "גיזום עצים", "trend": 7.1, "more": ["גיזום עצים עם מנוף", "מנוף לגיזום עצים"], "page": "https://www.tal83.com/manof-sal",
+    "instagram": ["#גיזוםעצים", "#גינון", "#מנוףסל", "#ועדבית", "#treework"], "tiktok": ["#גיזוםעצים", "#treeremoval", "#treework", "#מנוף"], "youtube": ["גיזום עצים", "tree removal crane", "מנוף לגיזום עצים"]},
+  "manof":  {"main": "מנוף סל", "trend": 6.9, "more": ["השכרת מנוף סל", "מנוף סל מחירון", "מנוף סל בכפר סבא", "מנוף סל בחדרה"], "page": "https://www.tal83.com/manof-sal",
+    "instagram": ["#מנוףסל", "#מנוף", "#שלטים", "#קבלנים", "#crane"], "tiktok": ["#מנוף", "#מנוףסל", "#crane", "#heavyequipment"], "youtube": ["מנוף סל", "השכרת מנוף סל", "crane"]},
+  "shamai": {"main": "עובש", "trend_note": "separate scale: עובש 67, ביטוח דירה 55, רטיבות 25, איתור נזילות 9, שמאי רכוש much lower", "more": ["ביטוח דירה", "רטיבות", "נזקי מים", "איתור נזילות", "שמאי רכוש"], "page": "https://shamai.tal83.com/ovesh-badira",
+    "instagram": ["#עובש", "#רטיבות", "#ביטוחדירה", "#שמאירכוש", "#דירהשכורה"], "tiktok": ["#עובש", "#רטיבות", "#ביטוחדירה", "#דירה"], "youtube": ["עובש בדירה", "ביטוח דירה", "רטיבות בקיר"]}
+ },
+ "world": {"crane": 76.7, "tree removal": 12.0, "heavy equipment": 9.6, "boom lift": 3.6, "cherry picker": 1.8}
+}
