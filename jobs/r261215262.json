@@ -1,0 +1,22 @@
+{
+ "id": "r261215262",
+ "title": "קבלן, כמה זמן העבודה באמת?",
+ "lines": [
+  "קבלן, כמה זמן אתה מעריך?",
+  "שעתיים? ארבע? יום שלם?",
+  "תכנון נכון חוסך כסף ועצבים.",
+  "תכין את החומר מוכן לפני שהמנוף מגיע.",
+  "נתאם יחד. אופק את טל מנופים."
+ ],
+ "photos": [
+  "assets/cities/haifa.jpg",
+  "https://www.tal83.com/img/truck-street.jpg",
+  "https://www.tal83.com/img/basket-crane-rental-price-factors.jpg",
+  "https://www.tal83.com/img/tree-lift-ramat-aviv-idan.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "question"
+}
