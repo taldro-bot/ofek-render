@@ -1,0 +1,24 @@
+{
+ "id": "r261215243",
+ "title": "חידון לקבלן: מאיפה מודדים?",
+ "lines": [
+  "חידון לקבלן! מאיפה מודדים מרחק להנפה?",
+  "מהקיר של הבניין, או מהמדרכה?",
+  "חשבו רגע.",
+  "נכון – מהמדרכה, איפה שהמנוף עומד.",
+  "פלוס שלושה-ארבעה מטר ביטחון. אופק את טל מנופים."
+ ],
+ "photos": [
+  "assets/cities/haifa-bahai.jpg",
+  "https://www.tal83.com/img/bucket-crane-petah-tikva.jpg",
+  "https://www.tal83.com/img/aerial-platform-rental-nes-ziona.jpg",
+  "https://www.tal83.com/img/quick-response-access-solutions-gedera.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "quiz",
+ "audio_url": "https://drive.google.com/uc?export=download&id=1-K-QC_q8a4HZVwQpkV3Koy3Xe6LrtMGD",
+ "dub_voice": "Madhura"
+}
