@@ -177,6 +177,8 @@ def main():
     for b in branches:
         try: lib += [(b, x) for x in urllib.request.urlopen(RAW + b + '/list.txt', timeout=30).read().decode().split()]
         except Exception as e: print('skip', b, e, file=sys.stderr)
+    skip = set(open('state/clips_skip.txt').read().split()) if os.path.exists('state/clips_skip.txt') else set()   # 15.12: date stamps / dark road / duplicates
+    lib = [c for c in lib if c[1] not in skip]
     if len(lib) < 8: print('library too small', len(lib), file=sys.stderr); return
     texts = [('tip', t) for t in TIP] + [('question', t) for t in QUESTION] + [('quiz', t) for t in QUIZ] + [('viral', t) for t in VIRAL] + [('regs', t) for t in REGS]
     up = 'state/clipuse.json'; use = json.load(open(up)) if os.path.exists(up) else {}   # 15.12: how many times each clip was used
