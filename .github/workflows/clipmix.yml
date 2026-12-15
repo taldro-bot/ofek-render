@@ -19,7 +19,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: tools
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core >/dev/null
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core >/dev/null && (python3 -m pip install -q --break-system-packages pillow || python3 -m pip install -q pillow) && python3 -c 'import PIL'
       - name: mix
         run: |
           git pull -q origin main
@@ -33,9 +33,9 @@ jobs:
         run: |
           ls out/*.mp4 >/dev/null 2>&1 || { echo "nothing (library still empty?)"; exit 0; }
           mkdir -p /tmp/o && cp out/* /tmp/o/
-          git fetch origin out:out && git checkout out
+          git fetch --depth 1 origin out:out && git checkout out
           for i in 1 2 3 4 5 6 7 8; do
-            git fetch -q origin out && git reset -q --hard origin/out
+            git fetch -q --depth 1 origin out && git reset -q --hard origin/out
             mkdir -p videos && cp /tmp/o/* videos/
             for f in /tmp/o/*.mp4; do b=$(basename "$f" .mp4); grep -qx "$b" upload.txt 2>/dev/null || echo "$b" >> upload.txt; done
             git add videos upload.txt && git commit -qm "clipmix $(date +%F-%T)" && git push -q origin out && break

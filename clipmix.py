@@ -115,7 +115,7 @@ def build(jid, title, lines, picks, rnd, kind, voice=None):
     for i, (b, x) in enumerate(picks):
         src = get(RAW + b + '/clips/' + x, f'{TMP}/s{i}.mp4'); dst = f'{TMP}/v{i}.mp4'
         sp_ = rnd.choice([1.0, 1.0, 1.25, 0.8, 2.0])
-        fx = ''.join([',reverse' if rnd.random() < 0.25 else '', ',hflip' if rnd.random() < 0.3 else '',
+        fx = ''.join([',reverse' if rnd.random() < 0.25 else '', '',
                       rnd.choice(['', '', ',eq=saturation=1.35:contrast=1.08', ',eq=gamma=0.9:saturation=0.8', ',colorbalance=rs=0.08:bs=-0.06', ',hue=s=0'])])
         punch = (i == 0 or rnd.random() < 0.35)   # zoom punch-in at the cut
         zp = (f",scale=w='iw*(1+0.14*max(0,1-t/0.35))':h=-2:eval=frame,crop={{cw}}:{{ch}}" if punch else '')
@@ -148,6 +148,19 @@ def build(jid, title, lines, picks, rnd, kind, voice=None):
                'clips': [b + '/' + x for b, x in picks]}, open(os.path.join(OUT, jid + '.json'), 'w', encoding='utf-8'), ensure_ascii=False)
 
 
+def choose(lib, use, k, rnd):
+    """15.12: least-used clips first, and never two clips of the same scene in one video"""
+    def scene(c):
+        a, b = os.path.splitext(c[1])[0].rsplit('_', 1)
+        return c[0] + a + (str(int(b[1:]) // 6) if b[0] == 'c' else '' if a[0] == 't' else b)
+    order = sorted(lib, key=lambda c: (use.get(c[0] + '/' + c[1], 0), rnd.random())); out, seen = [], set()
+    for c in order:
+        if len(out) < k and scene(c) not in seen: out.append(c); seen.add(scene(c))
+    rnd.shuffle(out)
+    for c in out: use[c[0] + '/' + c[1]] = use.get(c[0] + '/' + c[1], 0) + 1
+    return out
+
+
 def job_main(path):
     """dub.yml: render a dubbed clipmix job (audio_url filled by dubrender.py)"""
     j = json.load(open(path)); rnd = random.Random(hash(j['id']) & 0xffff)
@@ -166,12 +179,15 @@ def main():
         except Exception as e: print('skip', b, e, file=sys.stderr)
     if len(lib) < 8: print('library too small', len(lib), file=sys.stderr); return
     texts = [('tip', t) for t in TIP] + [('question', t) for t in QUESTION] + [('quiz', t) for t in QUIZ] + [('viral', t) for t in VIRAL] + [('regs', t) for t in REGS]
+    up = 'state/clipuse.json'; use = json.load(open(up)) if os.path.exists(up) else {}   # 15.12: how many times each clip was used
     day = datetime.date.today().strftime('%y%m%d'); ids = []
     for _ in range(cnt):
         n = st['n']; rnd = random.Random(n * 104729 + 3); jid = 'r%s%03d' % (day, 700 + n % 100)
         kind, (title, lines) = texts[n % len(texts)]; city = rnd.choice(CITIES)
         title = title.format(c=city); lines = [l.format(c=city) for l in lines]
-        picks = rnd.sample(lib, min(len(lib), len(lines) + 6))
+        picks = choose(lib, use, len(lines) + 6, rnd)
+        st['n'] = n + 1; json.dump(st, open(sp, 'w'))   # saved BEFORE rendering: a crash must never make the same video again
+        json.dump(use, open(up, 'w'))
         if n % 2 == 1:   # every 2nd: dubbed by the Soniox secretaries (engine makes the voice, dub.yml renders)
             os.makedirs('jobs', exist_ok=True)
             json.dump({'id': jid, 'title': title, 'lines': lines, 'lang': 'he', 'clipmix': True, 'kind': kind, 'clips': [b + '/' + x for b, x in picks]},
@@ -179,8 +195,8 @@ def main():
             open('state/pending.txt', 'a').write(jid + '\n')
         else:
             build(jid, title, lines, picks, rnd, kind)
-        st['n'] = n + 1; ids.append(jid)
-    json.dump(st, open(sp, 'w')); print(' '.join(ids))
+        ids.append(jid)
+    print(' '.join(ids))
 
 
 if __name__ == '__main__':
