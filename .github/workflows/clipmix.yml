@@ -28,7 +28,8 @@ jobs:
       - name: save state
         run: |
           git config user.name ofek-bot; git config user.email bot@tal83.com
-          for i in 1 2 3 4 5; do git add state jobs && git commit -qm "clipmix state" || break; git push -q origin HEAD:main && break; git pull -q --rebase origin main; done
+          git add state jobs && git commit -qm "clipmix state" || exit 0
+          for i in 1 2 3 4 5 6; do git push -q origin HEAD:main && exit 0; git pull -q --rebase --autostash origin main || git rebase --abort; sleep $((RANDOM % 8 + 2)); done; echo "state not saved"; exit 1
       - name: publish to out branch
         run: |
           ls out/*.mp4 >/dev/null 2>&1 || { echo "nothing (library still empty?)"; exit 0; }
