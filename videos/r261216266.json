@@ -1,0 +1,23 @@
+{
+ "id": "r261216266",
+ "title": "מנוף סל בטבריה – ככה עושים את זה נכון",
+ "lines": [
+  "קיבלנו קריאה מטבריה.",
+  "מודדים גובה ומרחק מהמדרכה, לא מהקיר.",
+  "מוסיפים שלושה עד ארבעה מטר ביטחון.",
+  "בודקים חוטי חשמל ומקום לתמיכות.",
+  "צריכים מנוף בטבריה? מתקשרים לטל."
+ ],
+ "photos": [
+  "assets/cities/petahtikva.jpg",
+  "https://www.tal83.com/img/aerial-platform-rental-nes-ziona.jpg",
+  "https://www.tal83.com/img/street-reach.jpg",
+  "https://www.tal83.com/img/truck-street.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "audio_url": "https://drive.google.com/uc?export=download&id=1yM1lfROBduvnL99VVsbLx1TDSfGo2CMX",
+ "dub_voice": "Madhura"
+}
