@@ -1,0 +1,22 @@
+{
+ "id": "en-tipdd995db0",
+ "title": "Moving a stage away from power lines",
+ "lines": [
+  "Daily work-at-height tip: Moving a stage away from power lines",
+  "When operating the lifting platform, move it slowly and in a controlled manner",
+  "and maintain a safe distance from power lines and work environment restrictions.",
+  "Ofek et Tal Cranes – work at height training."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/street-reach.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Daily work-at-height tip",
+ "maxlines": 8
+}

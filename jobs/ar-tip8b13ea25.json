@@ -1,0 +1,21 @@
+{
+ "id": "ar-tip8b13ea25",
+ "title": "خبير تقييم شخصي لفحص الأضرار",
+ "lines": [
+  "نصيحة اليوم للعمل على ارتفاع: خبير تقييم شخصي لفحص الأضرار",
+  "في حالة وقوع حادثة ضرر، يقوم خبير التقييم نيابة عنك بالتركيز على مصالحك ويساعد في تحديد الأضرار الخفية للحصول على صورة كاملة للوضع.",
+  "أوفيك وطال للرافعات – تدريب العمل على ارتفاع."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/boom-towers.jpg",
+  "https://www.tal83.com/img/bucket-truck-services-nes-ziona.jpg"
+ ],
+ "lang": "ar",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "نصيحة اليوم للعمل على ارتفاع",
+ "maxlines": 8
+}

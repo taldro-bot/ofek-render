@@ -1,0 +1,21 @@
+{
+ "id": "am-tip8b13ea25",
+ "title": "ጉዳቱን ለመመርመር የግል ገምጋሚ",
+ "lines": [
+  "የዕለቱ ምክር: በከፍታ ላይ ሥራ: ጉዳቱን ለመመርመር የግል ገምጋሚ",
+  "የጉዳት ክስተት በሚከሰትበት ጊዜ፣ በእርስዎ ምትክ የሆነ ገምጋሚ ​​በፍላጎቶችዎ ላይ ያተኩራል እና የተደበቁ ጉዳቶችን ለማግኘት እና የሁኔታውን ሙሉ ምስል ለማግኘት ይረዳል።",
+  "ኦፌክ ኤት ታል ክሬንስ – በከፍታ ላይ የሥራ ስልጠና።"
+ ],
+ "photos": [
+  "https://www.tal83.com/img/boom-towers.jpg",
+  "https://www.tal83.com/img/bucket-truck-services-nes-ziona.jpg"
+ ],
+ "lang": "am",
+ "voice": "am-ET-AmehaNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "የዕለቱ ምክር: በከፍታ ላይ ሥራ",
+ "maxlines": 8
+}

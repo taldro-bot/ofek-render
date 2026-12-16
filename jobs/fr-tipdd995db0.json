@@ -1,0 +1,22 @@
+{
+ "id": "fr-tipdd995db0",
+ "title": "Déplacer une scène loin des lignes électriques",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Déplacer une scène loin des lignes électriques",
+  "Lors de l'utilisation de la plateforme élévatrice",
+  "déplacez-la lentement et de manière contrôlée, et maintenez une distance de sécurité par rapport aux lignes électriques et aux restrictions de l'environnement de travail.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/street-reach.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}

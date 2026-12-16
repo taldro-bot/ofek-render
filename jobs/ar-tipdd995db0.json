@@ -1,0 +1,21 @@
+{
+ "id": "ar-tipdd995db0",
+ "title": "نقل المسرح بعيدًا عن خطوط الكهرباء",
+ "lines": [
+  "نصيحة اليوم للعمل على ارتفاع: نقل المسرح بعيدًا عن خطوط الكهرباء",
+  "عند تشغيل منصة الرفع، قم بتحريكها ببطء وبطريقة محكمة، وحافظ على مسافة آمنة من خطوط الكهرباء وقيود بيئة العمل.",
+  "أوفيك وطال للرافعات – تدريب العمل على ارتفاع."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/street-reach.jpg"
+ ],
+ "lang": "ar",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "نصيحة اليوم للعمل على ارتفاع",
+ "maxlines": 8
+}

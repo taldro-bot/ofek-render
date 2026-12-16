@@ -1,0 +1,21 @@
+{
+ "id": "fr-tip8b13ea25",
+ "title": "Un expert sera chargé d'évaluer les dégâts.",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Un expert sera chargé d'évaluer les dégâts.",
+  "En cas de sinistre, un expert mandaté par vos soins se concentre sur vos intérêts et vous aide à localiser les dommages cachés afin d'obtenir une image complète de la situation.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/boom-towers.jpg",
+  "https://www.tal83.com/img/bucket-truck-services-nes-ziona.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}
