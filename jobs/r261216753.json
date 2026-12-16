@@ -1,0 +1,27 @@
+{
+ "id": "r261216753",
+ "title": "קבלן? 3 שאלות לפני שמזמינים מנוף",
+ "lines": [
+  "קבלן, לפני שאתה מזמין מנוף – שלוש שאלות.",
+  "מה המשקל המדויק, כולל המשטח?",
+  "מה המרחק מהמדרכה לנקודת ההנחה?",
+  "יש חשמל או עצים בדרך?",
+  "ענית? תתקשר, ונסגור תוך דקה. אופק את טל מנופים."
+ ],
+ "lang": "he",
+ "clipmix": true,
+ "kind": "question",
+ "clips": [
+  "clips-tk1/basket_c015.mp4",
+  "clips-tk1/tree_c175.mp4",
+  "clips-tk1/t38_02.mp4",
+  "clips-tk2/t123_00.mp4",
+  "clips-tk2/t126_03.mp4",
+  "clips-220/c220_10.mp4",
+  "clips-tk1/basket_c606.mp4",
+  "clips-tk1/crane_c418.mp4",
+  "clips-tk1/tree_c364.mp4",
+  "clips-tk1/basket_c834.mp4",
+  "clips-tk2/t114_00.mp4"
+ ]
+}
