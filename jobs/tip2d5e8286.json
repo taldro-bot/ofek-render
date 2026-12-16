@@ -1,0 +1,21 @@
+{
+ "id": "tip2d5e8286",
+ "title": "חיבור למניעת נפילה בסל",
+ "lines": [
+  "טיפ יומי לעבודה בגובה: חיבור למניעת נפילה בסל",
+  "בכל כניסה לבמת הרמה, חובה להישאר רתומים לנקודת העיגון הייעודית בעזרת מערכת למניעת נפילה לאורך כל הפעילות.",
+  "אופק את טל מנופים – הדרכות עבודה בגובה."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-basket-night.jpg",
+  "https://www.tal83.com/img/t-harness-hook.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "טיפ יומי לעבודה בגובה",
+ "maxlines": 8
+}

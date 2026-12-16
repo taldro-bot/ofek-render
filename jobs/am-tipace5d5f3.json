@@ -1,0 +1,21 @@
+{
+ "id": "am-tipace5d5f3",
+ "title": "የእሳት ማጥፊያ ለተግባር ዝግጁ ነው",
+ "lines": [
+  "የዕለቱ ምክር: በከፍታ ላይ ሥራ: የእሳት ማጥፊያ ለተግባር ዝግጁ ነው",
+  "ለንዝረት በተጋለጠ የስራ ተሽከርካሪ ውስጥ የእሳት ማጥፊያው በተመደበለት ቦታ ላይ መሆኑን እና በጥሩ ሁኔታ ላይ መሆኑን ለማረጋገጥ ተደጋጋሚ ፍተሻዎችን ያድርጉ።",
+  "ኦፌክ ኤት ታል ክሬንስ – በከፍታ ላይ የሥራ ስልጠና።"
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-crane-port.jpg",
+  "https://www.tal83.com/img/t-boom-ac-rehovot.jpg"
+ ],
+ "lang": "am",
+ "voice": "am-ET-AmehaNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "የዕለቱ ምክር: በከፍታ ላይ ሥራ",
+ "maxlines": 8
+}

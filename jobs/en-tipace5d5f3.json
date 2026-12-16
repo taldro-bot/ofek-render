@@ -1,0 +1,22 @@
+{
+ "id": "en-tipace5d5f3",
+ "title": "Fire extinguisher ready for action",
+ "lines": [
+  "Daily work-at-height tip: Fire extinguisher ready for action",
+  "In a work vehicle that is subject to vibrations",
+  "perform frequent checks to ensure that the fire extinguisher is in its designated location and is in good working order.",
+  "Ofek et Tal Cranes – work at height training."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-crane-port.jpg",
+  "https://www.tal83.com/img/t-boom-ac-rehovot.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Daily work-at-height tip",
+ "maxlines": 8
+}

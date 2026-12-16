@@ -1,0 +1,22 @@
+{
+ "id": "fr-tipace5d5f3",
+ "title": "Extincteur prêt à l'emploi",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Extincteur prêt à l'emploi",
+  "Dans un véhicule de travail soumis à des vibrations",
+  "effectuez des vérifications fréquentes pour vous assurer que l'extincteur se trouve à son emplacement désigné et qu'il est en bon état de fonctionnement.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-crane-port.jpg",
+  "https://www.tal83.com/img/t-boom-ac-rehovot.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}

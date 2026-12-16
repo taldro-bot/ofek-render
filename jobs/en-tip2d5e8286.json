@@ -1,0 +1,21 @@
+{
+ "id": "en-tip2d5e8286",
+ "title": "Connection to prevent falling in the basket",
+ "lines": [
+  "Daily work-at-height tip: Connection to prevent falling in the basket",
+  "At each entrance to the lifting platform, it is mandatory to remain tethered to the designated anchor point using a fall prevention system throughout the entire activity.",
+  "Ofek et Tal Cranes – work at height training."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-basket-night.jpg",
+  "https://www.tal83.com/img/t-harness-hook.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Daily work-at-height tip",
+ "maxlines": 8
+}
