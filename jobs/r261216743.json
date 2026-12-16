@@ -1,0 +1,27 @@
+{
+ "id": "r261216743",
+ "title": "בדיקה יומית למתקן הרמה",
+ "lines": [
+  "לפני כל יום עבודה עם במה או סל הרמה:",
+  "המפעיל בודק צמיגים, כבלים, מעקות ושלטים.",
+  "בודק את מערכות ההפעלה וכפתורי החירום.",
+  "ואת דרך הגישה ומכשולים בשטח.",
+  "משהו חריג? לא מפעילים. אופק את טל מנופים."
+ ],
+ "lang": "he",
+ "clipmix": true,
+ "kind": "regs",
+ "clips": [
+  "clips-tk1/tree_c704.mp4",
+  "clips-tk1/crane_c623.mp4",
+  "clips-tk1/crane_c204.mp4",
+  "clips-tk2/t121_05.mp4",
+  "clips-tk1/crane_c305.mp4",
+  "clips-tk1/crane_c811.mp4",
+  "clips-tk1/tree_c668.mp4",
+  "clips-tk1/tree_c711.mp4",
+  "clips-tk2/t98_00.mp4",
+  "clips-tk1/tree_c410.mp4",
+  "clips-tk1/sign_c911.mp4"
+ ]
+}
