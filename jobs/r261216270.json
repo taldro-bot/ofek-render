@@ -1,0 +1,20 @@
+{
+ "id": "r261216270",
+ "title": "הלקוח אמר לי: \"אין מצב שזה עולה\"",
+ "lines": [
+  "הלקוח אמר לי: אין מצב שזה עולה לגג.",
+  "מטר ממרפסת, עץ באמצע, וחוטים מעל.",
+  "שעה אחרי – זה היה למעלה.",
+  "גם אצלכם אומרים אין מצב? תתייגו מישהו. כי הלקוח אמר לי –"
+ ],
+ "photos": [
+  "assets/cities/tal-jlm-night2.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg",
+  "https://www.tal83.com/img/aerial-work-platforms-tree-trimming-field-story.jpg",
+  "https://www.tal83.com/img/bucket-truck-services-nes-ziona.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true
+}

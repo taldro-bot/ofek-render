@@ -1,0 +1,22 @@
+{
+ "id": "r261216269",
+ "title": "קבלן, שמרת חניה למנוף?",
+ "lines": [
+  "קבלן, שאלה פשוטה: שמרת חניה למנוף?",
+  "מנוף צריך מקום לרגליים התומכות, לא רק לגלגלים.",
+  "בלי חניה – מאבדים שעה ברחוב.",
+  "שומרים שתיים-שלוש חניות מראש.",
+  "ככה עובדים מקצועי. אופק את טל מנופים."
+ ],
+ "photos": [
+  "assets/cities/ai3-givatayim.jpg",
+  "https://www.tal83.com/img/crane-basket-safety-tip-leveling-slopes.jpg",
+  "https://www.tal83.com/img/safety-tip-height-training-anchor-point.jpg",
+  "https://www.tal83.com/img/ground-spotter-height-safety-tip.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "question"
+}
