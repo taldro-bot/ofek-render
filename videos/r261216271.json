@@ -1,0 +1,23 @@
+{
+ "id": "r261216271",
+ "title": "\"מבצע ליילי\"",
+ "lines": [
+  "כאן נכנס לתמונה היתרון האדיר של הציוד שלנו: מנוף זרוע סל אדם מסוג HIAB 122 .",
+  "למה ה-HIAB 122 עשה את ההבדל?",
+  "לא כל מנוף מסוגל לבצע את המשימה הזו.",
+  "רוב המנופים נמדדים ביכולת ההרמה שלהם לגובה, אבל כאן נזקקנו ל- Reach (טווח צדי) של 15 מטרים הצידה .",
+  "המאמר המלא באתר טל שמונים ושלוש."
+ ],
+ "photos": [
+  "assets/cities/at-rosh-hanikra-cliffs-afc4.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/safety-tip-height-training-never-stand-under-load.jpg",
+  "https://www.tal83.com/img/bucket-crane-rental-yehud.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "audio_url": "https://drive.google.com/uc?export=download&id=1EWm_VxrJ1HySKzK6vEWsNWPteiXcjw4V",
+ "dub_voice": "Piper"
+}
