@@ -1,0 +1,23 @@
+{
+ "id": "fr-tipe686aacf",
+ "title": "Procédures de sécurité sur la plateforme élévatrice",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Procédures de sécurité sur la plateforme élévatrice",
+  "Sur le site de levage, les procédures sont scrupuleusement respectées",
+  "sans improvisation dangereuse sur le terrain. Travailler selon les procédures demande du temps et des efforts",
+  "mais cela permet de prévenir les accidents et de sauver des vies.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/ai-basket-sign.jpg",
+  "https://www.tal83.com/img/aerial-work-platforms-tree-trimming-field-story.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}

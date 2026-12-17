@@ -1,0 +1,22 @@
+{
+ "id": "tipe686aacf",
+ "title": "נוהלי בטיחות בבמת הרמה",
+ "lines": [
+  "טיפ יומי לעבודה בגובה: נוהלי בטיחות בבמת הרמה",
+  "במתקן הרמה מקפידים לפעול לפי הנהלים ללא אלתורים מסוכנים בשטח. עבודה לפי הנוהל דורשת זמן ומאמץ",
+  "אך היא מונעת תאונות ומצילה חיים.",
+  "אופק את טל מנופים – הדרכות עבודה בגובה."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/ai-basket-sign.jpg",
+  "https://www.tal83.com/img/aerial-work-platforms-tree-trimming-field-story.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "טיפ יומי לעבודה בגובה",
+ "maxlines": 8
+}

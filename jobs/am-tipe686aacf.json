@@ -1,0 +1,21 @@
+{
+ "id": "am-tipe686aacf",
+ "title": "በሊፍት መድረክ ላይ የደህንነት ሂደቶች",
+ "lines": [
+  "የዕለቱ ምክር: በከፍታ ላይ ሥራ: በሊፍት መድረክ ላይ የደህንነት ሂደቶች",
+  "በማንሳት ተቋሙ ውስጥ፣ በሜዳው ውስጥ አደገኛ የሆኑ ማሻሻያዎች ሳይኖሩባቸው ሂደቶችን በጥንቃቄ ይከተላሉ። እንደ አሠራሩ መስራት ጊዜና ጥረት ይጠይቃል፣ ነገር ግን አደጋዎችን ይከላከላል እና ህይወትንም ያድናል።",
+  "ኦፌክ ኤት ታል ክሬንስ – በከፍታ ላይ የሥራ ስልጠና።"
+ ],
+ "photos": [
+  "https://www.tal83.com/img/ai-basket-sign.jpg",
+  "https://www.tal83.com/img/aerial-work-platforms-tree-trimming-field-story.jpg"
+ ],
+ "lang": "am",
+ "voice": "am-ET-AmehaNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "የዕለቱ ምክር: በከፍታ ላይ ሥራ",
+ "maxlines": 8
+}

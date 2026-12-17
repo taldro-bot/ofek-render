@@ -1,0 +1,22 @@
+{
+ "id": "en-tipe686aacf",
+ "title": "Safety procedures on the lifting platform",
+ "lines": [
+  "Daily work-at-height tip: Safety procedures on the lifting platform",
+  "At the lifting facility, they are careful to follow procedures without dangerous improvisations in the field. Working according to procedure requires time and effort",
+  "but it prevents accidents and saves lives.",
+  "Ofek et Tal Cranes – work at height training."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/ai-basket-sign.jpg",
+  "https://www.tal83.com/img/aerial-work-platforms-tree-trimming-field-story.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Daily work-at-height tip",
+ "maxlines": 8
+}

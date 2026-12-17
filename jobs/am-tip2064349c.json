@@ -1,0 +1,21 @@
+{
+ "id": "am-tip2064349c",
+ "title": "በሚያሽከረክሩበት ጊዜ የመንገድ ግንዛቤ",
+ "lines": [
+  "የዕለቱ ምክር: በከፍታ ላይ ሥራ: በሚያሽከረክሩበት ጊዜ የመንገድ ግንዛቤ",
+  "አደጋ ያልተጠበቁ እና ያልታቀዱ ስብሰባዎች ናቸው። በተደጋጋሚ በሚለዋወጥ ቦታ ላይ ቡምቡን ሲያንቀሳቅሱ ንቁ ይሁኑ እና በዙሪያዎ ካሉ እንቅፋቶች ደህንነቱ የተጠበቀ ርቀት ይጠብቁ።",
+  "ኦፌክ ኤት ታል ክሬንስ – በከፍታ ላይ የሥራ ስልጠና።"
+ ],
+ "photos": [
+  "https://www.tal83.com/img/sugei-ai-hiab.jpg",
+  "https://www.tal83.com/img/t-boom-ac-haifa.jpg"
+ ],
+ "lang": "am",
+ "voice": "am-ET-AmehaNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "የዕለቱ ምክር: በከፍታ ላይ ሥራ",
+ "maxlines": 8
+}
