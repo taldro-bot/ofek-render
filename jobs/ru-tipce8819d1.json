@@ -1,0 +1,23 @@
+{
+ "id": "ru-tipce8819d1",
+ "title": "Ограничение по весу в подъемной корзине",
+ "lines": [
+  "Совет дня: работа на высоте: Ограничение по весу в подъемной корзине",
+  "Перед подъемом на подъемную платформу убедитесь",
+  "что вес людей и оборудования в корзине не превышает максимальную нагрузку",
+  "указанную в протоколе осмотра.",
+  "Офек и Таль, краны – обучение работе на высоте."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg",
+  "https://www.tal83.com/img/manof-sal-guide-and-ordering.jpg"
+ ],
+ "lang": "ru",
+ "voice": "ru-RU-DmitryNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Совет дня: работа на высоте",
+ "maxlines": 8
+}

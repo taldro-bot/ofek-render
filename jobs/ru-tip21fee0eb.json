@@ -1,0 +1,22 @@
+{
+ "id": "ru-tip21fee0eb",
+ "title": "отслеживание местоположения огнетушителя",
+ "lines": [
+  "Совет дня: работа на высоте: отслеживание местоположения огнетушителя",
+  "Регулярно проверяйте, чтобы огнетушитель находился на своем месте и был готов к использованию",
+  "особенно в местах, подверженных повреждениям.",
+  "Офек и Таль, краны – обучение работе на высоте."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/basket-crane-rental-price-factors.jpg",
+  "https://www.tal83.com/img/quick-response-access-solutions-gedera.jpg"
+ ],
+ "lang": "ru",
+ "voice": "ru-RU-DmitryNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Совет дня: работа на высоте",
+ "maxlines": 8
+}
