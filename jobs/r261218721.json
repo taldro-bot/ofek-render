@@ -1,0 +1,27 @@
+{
+ "id": "r261218721",
+ "title": "כל כמה זמן מחדשים הדרכת גובה?",
+ "lines": [
+  "כל כמה זמן צריך לחדש הדרכת עבודה בגובה?",
+  "האישור תקף לשנתיים לכל היותר.",
+  "המעסיק חייב להחזיק אישור בתוקף לכל עובד.",
+  "בלי אישור – אסור לעלות לגובה.",
+  "פג לכם התוקף? אופק את טל מנופים."
+ ],
+ "lang": "he",
+ "clipmix": true,
+ "kind": "regs",
+ "clips": [
+  "clips-tk1/crane_c150.mp4",
+  "clips-tk1/tree_c319.mp4",
+  "clips-tk1/truck_c449.mp4",
+  "clips-tk1/crane_c142.mp4",
+  "clips-tk2/t117_00.mp4",
+  "clips-tk2/t91_00.mp4",
+  "clips-tk1/t11_03.mp4",
+  "clips-tk2/t111_01.mp4",
+  "clips-tk1/crane_c638.mp4",
+  "clips-tk1/tree_c411.mp4",
+  "clips-205/c205_2.mp4"
+ ]
+}
