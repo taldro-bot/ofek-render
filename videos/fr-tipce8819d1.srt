@@ -1,0 +1,11 @@
+1
+00:00:00,600 --> 00:00:06,102
+Conseil du jour : travail en hauteur: Limite de poids dans le panier de levage
+
+2
+00:00:06,202 --> 00:00:16,336
+Avant de monter sur la plateforme élévatrice, assurez-vous que le poids des personnes et du matériel dans la nacelle ne dépasse pas la charge maximale spécifiée dans le rapport d'inspection.
+
+3
+00:00:16,436 --> 00:00:20,114
+Ofek et Tal Grues – formation travail en hauteur.
