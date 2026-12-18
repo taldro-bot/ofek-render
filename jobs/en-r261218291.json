@@ -1,0 +1,21 @@
+{
+ "id": "en-r261218291",
+ "title": "Cranes all over Israel",
+ "lines": [
+  "Today we are on a new job site.",
+  "We measure height and reach from the sidewalk, not the wall.",
+  "We check power lines and room for the outriggers.",
+  "Safe, fast and clean work.",
+  "Ofek et Tal Cranes — we come to you."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-netanya.jpg",
+  "https://www.tal83.com/img/aerial-platform-rental-nes-ziona.jpg",
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg",
+  "https://www.tal83.com/img/crane-basket-safety-tip-leveling-slopes.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "+4%",
+ "presenter": true
+}
