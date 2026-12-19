@@ -1,0 +1,27 @@
+{
+ "id": "r261219755",
+ "title": "חידון לקבלן: זרוע 20 מטר",
+ "lines": [
+  "חידון לקבלן! זרוע של עשרים מטר.",
+  "המרחק בקרקע שתים עשרה מטר. לאיזה גובה מגיעים?",
+  "חשבו על פיתגורס.",
+  "בערך שש עשרה מטר.",
+  "ככה מחשבים לפני שמזמינים. אופק את טל מנופים."
+ ],
+ "lang": "he",
+ "clipmix": true,
+ "kind": "quiz",
+ "clips": [
+  "clips-tk1/basket_c515.mp4",
+  "clips-tk1/crane_c620.mp4",
+  "clips-tk1/basket_c604.mp4",
+  "clips-tk1/tree_c668.mp4",
+  "clips-tk1/sign_c213.mp4",
+  "clips-tk1/basket_c656.mp4",
+  "clips-tk2/t123_01.mp4",
+  "clips-tk1/tree_c170.mp4",
+  "clips-tk2/t91_00.mp4",
+  "clips-tk1/crane_c638.mp4",
+  "clips-tk1/tree_c709.mp4"
+ ]
+}
