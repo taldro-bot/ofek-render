@@ -1,0 +1,21 @@
+{
+ "id": "ar-tipe24b37b1",
+ "title": "حفظ إيصالات المعدات التالفة",
+ "lines": [
+  "نصيحة اليوم للعمل على ارتفاع: حفظ إيصالات المعدات التالفة",
+  "هل قمت باستبدال قطعة تالفة أو إجراء ترميم؟ احتفظ بجميع الفواتير والإيصالات في ملف مخصص لعرض صورة كاملة عن النفقات على المُقيِّم.",
+  "أوفيك وطال للرافعات – تدريب العمل على ارتفاع."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/teken-eropi-sini-american-ratma.jpg",
+  "https://www.tal83.com/img/t-harness-hook.jpg"
+ ],
+ "lang": "ar",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "نصيحة اليوم للعمل على ارتفاع",
+ "maxlines": 8
+}

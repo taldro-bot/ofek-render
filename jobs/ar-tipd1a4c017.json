@@ -1,0 +1,21 @@
+{
+ "id": "ar-tipd1a4c017",
+ "title": "صيانة خزائن الحريق وبكرات خراطيم الإطفاء",
+ "lines": [
+  "نصيحة اليوم للعمل على ارتفاع: صيانة خزائن الحريق وبكرات خراطيم الإطفاء",
+  "تتطلب أنظمة إطفاء الحرائق بالماء مراقبة وفحص وصيانة منتظمة للصنبور والخزائن والرشاشات لضمان التشغيل السليم والآمن.",
+  "أوفيك وطال للرافعات – تدريب العمل على ارتفاع."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/fire-extinguisher-inspector-petah-tikva.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg"
+ ],
+ "lang": "ar",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "نصيحة اليوم للعمل على ارتفاع",
+ "maxlines": 8
+}

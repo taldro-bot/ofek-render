@@ -1,0 +1,21 @@
+{
+ "id": "am-tipe24b37b1",
+ "title": "ለተጎዱ መሳሪያዎች ደረሰኞችን ማስገባት",
+ "lines": [
+  "የዕለቱ ምክር: በከፍታ ላይ ሥራ: ለተጎዱ መሳሪያዎች ደረሰኞችን ማስገባት",
+  "የተበላሸ እቃ ቀይረዋል ወይም እድሳት አድርገዋል? እያንዳንዱን ደረሰኝ እና ደረሰኝ በተሰየመ ማያያዣ ውስጥ ያስቀምጡት ይህም ለገምጋሚው የወጪዎቹን ሙሉ ምስል ያሳያል።",
+  "ኦፌክ ኤት ታል ክሬንስ – በከፍታ ላይ የሥራ ስልጠና።"
+ ],
+ "photos": [
+  "https://www.tal83.com/img/teken-eropi-sini-american-ratma.jpg",
+  "https://www.tal83.com/img/t-harness-hook.jpg"
+ ],
+ "lang": "am",
+ "voice": "am-ET-AmehaNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "የዕለቱ ምክር: በከፍታ ላይ ሥራ",
+ "maxlines": 8
+}

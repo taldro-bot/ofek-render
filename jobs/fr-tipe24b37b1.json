@@ -1,0 +1,21 @@
+{
+ "id": "fr-tipe24b37b1",
+ "title": "Classer les reçus pour le matériel endommagé",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Classer les reçus pour le matériel endommagé",
+  "Avez-vous remplacé un objet endommagé ou effectué une restauration ? Conservez toutes les factures et tous les reçus dans un classeur prévu à cet effet afin de présenter à l’expert un relevé complet des dépenses.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/teken-eropi-sini-american-ratma.jpg",
+  "https://www.tal83.com/img/t-harness-hook.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}

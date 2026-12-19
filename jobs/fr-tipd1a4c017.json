@@ -1,0 +1,23 @@
+{
+ "id": "fr-tipd1a4c017",
+ "title": "Entretien des armoires à incendie et des dévidoirs de tuyaux d'incendie",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Entretien des armoires à incendie et des dévidoirs de tuyaux d'incendie",
+  "Les systèmes d'extinction d'incendie à eau nécessitent une surveillance",
+  "une inspection et un entretien réguliers des bornes d'incendie",
+  "des armoires et des gicleurs afin de garantir un fonctionnement correct et sûr.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/fire-extinguisher-inspector-petah-tikva.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}
