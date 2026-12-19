@@ -1,0 +1,21 @@
+{
+ "id": "r261219296",
+ "title": "עבודה בגובה ביקנעם – בלי פיגום",
+ "lines": [
+  "שלט, חזית, תאורה או גיזום ביקנעם?",
+  "מנוף סל מגיע, נפתח ועובד תוך דקות.",
+  "רתמה, קסדה, ומשגיח קרקע למטה.",
+  "בלי פיגום, בלי בלגן, בלי לחסום יום שלם.",
+  "אופק את טל מנופים – עובדים בגובה, בבטחה."
+ ],
+ "photos": [
+  "assets/cities/telaviv.png",
+  "https://www.tal83.com/img/safety-tip-working-at-height-basket-harness.jpg",
+  "https://www.tal83.com/img/crane-signalman-safety-guidelines.jpg",
+  "https://www.tal83.com/img/boom-lift-tree-pruning-safety-electrical-lines.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true
+}
