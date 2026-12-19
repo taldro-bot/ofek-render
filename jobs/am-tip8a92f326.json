@@ -1,0 +1,21 @@
+{
+ "id": "am-tip8a92f326",
+ "title": "በአውሎ ነፋሻማ የአየር ሁኔታ ውስጥ መሥራት",
+ "lines": [
+  "የዕለቱ ምክር: በከፍታ ላይ ሥራ: በአውሎ ነፋሻማ የአየር ሁኔታ ውስጥ መሥራት",
+  "ኃይለኛ ነፋስ ወይም ዝናብ በሚኖርበት ጊዜ፣ ሥራው የሚከናወነው ከኦፕሬተሩ በተጻፈው ግልጽ የጽሑፍ የደህንነት መመሪያ መሠረት ብቻ ነው። ስለ ደህንነት ስጋት ማንኛውም ስጋት ካለ፣ ሥራው ወዲያውኑ ይቆማል።",
+  "ኦፌክ ኤት ታል ክሬንስ – በከፍታ ላይ የሥራ ስልጠና።"
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-crane-bricks-beersheba.jpg",
+  "https://www.tal83.com/img/t-crane-tlv.jpg"
+ ],
+ "lang": "am",
+ "voice": "am-ET-AmehaNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "የዕለቱ ምክር: በከፍታ ላይ ሥራ",
+ "maxlines": 8
+}

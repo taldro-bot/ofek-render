@@ -1,0 +1,21 @@
+{
+ "id": "fr-tipf875dd70",
+ "title": "Connexion permanente dans le panier de scène",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Connexion permanente dans le panier de scène",
+  "Sur la plateforme élévatrice, il est obligatoire d'être harnaché au point d'ancrage désigné à l'aide d'un système antichute chaque fois que vous vous trouvez dans la nacelle ou que vous y travaillez.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/boom-lift-rental-yehud.jpg",
+  "https://www.tal83.com/img/bucket-truck-services-nes-ziona.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}

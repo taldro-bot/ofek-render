@@ -1,0 +1,22 @@
+{
+ "id": "fr-tip8a92f326",
+ "title": "Travailler dans des conditions météorologiques orageuses",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Travailler dans des conditions météorologiques orageuses",
+  "En cas de vents violents ou de fortes pluies, les travaux ne sont effectués que conformément aux consignes de sécurité écrites et explicites de l'opérateur. En cas de risque pour la sécurité",
+  "les travaux sont immédiatement interrompus.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-crane-bricks-beersheba.jpg",
+  "https://www.tal83.com/img/t-crane-tlv.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}
