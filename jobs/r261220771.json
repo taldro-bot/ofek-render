@@ -1,0 +1,27 @@
+{
+ "id": "r261220771",
+ "title": "גג שטוח בלי מעקה",
+ "lines": [
+  "עובדים על גג שטוח בלי מעקה?",
+  "בלי ציוד מגן – רק במרחק של יותר משני מטרים מהשוליים.",
+  "את הרצועה של שני מטרים מהקצה מסמנים מראש.",
+  "עם שלט: אין מעבר – סכנת נפילה מגובה.",
+  "אופק את טל מנופים."
+ ],
+ "lang": "he",
+ "clipmix": true,
+ "kind": "regs",
+ "clips": [
+  "clips-tk1/crane_c033.mp4",
+  "clips-tk2/t118_01.mp4",
+  "clips-tk2/t111_00.mp4",
+  "clips-tk1/crane_c148.mp4",
+  "clips-tk1/basket_c834.mp4",
+  "clips-tk1/tree_c049.mp4",
+  "clips-tk1/site_c636.mp4",
+  "clips-tk1/truck_c468.mp4",
+  "clips-tk2/t130_02.mp4",
+  "clips-tk1/tree_c319.mp4",
+  "clips-tk1/crane_c608.mp4"
+ ]
+}
