@@ -1,0 +1,21 @@
+{
+ "id": "en-r261220306",
+ "title": "Cranes all over Israel",
+ "lines": [
+  "Today we are on a new job site.",
+  "We measure height and reach from the sidewalk, not the wall.",
+  "We check power lines and room for the outriggers.",
+  "Safe, fast and clean work.",
+  "Ofek et Tal Cranes — we come to you."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-netanya.jpg",
+  "https://www.tal83.com/img/manof-sal-guide-and-ordering.jpg",
+  "https://www.tal83.com/img/tree-lift-ramat-aviv-idan.jpg",
+  "https://www.tal83.com/img/safety-tip-height-training-anchor-point.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "+4%",
+ "presenter": true
+}
