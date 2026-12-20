@@ -1,0 +1,22 @@
+{
+ "id": "en-tip63fce7f1",
+ "title": "Photograph the damage in its entirety.",
+ "lines": [
+  "Daily work-at-height tip: Photograph the damage in its entirety.",
+  "Has damage occurred? Before you move in or paint",
+  "take close-up and wide-angle photos from every angle to keep a complete picture for the appraiser.",
+  "Ofek et Tal Cranes – work at height training."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/sign-install.jpg",
+  "https://www.tal83.com/img/aerial-work-platforms-tree-trimming-field-story.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Daily work-at-height tip",
+ "maxlines": 8
+}

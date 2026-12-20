@@ -1,0 +1,22 @@
+{
+ "id": "si-tip63fce7f1",
+ "title": "හානිය සම්පූර්ණයෙන්ම ඡායාරූප ගත කරන්න.",
+ "lines": [
+  "අද දින උපදෙස: උස වැඩ: හානිය සම්පූර්ණයෙන්ම ඡායාරූප ගත කරන්න.",
+  "හානියක් සිදුවී තිබේද? ඔබ ඇතුළට යාමට හෝ පින්තාරු කිරීමට පෙර",
+  "තක්සේරුකරුට සම්පූර්ණ පින්තූරයක් තබා ගැනීම සඳහා සෑම කෝණයකින්ම සමීප සහ පුළුල් කෝණ ඡායාරූප ගන්න.",
+  "ඔෆෙක් ඇට් ටාල් ක්‍රේන්ස් – උස වැඩ පුහුණුව."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/sign-install.jpg",
+  "https://www.tal83.com/img/aerial-work-platforms-tree-trimming-field-story.jpg"
+ ],
+ "lang": "si",
+ "voice": "si-LK-SameeraNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "අද දින උපදෙස: උස වැඩ",
+ "maxlines": 8
+}

@@ -1,0 +1,22 @@
+{
+ "id": "hi-tip63fce7f1",
+ "title": "क्षति की पूरी तस्वीर लें।",
+ "lines": [
+  "आज की सलाह: ऊँचाई पर काम: क्षति की पूरी तस्वीर लें।",
+  "क्या कोई नुकसान हुआ है? घर में प्रवेश करने या पेंट करने से पहले",
+  "मूल्यांकनकर्ता के लिए पूरी जानकारी रखने के लिए हर कोण से क्लोज-अप और वाइड-एंगल तस्वीरें लें।",
+  "ओफ़ेक एट ताल क्रेन्स – ऊँचाई पर काम का प्रशिक्षण।"
+ ],
+ "photos": [
+  "https://www.tal83.com/img/sign-install.jpg",
+  "https://www.tal83.com/img/aerial-work-platforms-tree-trimming-field-story.jpg"
+ ],
+ "lang": "hi",
+ "voice": "hi-IN-MadhurNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "आज की सलाह: ऊँचाई पर काम",
+ "maxlines": 8
+}
