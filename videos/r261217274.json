@@ -1,0 +1,23 @@
+{
+ "id": "r261217274",
+ "title": "טיפ יומי: מעקב אחר מיקום המטפה",
+ "lines": [
+  "טיפ יומי מאופק את טל.",
+  "מעקב אחר מיקום המטפה.",
+  "בצעו בקרה שוטפת כדי לוודא שהמטפה מצוי במקום שנקבע לו ומוכן לפעולה, בייחוד בסביבה החשופה לפגיעות.",
+  "טיפ ביום – שומר עליכם. אופק את טל מנופים."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-modiin.jpg",
+  "https://www.tal83.com/img/quick-response-access-solutions-gedera.jpg",
+  "https://www.tal83.com/img/bucket-crane-petah-tikva.jpg",
+  "https://www.tal83.com/img/ground-spotter-height-safety-tip.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "tip",
+ "audio_url": "https://drive.google.com/uc?export=download&id=1r724KUsMjKcB80x_XR_yOk9q6Mh4jF7U",
+ "dub_voice": "Nora"
+}
