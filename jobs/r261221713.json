@@ -1,0 +1,27 @@
+{
+ "id": "r261221713",
+ "title": "תמיד אדם נוסף למטה",
+ "lines": [
+  "יודעים מה החוק אומר על העובד שלמטה?",
+  "בזמן עבודה בגובה, תמיד צריך אדם בגיר נוסף על הקרקע.",
+  "הוא שומר על קשר עין עם מי שלמעלה.",
+  "עוזר, ומרחיק אנשים מאזור הסכנה.",
+  "אופק את טל מנופים – עובדים לפי התקנות."
+ ],
+ "lang": "he",
+ "clipmix": true,
+ "kind": "regs",
+ "clips": [
+  "clips-tk2/t130_05.mp4",
+  "clips-tk2/t88_00.mp4",
+  "clips-220/c220_8.mp4",
+  "clips-tk1/crane_c678.mp4",
+  "clips-tk1/tree_c643.mp4",
+  "clips-tk1/tree_c180.mp4",
+  "clips-tk1/basket_c023.mp4",
+  "clips-tk2/t123_01.mp4",
+  "clips-tk1/sign_c910.mp4",
+  "clips-tk1/crane_c223.mp4",
+  "clips-tk1/basket_c218.mp4"
+ ]
+}
