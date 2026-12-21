@@ -1,0 +1,22 @@
+{
+ "id": "fr-tipa16fc2a8",
+ "title": "Travaillez à partir du panier de scène",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Travaillez à partir du panier de scène",
+  "Lorsque vous travaillez sur une plateforme élévatrice",
+  "ne grimpez pas sur la rambarde et ne vous penchez pas à l'extérieur ; travaillez depuis l'intérieur de la plateforme comme si vous étiez attaché au point d'ancrage désigné.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg",
+  "https://www.tal83.com/img/aerial-platform-rental-nes-ziona.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}

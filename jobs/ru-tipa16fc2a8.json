@@ -1,0 +1,22 @@
+{
+ "id": "ru-tipa16fc2a8",
+ "title": "Работа из сценической корзины",
+ "lines": [
+  "Совет дня: работа на высоте: Работа из сценической корзины",
+  "При работе на подъемной платформе не забирайтесь на перила и не высовывайтесь за них; работайте изнутри платформы",
+  "как если бы вы были привязаны к обозначенному анкеру.",
+  "Офек и Таль, краны – обучение работе на высоте."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg",
+  "https://www.tal83.com/img/aerial-platform-rental-nes-ziona.jpg"
+ ],
+ "lang": "ru",
+ "voice": "ru-RU-DmitryNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Совет дня: работа на высоте",
+ "maxlines": 8
+}

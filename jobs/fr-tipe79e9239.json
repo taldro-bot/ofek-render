@@ -1,0 +1,21 @@
+{
+ "id": "fr-tipe79e9239",
+ "title": "Le manomètre de l'extincteur",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Le manomètre de l'extincteur",
+  "Dans le cadre d'une inspection de routine, vérifiez le manomètre ou l'indicateur de pression de l'extincteur pour vous assurer qu'il est intact et en bon état de fonctionnement.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/property-appraisal-safety-tip-harness-inspection.jpg",
+  "https://www.tal83.com/img/safety-tip-height-training-never-stand-under-load.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}

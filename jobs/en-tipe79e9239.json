@@ -1,0 +1,21 @@
+{
+ "id": "en-tipe79e9239",
+ "title": "The pressure gauge on the fire extinguisher",
+ "lines": [
+  "Daily work-at-height tip: The pressure gauge on the fire extinguisher",
+  "As part of a routine inspection, check the pressure gauge or indicator on the extinguisher to ensure it is intact and in good working order.",
+  "Ofek et Tal Cranes – work at height training."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/property-appraisal-safety-tip-harness-inspection.jpg",
+  "https://www.tal83.com/img/safety-tip-height-training-never-stand-under-load.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Daily work-at-height tip",
+ "maxlines": 8
+}

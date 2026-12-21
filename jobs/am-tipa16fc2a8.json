@@ -1,0 +1,21 @@
+{
+ "id": "am-tipa16fc2a8",
+ "title": "ከመድረክ ቅርጫት ስራ",
+ "lines": [
+  "የዕለቱ ምክር: በከፍታ ላይ ሥራ: ከመድረክ ቅርጫት ስራ",
+  "በማንሳት መድረክ ላይ ሲሰሩ፣ በመጠምዘዣው ላይ አይውጡ ወይም ወደ ውጭ አይዘንቡ፤ ልክ ከተመደበው መልህቅ ጋር እንደተሳሰሩ ከመድረኩ ውስጥ ሆነው ይስሩ።",
+  "ኦፌክ ኤት ታል ክሬንስ – በከፍታ ላይ የሥራ ስልጠና።"
+ ],
+ "photos": [
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg",
+  "https://www.tal83.com/img/aerial-platform-rental-nes-ziona.jpg"
+ ],
+ "lang": "am",
+ "voice": "am-ET-AmehaNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "የዕለቱ ምክር: በከፍታ ላይ ሥራ",
+ "maxlines": 8
+}

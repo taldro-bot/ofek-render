@@ -1,0 +1,21 @@
+{
+ "id": "tipe79e9239",
+ "title": "שעון הלחץ במטפה הכיבוי",
+ "lines": [
+  "טיפ יומי לעבודה בגובה: שעון הלחץ במטפה הכיבוי",
+  "כחלק מבקרה שוטפת, בדקו את שעון הלחץ או המחוון במטפה כדי לוודא שהוא שלם ובמצב תקין לפעולה.",
+  "אופק את טל מנופים – הדרכות עבודה בגובה."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/property-appraisal-safety-tip-harness-inspection.jpg",
+  "https://www.tal83.com/img/safety-tip-height-training-never-stand-under-load.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "טיפ יומי לעבודה בגובה",
+ "maxlines": 8
+}
