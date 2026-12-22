@@ -1,0 +1,24 @@
+{
+ "id": "r261221313",
+ "title": "חידון לקבלן: מי אחראי?",
+ "lines": [
+  "חידון לקבלן! מי אחראי להרחיק אנשים מתחת למטען?",
+  "המנופאי? הקבלן? המשגיח?",
+  "תחשבו.",
+  "משגיח קרקע מטעם הקבלן – וכולם שומרים.",
+  "עובדים ביחד. אופק את טל מנופים."
+ ],
+ "photos": [
+  "assets/cities/at-atlit-fortress-912b.jpg",
+  "https://www.tal83.com/img/palm-trim.jpg",
+  "https://www.tal83.com/img/bucket-crane-petah-tikva.jpg",
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "quiz",
+ "audio_url": "https://drive.google.com/uc?export=download&id=1fxT2SzvqD11G7dTSsesOnsQmrozdFsnI",
+ "dub_voice": "Harper"
+}
