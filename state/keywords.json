@@ -1,18 +1,27 @@
 {
- "updated": "2026-12-16",
- "source": "Google Trends IL 12 months + Search Console tal83 28 days + Instagram insights 30 days",
+ "updated": "2026-12-22",
+ "source": "2026-12-22: Google Trends IL+world 12 months, Search Console tal83 + shamai 28 days. Instagram insights NOT checked (browser not logged in to ofektal). Sets kept: started 16.12, under 2 weeks.",
  "rules": "Instagram: up to 5 hashtags, the keyword goes in the FIRST line of the caption, text language = video language = hashtag language. Different keyword set per branch and per network. Keep a set 2 weeks before changing it.",
  "branches": {
-  "gova":   {"main": "עבודה בגובה", "trend": 44.0, "more": ["אישור עבודה בגובה", "חידוש אישור עבודה בגובה", "ציוד לעבודה בגובה"], "page": "https://www.tal83.com/avoda-bagova",
+  "gova":   {"main": "עבודה בגובה", "trend": 46, "more": ["אישור עבודה בגובה", "חידוש אישור עבודה בגובה", "ציוד לעבודה בגובה"], "page": "https://www.tal83.com/avoda-bagova",
     "instagram": ["#עבודהבגובה", "#בטיחותבעבודה", "#קבלנים", "#הדרכתבטיחות", "#בנייה"], "tiktok": ["#עבודהבגובה", "#בטיחות", "#קבלן", "#workingatheight"], "youtube": ["עבודה בגובה", "אישור עבודה בגובה", "working at height"]},
-  "bamot":  {"main": "במת הרמה", "trend": 26.4, "more": ["במות הרמה להשכרה", "במת מספריים להשכרה", "במות הרמה פתח תקווה"], "page": "https://www.tal83.com/bamot-harama",
+  "bamot":  {"main": "במת הרמה", "trend": 26, "more": ["במות הרמה להשכרה", "במת מספריים להשכרה", "במות הרמה פתח תקווה"], "page": "https://www.tal83.com/bamot-harama",
     "instagram": ["#במתהרמה", "#במותהרמה", "#קבלנים", "#שיפוצים", "#פתחתקווה"], "tiktok": ["#במתהרמה", "#שיפוצים", "#boomlift"], "youtube": ["במת הרמה", "במות הרמה להשכרה", "boom lift"]},
-  "gizum":  {"main": "גיזום עצים", "trend": 7.1, "more": ["גיזום עצים עם מנוף", "מנוף לגיזום עצים"], "page": "https://www.tal83.com/manof-sal",
+  "gizum":  {"main": "גיזום עצים", "trend": 6, "more": ["גיזום עצים עם מנוף", "מנוף לגיזום עצים"], "page": "https://www.tal83.com/manof-sal",
     "instagram": ["#גיזוםעצים", "#גינון", "#מנוףסל", "#ועדבית", "#treework"], "tiktok": ["#גיזוםעצים", "#treeremoval", "#treework", "#מנוף"], "youtube": ["גיזום עצים", "tree removal crane", "מנוף לגיזום עצים"]},
-  "manof":  {"main": "מנוף סל", "trend": 6.9, "more": ["השכרת מנוף סל", "מנוף סל מחירון", "מנוף סל בכפר סבא", "מנוף סל בחדרה"], "page": "https://www.tal83.com/manof-sal",
+  "manof":  {"main": "מנוף סל", "trend": 1, "trend_last4w": 10, "more": ["השכרת מנוף סל", "מנוף סל מחירון", "מנוף סל בכפר סבא", "מנוף סל בחדרה"], "page": "https://www.tal83.com/manof-sal",
     "instagram": ["#מנוףסל", "#מנוף", "#שלטים", "#קבלנים", "#crane"], "tiktok": ["#מנוף", "#מנוףסל", "#crane", "#heavyequipment"], "youtube": ["מנוף סל", "השכרת מנוף סל", "crane"]},
   "shamai": {"main": "עובש", "trend_note": "separate scale: עובש 67, ביטוח דירה 55, רטיבות 25, איתור נזילות 9, שמאי רכוש much lower", "more": ["ביטוח דירה", "רטיבות", "נזקי מים", "איתור נזילות", "שמאי רכוש"], "page": "https://shamai.tal83.com/ovesh-badira",
     "instagram": ["#עובש", "#רטיבות", "#ביטוחדירה", "#שמאירכוש", "#דירהשכורה"], "tiktok": ["#עובש", "#רטיבות", "#ביטוחדירה", "#דירה"], "youtube": ["עובש בדירה", "ביטוח דירה", "רטיבות בקיר"]}
  },
- "world": {"crane": 76.7, "tree removal": 12.0, "heavy equipment": 9.6, "boom lift": 3.6, "cherry picker": 1.8}
+ "world": {"crane": 78, "tree removal": 12, "heavy equipment": 10, "boom lift": 4, "scissor lift": 5, "checked": "2026-12-22"},
+ "check_2026_12_22": {
+  "trends_il": {"עבודה בגובה": 46, "במת הרמה": 26, "גיזום עצים": 6, "מנוף סל": 1, "השכרת מנוף סל": 0, "note": "one comparison, 12 months avg; last 4 weeks: 63,31,11,10,1"},
+  "trends_il_candidates": {"עבודה בגובה": 9, "אישור עבודה בגובה": 0, "קורס עבודה בגובה": 0, "במות הרמה": 3, "מנוף": 77, "note": "מנוף is generic, not only cranes"},
+  "trends_shamai": {"עובש": 66, "נזילה": 39, "שמאי רכוש": 2, "שמאי ביטוח": 0, "שמאי פרטי": 0, "note": "second comparison: עובש 33, ביטוח דירה 26, רטיבות 12, נזק מים 0, שמאי 74 (generic)"},
+  "search_console_tal83_28d": {"clicks": 29, "impressions": 4350, "avg_position": 28.8, "top_by_impressions": {"במות הרמה להשכרה": [137, 30.8], "ציוד עבודה בגובה": [126, 40.1], "מנוף סל": [111, 25.3], "מנוף סל בחדרה": [95, 22.5], "מנוף הרמה בתל אביב": [84, 50.5], "במת מספריים להשכרה": [80, 27.5], "מנוף סל מחירון": [66, 25.3]}},
+  "search_console_shamai_28d": {"clicks": 0, "impressions": 4, "avg_position": 6.5},
+  "instagram": "not checked",
+  "candidates_next": ["נזילה (shamai, strong: 39 vs עובש 66)", "מנוף סל בחדרה (city page missing)"]
+ }
 }
