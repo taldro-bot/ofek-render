@@ -1,0 +1,27 @@
+{
+ "id": "r261222757",
+ "title": "רתמה בסל הרמה – חובה!",
+ "lines": [
+  "עובדים מתוך סל הרמה או במה מתרוממת?",
+  "כל עובד חייב להיות רתום למערכת למניעת נפילה.",
+  "מחוברים לנקודת עיגון שבתוך הסל עצמו.",
+  "והרצועה מכוונת קצרה ככל האפשר, שלא ייפלו החוצה.",
+  "בטיחות לפי החוק. אופק את טל מנופים."
+ ],
+ "lang": "he",
+ "clipmix": true,
+ "kind": "regs",
+ "clips": [
+  "clips-tk1/crane_c886.mp4",
+  "clips-tk1/tree_c708.mp4",
+  "clips-tk1/tree_c366.mp4",
+  "clips-tk1/truck_c449.mp4",
+  "clips-tk1/basket_c832.mp4",
+  "clips-tk2/t129_00.mp4",
+  "clips-tk1/t11_01.mp4",
+  "clips-tk1/crane_c021.mp4",
+  "clips-tk2/t130_02.mp4",
+  "clips-tk1/crane_c033.mp4",
+  "clips-tk2/t107_04.mp4"
+ ]
+}
