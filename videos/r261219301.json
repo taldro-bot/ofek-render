@@ -1,0 +1,23 @@
+{
+ "id": "r261219301",
+ "title": "בטיחות בהתקנת פאנלים סולאריים",
+ "lines": [
+  "אולם, העבודה על הגג טומנת בחובה סיכונים ייחודיים שדורשים היערכות בטיחותית מוקדמת.",
+  "חשיפה למזג אוויר: רוחות חזקות בגובה עלולות להפוך פאנל סולארי רחב ל\"מפרש\" שיכול להפיל את המתקין.",
+  "סיכון חשמלי: העבודה מתבצעת בסביבת מתח גבוה, לעיתים תחת שמש ישירה המגבירה את עייפות העובד.",
+  "מיגון אישי (קו הגנה שני): שימוש ב מערכת קו חיים (Lifeline) קבועה או זמנית.",
+  "המאמר המלא באתר טל שמונים ושלוש."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-herzliya.jpg",
+  "https://www.tal83.com/img/safety-tip-working-at-height-basket-harness.jpg",
+  "https://www.tal83.com/img/aerial-lift-rental-shoham.jpg",
+  "https://www.tal83.com/img/street-reach.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "audio_url": "https://drive.google.com/uc?export=download&id=1-LDW5UdlwfZFvcBbYQa3I4ZKzHYlx60c",
+ "dub_voice": "Camila"
+}
