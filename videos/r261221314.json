@@ -1,0 +1,24 @@
+{
+ "id": "r261221314",
+ "title": "טיפ יומי: נוהלי בטיחות בבמת הרמה",
+ "lines": [
+  "טיפ יומי מאופק את טל.",
+  "נוהלי בטיחות בבמת הרמה.",
+  "במתקן הרמה מקפידים לפעול לפי הנהלים ללא אלתורים מסוכנים בשטח.",
+  "עבודה לפי הנוהל דורשת זמן ומאמץ, אך היא מונעת תאונות ומצילה חיים.",
+  "טיפ ביום – שומר עליכם. אופק את טל מנופים."
+ ],
+ "photos": [
+  "assets/cities/tal-ta-alley-wave.jpg",
+  "https://www.tal83.com/img/safety-tip-height-training-never-stand-under-load.jpg",
+  "https://www.tal83.com/img/boom-lift-rental-yehud.jpg",
+  "https://www.tal83.com/img/crane-basket-safety-tip-leveling-slopes.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "tip",
+ "audio_url": "https://drive.google.com/uc?export=download&id=1op0hCYAAv8Ant_F46EaZf0QAEKggBkM9",
+ "dub_voice": "Hazel"
+}
