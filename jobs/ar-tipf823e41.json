@@ -1,0 +1,21 @@
+{
+ "id": "ar-tipf823e41",
+ "title": "تثبيت آمن في سلة بشرية",
+ "lines": [
+  "نصيحة اليوم للعمل على ارتفاع: تثبيت آمن في سلة بشرية",
+  "في سلة رفع الأفراد، يتم الحرص على البقاء مربوطًا بنقطة التثبيت في نظام منع السقوط، مما يسمح بالحركة في مساحة ضيقة ويمنع العامل من السقوط.",
+  "أوفيك وطال للرافعات – تدريب العمل على ارتفاع."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/sulam-ogen.jpg",
+  "https://www.tal83.com/img/risk-assessment-safety-tip-height-work.jpg"
+ ],
+ "lang": "ar",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "نصيحة اليوم للعمل على ارتفاع",
+ "maxlines": 8
+}

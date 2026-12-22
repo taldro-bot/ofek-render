@@ -1,0 +1,21 @@
+{
+ "id": "am-tipf823e41",
+ "title": "በሰው ቅርጫት ውስጥ ደህንነቱ የተጠበቀ መልሕቅ",
+ "lines": [
+  "የዕለቱ ምክር: በከፍታ ላይ ሥራ: በሰው ቅርጫት ውስጥ ደህንነቱ የተጠበቀ መልሕቅ",
+  "በሰው የሚንቀሳቀስ ቅርጫት ውስጥ፣ ከመውደቅ መከላከያ ስርዓት ውስጥ ከመልህቅ ነጥብ ጋር ተጣብቆ እንዲቆይ ጥንቃቄ ይደረጋል፣ ይህም በተገደበ ቦታ ውስጥ እንቅስቃሴን የሚፈቅድ እና ሰራተኛ እንዳይወድቅ የሚከላከል ነው።",
+  "ኦፌክ ኤት ታል ክሬንስ – በከፍታ ላይ የሥራ ስልጠና።"
+ ],
+ "photos": [
+  "https://www.tal83.com/img/sulam-ogen.jpg",
+  "https://www.tal83.com/img/risk-assessment-safety-tip-height-work.jpg"
+ ],
+ "lang": "am",
+ "voice": "am-ET-AmehaNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "የዕለቱ ምክር: በከፍታ ላይ ሥራ",
+ "maxlines": 8
+}

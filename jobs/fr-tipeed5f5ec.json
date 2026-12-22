@@ -1,0 +1,21 @@
+{
+ "id": "fr-tipeed5f5ec",
+ "title": "Débranchez d'abord la source de l'inondation.",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Débranchez d'abord la source de l'inondation.",
+  "En cas de rupture de canalisation, l'alimentation principale est immédiatement coupée afin de prévenir tout dommage et tout danger. Ce n'est qu'une fois l'écoulement complètement arrêté que les équipes procèdent à la prise de photos et à la documentation pour l'expert.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/property-appraisal-safety-tip-harness-inspection.jpg",
+  "https://www.tal83.com/img/safety-tip-height-training-never-stand-under-load.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}

@@ -1,0 +1,22 @@
+{
+ "id": "fr-tipf823e41",
+ "title": "Ancrage sécurisé dans un panier humain",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Ancrage sécurisé dans un panier humain",
+  "Dans une nacelle élévatrice, on veille à rester attaché au point d'ancrage d'un système antichute",
+  "ce qui permet les déplacements dans un espace confiné et empêche le travailleur de tomber.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/sulam-ogen.jpg",
+  "https://www.tal83.com/img/risk-assessment-safety-tip-height-work.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}
