@@ -1,0 +1,22 @@
+{
+ "id": "r261222330",
+ "title": "נחשו כמה זה שוקל? בטירה",
+ "lines": [
+  "נחשו כמה זה שוקל. כתבו בתגובות לפני הסוף.",
+  "מזגן גדול, דוד מלא, או משטח בלוקים?",
+  "משטח בלוקים שוקל בערך טון וחצי.",
+  "צדקתם? תכתבו. ועכשיו – נחשו כמה זה שוקל."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-kfar-saba.jpg",
+  "https://www.tal83.com/img/boom-lift-rental-yehud.jpg",
+  "https://www.tal83.com/img/hero-boom.jpg",
+  "https://www.tal83.com/img/crane-hand-signals-guide.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "audio_url": "https://drive.google.com/uc?export=download&id=1D_AGzhVY9t5FYJ0dFn5wnG0IbD0cJuZ7",
+ "dub_voice": "Vani"
+}
