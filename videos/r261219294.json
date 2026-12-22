@@ -1,0 +1,23 @@
+{
+ "id": "r261219294",
+ "title": "טיפ יומי: הגבלת משקל בסל ההרמה",
+ "lines": [
+  "טיפ יומי מאופק את טל.",
+  "הגבלת משקל בסל ההרמה.",
+  "לפני העלייה לבמת ההרמה, מוודאים שמשקל האנשים והציוד שבסל אינו חורג מהעומס המרבי שנקבע בתסקיר הבודק.",
+  "טיפ ביום – שומר עליכם. אופק את טל מנופים."
+ ],
+ "photos": [
+  "assets/cities/haifa-crane-photo-generation-20e2.jpg",
+  "https://www.tal83.com/img/boom-towers.jpg",
+  "https://www.tal83.com/img/truck-street.jpg",
+  "https://www.tal83.com/img/crane-basket-safety-tip-power-lines.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "tip",
+ "audio_url": "https://drive.google.com/uc?export=download&id=1gThQs8e9dUX_FC-0O7zFpYfWrWmTe3aG",
+ "dub_voice": "Ishita"
+}
