@@ -1,0 +1,22 @@
+{
+ "id": "r261222332",
+ "title": "קבלן, הקרקע יציבה?",
+ "lines": [
+  "קבלן, איפה המנוף עומד?",
+  "דשא, חול או אדמה רכה – שוקעים.",
+  "צריך משטח יציב או פלטות.",
+  "בודקים לפני שפותחים רגליים.",
+  "עבודה בטוחה. אופק את טל מנופים."
+ ],
+ "photos": [
+  "assets/cities/jaffa-old.jpg",
+  "https://www.tal83.com/img/crane-signalman-safety-guidelines.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-tip-ground-inspection-before-setup.jpg",
+  "https://www.tal83.com/img/quick-response-access-solutions-gedera.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "question"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "r261222328",
+ "title": "תמיד אדם נוסף למטה",
+ "lines": [
+  "יודעים מה החוק אומר על העובד שלמטה?",
+  "בזמן עבודה בגובה, תמיד צריך אדם בגיר נוסף על הקרקע.",
+  "הוא שומר על קשר עין עם מי שלמעלה.",
+  "עוזר, ומרחיק אנשים מאזור הסכנה.",
+  "אופק את טל מנופים – עובדים לפי התקנות."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-haifa.jpg",
+  "https://www.tal83.com/img/working-at-height-course-petah-tikva.jpg",
+  "https://www.tal83.com/img/safety-tip-working-at-height-basket-harness.jpg",
+  "https://www.tal83.com/img/hero-boom.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "regs"
+}

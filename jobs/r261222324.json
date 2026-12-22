@@ -1,0 +1,21 @@
+{
+ "id": "r261222324",
+ "title": "טיפ יומי: עיגון בטוח בסל אדם",
+ "lines": [
+  "טיפ יומי מאופק את טל.",
+  "עיגון בטוח בסל אדם.",
+  "בסל להרמת אדם מקפידים להישאר רתומים לנקודת העיגון במערכת למניעת נפילה, המאפשרת תנועה בשטח מוגבל ומונעת נפילת עובד.",
+  "טיפ ביום – שומר עליכם. אופק את טל מנופים."
+ ],
+ "photos": [
+  "assets/cities/at-mamilla-mall-d446.jpg",
+  "https://www.tal83.com/img/safety-tip-height-training-anchor-point.jpg",
+  "https://www.tal83.com/img/crane-signalman-safety-guidelines.jpg",
+  "https://www.tal83.com/img/working-at-height-course-petah-tikva.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "tip"
+}

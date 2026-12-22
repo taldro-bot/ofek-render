@@ -1,0 +1,21 @@
+{
+ "id": "r261222326",
+ "title": "דוד שמש חדש בחולון",
+ "lines": [
+  "דוד שמש חדש עולה לגג בחולון.",
+  "מורידים את הישן, מעלים את החדש.",
+  "רצועות תקינות, וו נעול, אף אחד מתחת למטען.",
+  "עבודה נקייה ומהירה.",
+  "אופק את טל מנופים – 050-9081114."
+ ],
+ "photos": [
+  "assets/cities/haifa.jpg",
+  "https://www.tal83.com/img/truck-street.jpg",
+  "https://www.tal83.com/img/bucket-truck-services-nes-ziona.jpg",
+  "https://www.tal83.com/img/aerial-platform-rental-nes-ziona.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true
+}
