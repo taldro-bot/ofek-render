@@ -1,0 +1,24 @@
+{
+ "id": "r261222329",
+ "title": "קבלן, יש אישור לחסימת נתיב?",
+ "lines": [
+  "קבלן, עובדים על כביש ראשי?",
+  "חסימת נתיב צריכה תיאום ואישור.",
+  "בלי זה – פקח עוצר את העבודה.",
+  "מתאמים מראש, ומתחילים בזמן.",
+  "צריך עזרה בתכנון? אופק את טל מנופים."
+ ],
+ "photos": [
+  "assets/cities/acre-port.jpg",
+  "https://www.tal83.com/img/boom-lift-rental-yehud.jpg",
+  "https://www.tal83.com/img/bucket-truck-services-nes-ziona.jpg",
+  "https://www.tal83.com/img/palm-trim.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "question",
+ "audio_url": "https://drive.google.com/uc?export=download&id=1n8BEuZOw8V1vsZ99zbsejJmwG9cCn7up",
+ "dub_voice": "Shalini"
+}
