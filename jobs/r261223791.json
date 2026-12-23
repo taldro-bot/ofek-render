@@ -1,0 +1,27 @@
+{
+ "id": "r261223791",
+ "title": "חידון לקבלן: כמה חניות?",
+ "lines": [
+  "חידון לקבלן! כמה חניות צריך לשמור למנוף?",
+  "אחת? שתיים? שלוש?",
+  "כתבו בתגובות.",
+  "בדרך כלל שתיים עד שלוש, בגלל הרגליים התומכות.",
+  "תשמרו מראש. אופק את טל מנופים."
+ ],
+ "lang": "he",
+ "clipmix": true,
+ "kind": "quiz",
+ "clips": [
+  "clips-tk2/t92_00.mp4",
+  "clips-tk1/site_c636.mp4",
+  "clips-tk1/tree_c163.mp4",
+  "clips-tk2/t107_03.mp4",
+  "clips-tk1/crane_c142.mp4",
+  "clips-tk1/basket_c024.mp4",
+  "clips-tk1/crane_c151.mp4",
+  "clips-tk2/t98_00.mp4",
+  "clips-tk1/tree_c319.mp4",
+  "clips-tk1/tree_c711.mp4",
+  "clips-tk1/basket_c216.mp4"
+ ]
+}
