@@ -1,0 +1,21 @@
+{
+ "id": "r261223334",
+ "title": "טיפ יומי: חוות דעת מקצועית מטעמך",
+ "lines": [
+  "טיפ יומי מאופק את טל.",
+  "חוות דעת מקצועית מטעמך.",
+  "איש מקצוע עצמאי מטעמכם יסקור לעומק גם פגיעות נסתרות, ויסייע לשקף את היקף הפגיעה האמיתי במבנה ובתכולה.",
+  "טיפ ביום – שומר עליכם. אופק את טל מנופים."
+ ],
+ "photos": [
+  "assets/cities/batyam.jpg",
+  "https://www.tal83.com/img/boom-lift-rental-yehud.jpg",
+  "https://www.tal83.com/img/safety-tip-height-training-anchor-point.jpg",
+  "https://www.tal83.com/img/quick-response-access-solutions-gedera.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "tip"
+}

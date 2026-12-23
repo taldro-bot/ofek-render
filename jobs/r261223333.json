@@ -1,0 +1,22 @@
+{
+ "id": "r261223333",
+ "title": "חידון לקבלן: כמה זה שוקל?",
+ "lines": [
+  "חידון לקבלן! כמה שוקל משטח בלוקים?",
+  "חצי טון? טון וחצי? שלושה טון?",
+  "כתבו בתגובות לפני התשובה.",
+  "התשובה: בערך טון וחצי.",
+  "לכן חשוב לדעת משקל לפני שמזמינים. אופק את טל מנופים."
+ ],
+ "photos": [
+  "assets/cities/ai3-bnei-brak-rabbi-akiva.jpg",
+  "https://www.tal83.com/img/crane-signalman-safety-guidelines.jpg",
+  "https://www.tal83.com/img/safety-tip-working-at-height-basket-harness.jpg",
+  "https://www.tal83.com/img/quick-response-access-solutions-gedera.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "quiz"
+}
