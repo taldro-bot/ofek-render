@@ -1,0 +1,22 @@
+{
+ "id": "en-tip8d478cc5",
+ "title": "Professional opinion on your behalf",
+ "lines": [
+  "Daily work-at-height tip: Professional opinion on your behalf",
+  "An independent professional on your behalf will also review hidden vulnerabilities in depth",
+  "and will help reflect the true extent of the damage to the structure and its contents.",
+  "Ofek et Tal Cranes – work at height training."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-crane-port.jpg",
+  "https://www.tal83.com/img/aerial-lift-rental-shoham.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Daily work-at-height tip",
+ "maxlines": 8
+}

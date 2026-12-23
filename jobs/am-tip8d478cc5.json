@@ -1,0 +1,21 @@
+{
+ "id": "am-tip8d478cc5",
+ "title": "በእርስዎ ምትክ የባለሙያ አስተያየት",
+ "lines": [
+  "የዕለቱ ምክር: በከፍታ ላይ ሥራ: በእርስዎ ምትክ የባለሙያ አስተያየት",
+  "በእርስዎ ምትክ ገለልተኛ ባለሙያ የተደበቁ ተጋላጭነቶችን በጥልቀት ይገመግማል፣ እና በመዋቅሩ እና በይዘቱ ላይ የደረሰውን ጉዳት ትክክለኛ መጠን ለማንፀባረቅ ይረዳል።",
+  "ኦፌክ ኤት ታል ክሬንስ – በከፍታ ላይ የሥራ ስልጠና።"
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-crane-port.jpg",
+  "https://www.tal83.com/img/aerial-lift-rental-shoham.jpg"
+ ],
+ "lang": "am",
+ "voice": "am-ET-AmehaNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "የዕለቱ ምክር: በከፍታ ላይ ሥራ",
+ "maxlines": 8
+}

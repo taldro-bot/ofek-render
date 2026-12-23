@@ -1,0 +1,21 @@
+{
+ "id": "tipdfede0a5",
+ "title": "הכוונה למניעת הבלתי מתוכנן",
+ "lines": [
+  "טיפ יומי לעבודה בגובה: הכוונה למניעת הבלתי מתוכנן",
+  "אתר בנייה משתנה לעתים תכופות. עובד שהוכשר להכוונה מונע אלתורים ואת המפגש המסוכן בין הבלתי צפוי לבלתי מתוכנן בשטח.",
+  "אופק את טל מנופים – הדרכות עבודה בגובה."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/crane-signalman-safety-guidelines.jpg",
+  "https://www.tal83.com/img/t-crane-bricks-beersheba.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "טיפ יומי לעבודה בגובה",
+ "maxlines": 8
+}

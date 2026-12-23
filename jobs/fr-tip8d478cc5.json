@@ -1,0 +1,21 @@
+{
+ "id": "fr-tip8d478cc5",
+ "title": "Un avis professionnel en votre nom",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Un avis professionnel en votre nom",
+  "Un expert indépendant mandaté en votre nom examinera également en profondeur les vulnérabilités cachées et contribuera à refléter l'étendue réelle des dommages causés à la structure et à son contenu.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-crane-port.jpg",
+  "https://www.tal83.com/img/aerial-lift-rental-shoham.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}

@@ -1,0 +1,21 @@
+{
+ "id": "fr-tipdfede0a5",
+ "title": "L'objectif est de prévenir les imprévus.",
+ "lines": [
+  "Conseil du jour : travail en hauteur: L'objectif est de prévenir les imprévus.",
+  "Un chantier est en constante évolution. Un ouvrier formé à la signalisation permet d'éviter l'improvisation et les rencontres dangereuses entre l'imprévu et les éléments non planifiés sur le terrain.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/crane-signalman-safety-guidelines.jpg",
+  "https://www.tal83.com/img/t-crane-bricks-beersheba.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}

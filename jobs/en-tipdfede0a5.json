@@ -1,0 +1,21 @@
+{
+ "id": "en-tipdfede0a5",
+ "title": "The intention is to prevent the unplanned.",
+ "lines": [
+  "Daily work-at-height tip: The intention is to prevent the unplanned.",
+  "A construction site changes frequently. A worker trained in guidance prevents improvisation and the dangerous encounter between the unexpected and the unplanned on the ground.",
+  "Ofek et Tal Cranes – work at height training."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/crane-signalman-safety-guidelines.jpg",
+  "https://www.tal83.com/img/t-crane-bricks-beersheba.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Daily work-at-height tip",
+ "maxlines": 8
+}

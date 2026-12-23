@@ -1,0 +1,22 @@
+{
+ "id": "si-tipdfede0a5",
+ "title": "සැලසුම් නොකළ දේ වැළැක්වීම මෙහි අරමුණයි.",
+ "lines": [
+  "අද දින උපදෙස: උස වැඩ: සැලසුම් නොකළ දේ වැළැක්වීම මෙහි අරමුණයි.",
+  "ඉදිකිරීම් භූමියක් නිතර වෙනස් වේ. මඟ පෙන්වීම පිළිබඳ පුහුණුව ලත් සේවකයෙකු",
+  "භූමියේ අනපේක්ෂිත හා සැලසුම් නොකළ දේ අතර සිදුවන අනතුරුදායක හමුවීම් සහ වැඩිදියුණු කිරීම් වළක්වයි.",
+  "ඔෆෙක් ඇට් ටාල් ක්‍රේන්ස් – උස වැඩ පුහුණුව."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/crane-signalman-safety-guidelines.jpg",
+  "https://www.tal83.com/img/t-crane-bricks-beersheba.jpg"
+ ],
+ "lang": "si",
+ "voice": "si-LK-SameeraNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "අද දින උපදෙස: උස වැඩ",
+ "maxlines": 8
+}
