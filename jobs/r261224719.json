@@ -1,0 +1,27 @@
+{
+ "id": "r261224719",
+ "title": "טיפ יומי: רוח חזקה",
+ "lines": [
+  "טיפ יומי.",
+  "רוח חזקה? עוצרים הנפה.",
+  "מטען גדול תופס רוח כמו מפרש.",
+  "בודקים מהירות רוח לפני ובזמן העבודה.",
+  "בטיחות לפני הכל. אופק את טל מנופים."
+ ],
+ "lang": "he",
+ "clipmix": true,
+ "kind": "tip",
+ "clips": [
+  "clips-tk1/crane_c150.mp4",
+  "clips-tk1/truck_c129.mp4",
+  "clips-tk1/basket_c873.mp4",
+  "clips-tk1/tree_c390.mp4",
+  "clips-tk2/t130_02.mp4",
+  "clips-tk1/truck_c046.mp4",
+  "clips-tk1/basket_c834.mp4",
+  "clips-tk1/gear_c349.mp4",
+  "clips-tk1/tree_c170.mp4",
+  "clips-tk1/tree_c228.mp4",
+  "clips-tk2/t124_02.mp4"
+ ]
+}
