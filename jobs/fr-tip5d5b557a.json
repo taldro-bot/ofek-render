@@ -1,0 +1,22 @@
+{
+ "id": "fr-tip5d5b557a",
+ "title": "Commandement, contrôle et descente d'urgence",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Commandement, contrôle et descente d'urgence",
+  "Avant toute intervention, vérifiez l'intégrité des systèmes de la plateforme élévatrice : entraînement",
+  "roues, commandes inférieures et supérieures, et mécanisme de descente d'urgence.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/manof-sal-guide-and-ordering.jpg",
+  "https://www.tal83.com/img/ai-basket-sign.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}

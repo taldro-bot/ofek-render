@@ -1,0 +1,22 @@
+{
+ "id": "en-tip5d5b557a",
+ "title": "Command control and emergency lowering",
+ "lines": [
+  "Daily work-at-height tip: Command control and emergency lowering",
+  "Before work, check the integrity of the systems on the lifting platform: drive",
+  "wheels, lower and upper controls, and emergency lowering mechanism.",
+  "Ofek et Tal Cranes – work at height training."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/manof-sal-guide-and-ordering.jpg",
+  "https://www.tal83.com/img/ai-basket-sign.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Daily work-at-height tip",
+ "maxlines": 8
+}

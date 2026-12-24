@@ -1,0 +1,21 @@
+{
+ "id": "ar-tip5d5b557a",
+ "title": "التحكم والإنزال الطارئ",
+ "lines": [
+  "نصيحة اليوم للعمل على ارتفاع: التحكم والإنزال الطارئ",
+  "قبل بدء العمل، تحقق من سلامة الأنظمة الموجودة على منصة الرفع: المحرك، والعجلات، وأدوات التحكم السفلية والعلوية، وآلية الخفض في حالات الطوارئ.",
+  "أوفيك وطال للرافعات – تدريب العمل على ارتفاع."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/manof-sal-guide-and-ordering.jpg",
+  "https://www.tal83.com/img/ai-basket-sign.jpg"
+ ],
+ "lang": "ar",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "نصيحة اليوم للعمل على ارتفاع",
+ "maxlines": 8
+}

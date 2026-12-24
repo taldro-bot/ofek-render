@@ -1,0 +1,21 @@
+{
+ "id": "fr-tip8bb19966",
+ "title": "Impact du vent, de la pluie et de la foudre",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Impact du vent, de la pluie et de la foudre",
+  "Des vents violents, de la pluie et des orages peuvent perturber le fonctionnement de l'équipement. Soyez attentif aux conditions météorologiques et arrêtez la grue dès qu'elles changent.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-basket-night.jpg",
+  "https://www.tal83.com/img/t-boom-ac-herzliya.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}

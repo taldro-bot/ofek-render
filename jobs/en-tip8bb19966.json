@@ -1,0 +1,21 @@
+{
+ "id": "en-tip8bb19966",
+ "title": "Impact of wind, rain and lightning",
+ "lines": [
+  "Daily work-at-height tip: Impact of wind, rain and lightning",
+  "Extremely high winds, rain and lightning will affect the operation of the equipment. Be aware of the climate and stop the crane when conditions change.",
+  "Ofek et Tal Cranes – work at height training."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-basket-night.jpg",
+  "https://www.tal83.com/img/t-boom-ac-herzliya.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Daily work-at-height tip",
+ "maxlines": 8
+}
