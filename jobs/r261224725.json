@@ -1,0 +1,27 @@
+{
+ "id": "r261224725",
+ "title": "קבלן, יש אישור לחסימת נתיב?",
+ "lines": [
+  "קבלן, עובדים על כביש ראשי?",
+  "חסימת נתיב צריכה תיאום ואישור.",
+  "בלי זה – פקח עוצר את העבודה.",
+  "מתאמים מראש, ומתחילים בזמן.",
+  "צריך עזרה בתכנון? אופק את טל מנופים."
+ ],
+ "lang": "he",
+ "clipmix": true,
+ "kind": "question",
+ "clips": [
+  "clips-tk2/t91_00.mp4",
+  "clips-tk1/crane_c036.mp4",
+  "clips-tk1/basket_c316.mp4",
+  "clips-tk2/t109_01.mp4",
+  "clips-tk1/tree_c842.mp4",
+  "clips-tk1/tree_c182.mp4",
+  "clips-tk1/sign_c012.mp4",
+  "clips-tk2/t99_02.mp4",
+  "clips-tk1/basket_c198.mp4",
+  "clips-tk1/tree_c028.mp4",
+  "clips-tk1/site_c646.mp4"
+ ]
+}
