@@ -1,0 +1,21 @@
+{
+ "id": "r261224350",
+ "title": "מנוף סל באופקים – ככה עושים את זה נכון",
+ "lines": [
+  "קיבלנו קריאה מאופקים.",
+  "מודדים גובה ומרחק מהמדרכה, לא מהקיר.",
+  "מוסיפים שלושה עד ארבעה מטר ביטחון.",
+  "בודקים חוטי חשמל ומקום לתמיכות.",
+  "צריכים מנוף באופקים? מתקשרים לטל."
+ ],
+ "photos": [
+  "assets/cities/ai3-masada.jpg",
+  "https://www.tal83.com/img/risk-assessment-safety-tip-height-work.jpg",
+  "https://www.tal83.com/img/crane-basket-safety-tip-leveling-slopes.jpg",
+  "https://www.tal83.com/img/safety-tip-height-training-never-stand-under-load.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true
+}
