@@ -1,0 +1,27 @@
+{
+ "id": "r261224711",
+ "title": "ציוד לפני עבודה בגובה",
+ "lines": [
+  "מה חובה ללבוש לעבודה בגובה?",
+  "נעלי בטיחות עם סוליה נגד החלקה.",
+  "קסדת מגן מתאימה, עם רצועת סנטר.",
+  "ורתמה שנבדקה לפי הוראות היצרן.",
+  "ציוד ודרכה: אופק את טל מנופים."
+ ],
+ "lang": "he",
+ "clipmix": true,
+ "kind": "regs",
+ "clips": [
+  "clips-tk1/sign_c012.mp4",
+  "clips-tk1/crane_c418.mp4",
+  "clips-tk2/t123_02.mp4",
+  "clips-tk2/t101_02.mp4",
+  "clips-tk1/t09_01.mp4",
+  "clips-tk1/basket_c872.mp4",
+  "clips-tk1/t17_00.mp4",
+  "clips-tk1/basket_c645.mp4",
+  "clips-tk1/gear_c349.mp4",
+  "clips-tk1/tree_c048.mp4",
+  "clips-tk2/t92_03.mp4"
+ ]
+}
