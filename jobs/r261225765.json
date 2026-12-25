@@ -1,0 +1,27 @@
+{
+ "id": "r261225765",
+ "title": "טיפ יומי: גיזום ליד חשמל",
+ "lines": [
+  "טיפ יומי.",
+  "גיזום עצים ליד קווי מתח – רק עם תיאום.",
+  "שומרים מרחק ביטחון מהחוטים.",
+  "ענפים נופלים לכיוון בטוח, לא לכביש.",
+  "גיזום מקצועי. אופק את טל מנופים."
+ ],
+ "lang": "he",
+ "clipmix": true,
+ "kind": "tip",
+ "clips": [
+  "clips-tk1/crane_c530.mp4",
+  "clips-tk1/crane_c884.mp4",
+  "clips-tk1/tree_c818.mp4",
+  "clips-tk1/tree_c841.mp4",
+  "clips-tk2/t130_05.mp4",
+  "clips-tk1/crane_c206.mp4",
+  "clips-tk1/tree_c704.mp4",
+  "clips-tk1/basket_c515.mp4",
+  "clips-tk1/crane_c639.mp4",
+  "clips-tk1/crane_c223.mp4",
+  "clips-tk1/sign_c912.mp4"
+ ]
+}
