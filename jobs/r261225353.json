@@ -1,0 +1,22 @@
+{
+ "id": "r261225353",
+ "title": "חידון לקבלן: מזגן לגג",
+ "lines": [
+  "חידון לקבלן! מזגן מיני מרכזי – כמה הוא שוקל?",
+  "שלושים קילו? מאה? מאתיים?",
+  "תנחשו!",
+  "יחידה חיצונית גדולה – בערך מאה עד מאה וחמישים קילו.",
+  "עם המנוף הנכון זה עולה בדקה. אופק את טל מנופים."
+ ],
+ "photos": [
+  "assets/cities/tal-ta-tayelet-night.jpg",
+  "https://www.tal83.com/img/bucket-crane-rental-yehud.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/aerial-lift-rental-shoham.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "quiz"
+}
