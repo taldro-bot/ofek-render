@@ -1,0 +1,27 @@
+{
+ "id": "r261225733",
+ "title": "חידון לקבלן: חוט חשמל",
+ "lines": [
+  "חידון לקבלן! חוט חשמל מעל ההנפה. מה עושים?",
+  "ממשיכים בזהירות? או עוצרים?",
+  "כתבו בתגובות.",
+  "עוצרים, מודדים מרחק ביטחון, ומתאמים עם חברת החשמל.",
+  "בטיחות קודם. אופק את טל מנופים."
+ ],
+ "lang": "he",
+ "clipmix": true,
+ "kind": "quiz",
+ "clips": [
+  "clips-tk1/tree_c466.mp4",
+  "clips-tk1/crane_c622.mp4",
+  "clips-tk1/sign_c011.mp4",
+  "clips-tk1/tree_c898.mp4",
+  "clips-tk1/crane_c676.mp4",
+  "clips-tk2/t115_03.mp4",
+  "clips-tk1/t13_00.mp4",
+  "clips-tk1/basket_c513.mp4",
+  "clips-tk2/t89_08.mp4",
+  "clips-tk1/basket_c832.mp4",
+  "clips-tk1/basket_c218.mp4"
+ ]
+}
