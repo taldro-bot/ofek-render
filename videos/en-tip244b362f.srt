@@ -1,0 +1,15 @@
+1
+00:00:00,600 --> 00:00:05,238
+Daily work-at-height tip: Controlled load distribution in freight
+
+2
+00:00:05,338 --> 00:00:12,088
+When operating lifting equipment, correctly calculate the load distribution with safety factors
+
+3
+00:00:12,188 --> 00:00:17,882
+and prevent shaking and sudden changes in load that create a damaging shock to the cable.
+
+4
+00:00:17,982 --> 00:00:21,900
+Ofek et Tal Cranes – work at height training.

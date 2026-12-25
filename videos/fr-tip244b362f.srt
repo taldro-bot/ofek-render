@@ -1,0 +1,11 @@
+1
+00:00:00,600 --> 00:00:06,654
+Conseil du jour : travail en hauteur: Répartition contrôlée de la charge dans le fret
+
+2
+00:00:06,754 --> 00:00:19,264
+Lors de l'utilisation d'équipements de levage, calculez correctement la répartition de la charge en tenant compte des coefficients de sécurité et évitez les secousses et les variations brusques de charge qui pourraient endommager le câble.
+
+3
+00:00:19,364 --> 00:00:23,042
+Ofek et Tal Grues – formation travail en hauteur.
