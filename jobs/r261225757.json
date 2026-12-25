@@ -1,0 +1,27 @@
+{
+ "id": "r261225757",
+ "title": "לא זורקים מלמעלה!",
+ "lines": [
+  "מותר לזרוק חפצים מהגג?",
+  "לא! מעל שני מטר – אסור להשליך.",
+  "רק דרך שוקת סגורה עם אזור מגודר למטה.",
+  "או הורדה מבוקרת, גם עם כלי הרמה.",
+  "אופק את טל מנופים."
+ ],
+ "lang": "he",
+ "clipmix": true,
+ "kind": "regs",
+ "clips": [
+  "clips-tk1/basket_c515.mp4",
+  "clips-tk2/t91_04.mp4",
+  "clips-tk1/t08_01.mp4",
+  "clips-tk2/t109_02.mp4",
+  "clips-tk1/crane_c418.mp4",
+  "clips-tk1/crane_c811.mp4",
+  "clips-tk1/tree_c183.mp4",
+  "clips-tk1/crane_c530.mp4",
+  "clips-tk1/crane_c374.mp4",
+  "clips-tk1/crane_c140.mp4",
+  "clips-tk2/t89_07.mp4"
+ ]
+}
