@@ -1,0 +1,22 @@
+{
+ "id": "en-tip852fc140",
+ "title": "Do not work at height alone.",
+ "lines": [
+  "Daily work-at-height tip: Do not work at height alone.",
+  "Working alone is prohibited. Make sure that another worker is stationed on the ground in visual contact",
+  "who can assist and prevent crowding in the danger area.",
+  "Ofek et Tal Cranes – work at height training."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/crane-hand-signals-guide.jpg",
+  "https://www.tal83.com/img/basket-crane-rental-price-factors.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Daily work-at-height tip",
+ "maxlines": 8
+}

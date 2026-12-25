@@ -1,0 +1,22 @@
+{
+ "id": "fr-tip852fc140",
+ "title": "Ne travaillez pas seul en hauteur.",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Ne travaillez pas seul en hauteur.",
+  "Le travail en solitaire est interdit. Assurez-vous qu'un autre travailleur soit posté au sol",
+  "à portée de vue, pour vous assister et éviter tout attroupement dans la zone dangereuse.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/crane-hand-signals-guide.jpg",
+  "https://www.tal83.com/img/basket-crane-rental-price-factors.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}

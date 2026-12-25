@@ -1,0 +1,22 @@
+{
+ "id": "en-tip244b362f",
+ "title": "Controlled load distribution in freight",
+ "lines": [
+  "Daily work-at-height tip: Controlled load distribution in freight",
+  "When operating lifting equipment, correctly calculate the load distribution with safety factors",
+  "and prevent shaking and sudden changes in load that create a damaging shock to the cable.",
+  "Ofek et Tal Cranes – work at height training."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-crane-jlm-street.jpg",
+  "https://www.tal83.com/img/boom-towers.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Daily work-at-height tip",
+ "maxlines": 8
+}
