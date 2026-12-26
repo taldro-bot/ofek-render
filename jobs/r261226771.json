@@ -1,0 +1,27 @@
+{
+ "id": "r261226771",
+ "title": "קבלן, איפה המשגיח שלך?",
+ "lines": [
+  "קבלן, מי עומד למטה בזמן ההנפה?",
+  "צריך משגיח קרקע שמרחיק אנשים.",
+  "אף אחד לא עומד מתחת למטען.",
+  "זה החוק, וזה גם השכל הישר.",
+  "בטיחות קודם. אופק את טל מנופים."
+ ],
+ "lang": "he",
+ "clipmix": true,
+ "kind": "question",
+ "clips": [
+  "clips-tk1/tree_c052.mp4",
+  "clips-tk1/t09_01.mp4",
+  "clips-tk1/tree_c030.mp4",
+  "clips-tk2/t111_00.mp4",
+  "clips-tk1/basket_c212.mp4",
+  "clips-tk1/basket_c606.mp4",
+  "clips-tk1/crane_c623.mp4",
+  "clips-205/c205_2.mp4",
+  "clips-tk2/t115_03.mp4",
+  "clips-tk1/sign_c213.mp4",
+  "clips-tk1/tree_c411.mp4"
+ ]
+}
