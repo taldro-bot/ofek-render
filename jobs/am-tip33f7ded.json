@@ -1,0 +1,21 @@
+{
+ "id": "am-tip33f7ded",
+ "title": "በማጥቂያው ውስጥ ያለውን ትክክለኛ ግፊት ያረጋግጡ",
+ "lines": [
+  "የዕለቱ ምክር: በከፍታ ላይ ሥራ: በማጥቂያው ውስጥ ያለውን ትክክለኛ ግፊት ያረጋግጡ",
+  "በተለመደው የፍተሻ ሂደት ወቅት፣ መሳሪያው በአግባቡ እየሰራ መሆኑን ለማረጋገጥ በማጥቂያው ላይ ያለው የግፊት መለኪያ ወይም አመልካች ይመረመራል።",
+  "ኦፌክ ኤት ታል ክሬንስ – በከፍታ ላይ የሥራ ስልጠና።"
+ ],
+ "photos": [
+  "https://www.tal83.com/img/teken-eropi-sini-american-ratma.jpg",
+  "https://www.tal83.com/img/ziud-1.jpg"
+ ],
+ "lang": "am",
+ "voice": "am-ET-AmehaNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "የዕለቱ ምክር: በከፍታ ላይ ሥራ",
+ "maxlines": 8
+}

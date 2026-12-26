@@ -1,0 +1,22 @@
+{
+ "id": "fr-tipdb9a0fa",
+ "title": "Toiture fragile : escalier et ancrage standard",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Toiture fragile : escalier et ancrage standard",
+  "Sur un toit fragile, ne vous déplacez que sur des plaques de marche adaptées et stables",
+  "le travailleur étant équipé d'un harnais de sécurité et d'une longe d'ancrage.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/working-at-height-certificate-validity-check.jpg",
+  "https://www.tal83.com/img/ground-spotter-height-safety-tip.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}
