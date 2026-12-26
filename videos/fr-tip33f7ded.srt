@@ -1,0 +1,11 @@
+1
+00:00:00,600 --> 00:00:06,534
+Conseil du jour : travail en hauteur: Vérifier la pression correcte dans l'extincteur
+
+2
+00:00:06,634 --> 00:00:15,952
+Lors des inspections de routine, le manomètre ou l'indicateur de pression de l'extincteur est vérifié afin de s'assurer que l'équipement est en bon état de fonctionnement.
+
+3
+00:00:16,052 --> 00:00:19,730
+Ofek et Tal Grues – formation travail en hauteur.
