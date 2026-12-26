@@ -1,0 +1,21 @@
+{
+ "id": "am-tip9879c430",
+ "title": "የእሳት ማጥፊያው ቦታ ላይ መሆኑን ማረጋገጥ",
+ "lines": [
+  "የዕለቱ ምክር: በከፍታ ላይ ሥራ: የእሳት ማጥፊያው ቦታ ላይ መሆኑን ማረጋገጥ",
+  "የእሳት ማጥፊያው በትክክል በተጠቀሰው ቦታ ላይ መሆኑን፣ በጥሩ ሁኔታ ላይ መሆኑን እና በሜዳው ላይ ለጉዳት አለመጋለጡን ለማረጋገጥ በየጊዜው ፍተሻዎችን ያድርጉ።",
+  "ኦፌክ ኤት ታል ክሬንስ – በከፍታ ላይ የሥራ ስልጠና።"
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-crane-jaffa-gate.jpg",
+  "https://www.tal83.com/img/crane-signalman-safety-guidelines.jpg"
+ ],
+ "lang": "am",
+ "voice": "am-ET-AmehaNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "የዕለቱ ምክር: በከፍታ ላይ ሥራ",
+ "maxlines": 8
+}

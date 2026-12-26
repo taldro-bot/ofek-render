@@ -1,0 +1,22 @@
+{
+ "id": "fr-tip9879c430",
+ "title": "Vérifier que l'extincteur est en place",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Vérifier que l'extincteur est en place",
+  "Effectuez des vérifications régulières pour vous assurer que l'extincteur se trouve exactement à son emplacement désigné",
+  "qu'il est en bon état de fonctionnement et qu'il n'est pas exposé à des dommages sur le terrain.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-crane-jaffa-gate.jpg",
+  "https://www.tal83.com/img/crane-signalman-safety-guidelines.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}

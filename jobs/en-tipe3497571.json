@@ -1,0 +1,21 @@
+{
+ "id": "en-tipe3497571",
+ "title": "Payment references for the appraiser's audit",
+ "lines": [
+  "Daily work-at-height tip: Payment references for the appraiser's audit",
+  "Have you started repairing or purchasing replacements? Keep every invoice and receipt so the appraiser can accurately reflect your restoration costs.",
+  "Ofek et Tal Cranes – work at height training."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-crane-tlv.jpg",
+  "https://www.tal83.com/img/t-boom-ac-haifa.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Daily work-at-height tip",
+ "maxlines": 8
+}

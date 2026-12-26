@@ -1,0 +1,21 @@
+{
+ "id": "fr-tipe3497571",
+ "title": "Références de paiement pour l'audit de l'évaluateur",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Références de paiement pour l'audit de l'évaluateur",
+  "Avez-vous commencé les réparations ou l'achat des pièces de rechange ? Conservez toutes les factures et tous les reçus afin que l'expert puisse évaluer précisément vos coûts de restauration.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-crane-tlv.jpg",
+  "https://www.tal83.com/img/t-boom-ac-haifa.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}

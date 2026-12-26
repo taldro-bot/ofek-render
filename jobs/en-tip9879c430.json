@@ -1,0 +1,22 @@
+{
+ "id": "en-tip9879c430",
+ "title": "Checking that the extinguisher is in place",
+ "lines": [
+  "Daily work-at-height tip: Checking that the extinguisher is in place",
+  "Perform regular checks to ensure that the fire extinguisher is exactly in its designated location",
+  "is in good working order, and is not exposed to damage in the field.",
+  "Ofek et Tal Cranes – work at height training."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-crane-jaffa-gate.jpg",
+  "https://www.tal83.com/img/crane-signalman-safety-guidelines.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Daily work-at-height tip",
+ "maxlines": 8
+}
