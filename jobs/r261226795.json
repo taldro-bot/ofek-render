@@ -1,0 +1,27 @@
+{
+ "id": "r261226795",
+ "title": "עבודה בגובה בלילה ובגשם",
+ "lines": [
+  "עבודה בגובה בלילה, ברוח או בגשם?",
+  "מותרת רק לפי הנחיות בטיחות בכתב מהמבצע.",
+  "וחייבת תאורה טובה – על המשטח, מהקרקע, או פנס על הקסדה.",
+  "מזג אוויר קשה? עוצרים וחושבים פעמיים.",
+  "אופק את טל מנופים."
+ ],
+ "lang": "he",
+ "clipmix": true,
+ "kind": "regs",
+ "clips": [
+  "clips-175/c175_16.mp4",
+  "clips-tk1/truck_c449.mp4",
+  "clips-tk2/t92_01.mp4",
+  "clips-tk1/t33_00.mp4",
+  "clips-tk2/t124_00.mp4",
+  "clips-tk1/crane_c220.mp4",
+  "clips-tk1/crane_c151.mp4",
+  "clips-tk1/basket_c512.mp4",
+  "clips-tk1/crane_c620.mp4",
+  "clips-tk1/crane_c419.mp4",
+  "clips-tk1/truck_c129.mp4"
+ ]
+}
