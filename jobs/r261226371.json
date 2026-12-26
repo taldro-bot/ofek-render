@@ -1,0 +1,21 @@
+{
+ "id": "r261226371",
+ "title": "גיזום עץ גבוה בלוד",
+ "lines": [
+  "עץ גבוה ליד הבית בלוד?",
+  "מנוף סל מעלה את הגוזם בדיוק למקום.",
+  "מורידים ענפים בשליטה, בלי לפגוע בגג.",
+  "הלקוח רק מכין קפה. אנחנו עושים את השאר.",
+  "אופק את טל מנופים, שירות בכל הארץ."
+ ],
+ "photos": [
+  "assets/cities/jaffa-old.jpg",
+  "https://www.tal83.com/img/risk-assessment-safety-tip-height-work.jpg",
+  "https://www.tal83.com/img/crane-basket-safety-tip-leveling-slopes.jpg",
+  "https://www.tal83.com/img/working-at-height-course-petah-tikva.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true
+}

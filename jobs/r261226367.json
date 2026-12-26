@@ -1,0 +1,22 @@
+{
+ "id": "r261226367",
+ "title": "עבודה בגובה בלילה ובגשם",
+ "lines": [
+  "עבודה בגובה בלילה, ברוח או בגשם?",
+  "מותרת רק לפי הנחיות בטיחות בכתב מהמבצע.",
+  "וחייבת תאורה טובה – על המשטח, מהקרקע, או פנס על הקסדה.",
+  "מזג אוויר קשה? עוצרים וחושבים פעמיים.",
+  "אופק את טל מנופים."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-eilat.jpg",
+  "https://www.tal83.com/img/bucket-crane-rental-yehud.jpg",
+  "https://www.tal83.com/img/basket-crane-rental-price-factors.jpg",
+  "https://www.tal83.com/img/crane-basket-safety-tip-leveling-slopes.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "regs"
+}

@@ -1,0 +1,21 @@
+{
+ "id": "r261226364",
+ "title": "טיפ יומי: מוודאים לחץ תקין במטפה",
+ "lines": [
+  "טיפ יומי מאופק את טל.",
+  "מוודאים לחץ תקין במטפה.",
+  "במהלך בקרה שוטפת, בודקים את שעון הלחץ או המחוון במטפה כדי לוודא שהציוד במצב תקין לפעולה.",
+  "טיפ ביום – שומר עליכם. אופק את טל מנופים."
+ ],
+ "photos": [
+  "assets/cities/tlv-round-tower.jpg",
+  "https://www.tal83.com/img/ground-spotter-height-safety-tip.jpg",
+  "https://www.tal83.com/img/sign-install.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "tip"
+}
