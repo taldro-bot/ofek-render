@@ -1,0 +1,27 @@
+{
+ "id": "r261226799",
+ "title": "נקודת עיגון – איפה?",
+ "lines": [
+  "איפה שמים נקודת עיגון?",
+  "גבוה ככל האפשר, ולא נמוך מהרגליים של העובד.",
+  "במקום שעומד בעומס של נפילה.",
+  "ובמיקום שלא יגרום לתנועת מטוטלת מסוכנת.",
+  "אופק את טל מנופים."
+ ],
+ "lang": "he",
+ "clipmix": true,
+ "kind": "regs",
+ "clips": [
+  "clips-tk1/crane_c608.mp4",
+  "clips-tk1/tree_c450.mp4",
+  "clips-tk1/crane_c418.mp4",
+  "clips-tk1/sign_c011.mp4",
+  "clips-tk1/t17_00.mp4",
+  "clips-tk1/t08_06.mp4",
+  "clips-tk2/t89_04.mp4",
+  "clips-tk1/basket_c658.mp4",
+  "clips-tk1/tree_c172.mp4",
+  "clips-tk1/crane_c021.mp4",
+  "clips-tk1/tree_c028.mp4"
+ ]
+}
