@@ -1,0 +1,27 @@
+{
+ "id": "r261226775",
+ "title": "קבלן, הקרקע יציבה?",
+ "lines": [
+  "קבלן, איפה המנוף עומד?",
+  "דשא, חול או אדמה רכה – שוקעים.",
+  "צריך משטח יציב או פלטות.",
+  "בודקים לפני שפותחים רגליים.",
+  "עבודה בטוחה. אופק את טל מנופים."
+ ],
+ "lang": "he",
+ "clipmix": true,
+ "kind": "question",
+ "clips": [
+  "clips-tk1/t38_02.mp4",
+  "clips-tk2/t126_03.mp4",
+  "clips-tk2/t120_01.mp4",
+  "clips-tk1/basket_c308.mp4",
+  "clips-tk1/truck_c449.mp4",
+  "clips-tk1/crane_c610.mp4",
+  "clips-tk1/crane_c676.mp4",
+  "clips-tk1/sign_c913.mp4",
+  "clips-tk1/gear_c805.mp4",
+  "clips-tk1/tree_c180.mp4",
+  "clips-tk2/t89_10.mp4"
+ ]
+}
