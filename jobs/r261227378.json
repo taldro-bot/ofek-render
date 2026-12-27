@@ -1,0 +1,22 @@
+{
+ "id": "r261227378",
+ "title": "ציוד לפני עבודה בגובה",
+ "lines": [
+  "מה חובה ללבוש לעבודה בגובה?",
+  "נעלי בטיחות עם סוליה נגד החלקה.",
+  "קסדת מגן מתאימה, עם רצועת סנטר.",
+  "ורתמה שנבדקה לפי הוראות היצרן.",
+  "ציוד ודרכה: אופק את טל מנופים."
+ ],
+ "photos": [
+  "assets/cities/ai3-givatayim.jpg",
+  "https://www.tal83.com/img/palm-trim.jpg",
+  "https://www.tal83.com/img/bucket-truck-crane-hadera.jpg",
+  "https://www.tal83.com/img/truck-street.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "regs"
+}

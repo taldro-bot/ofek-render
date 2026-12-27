@@ -1,0 +1,21 @@
+{
+ "id": "r261227380",
+ "title": "גיזום עץ גבוה בבאר יעקב",
+ "lines": [
+  "עץ גבוה ליד הבית בבאר יעקב?",
+  "מנוף סל מעלה את הגוזם בדיוק למקום.",
+  "מורידים ענפים בשליטה, בלי לפגוע בגג.",
+  "הלקוח רק מכין קפה. אנחנו עושים את השאר.",
+  "אופק את טל מנופים, שירות בכל הארץ."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-jerusalem.jpg",
+  "https://www.tal83.com/img/manof-sal-guide-and-ordering.jpg",
+  "https://www.tal83.com/img/truck-street.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true
+}

@@ -1,0 +1,21 @@
+{
+ "id": "r261227376",
+ "title": "עבודה בגובה בצל הנחיות פיקוד העורף",
+ "lines": [
+  "בטיחות כפולה: עבודה בגובה בצל הנחיות פיקוד העורף בימים של חוסר ודאות ביטחונית, המילה \"בטיחות\" מקבלת משמעות כפולה.",
+  "מצד אחד – הסכנות המוכרות של עבודה בגובה, ומצד שני – הצורך במענה מיידי לאיומים מהאוויר.",
+  "אנו ב- [שם החברה/האתר שלך] מאמינים שבטיחות אינה פריבילגיה, אלא חובה שמתעצמת דווקא בעת חירום.",
+  "כל ההדרכות מתבצעות בקרבה למרחבים מוגנים תקניים ונגישים.",
+  "המאמר המלא באתר טל שמונים ושלוש."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-ramat-gan-mall.jpg",
+  "https://www.tal83.com/img/crane-basket-safety-tip-leveling-slopes.jpg",
+  "https://www.tal83.com/img/boom-lift-tree-pruning-safety-electrical-lines.jpg",
+  "https://www.tal83.com/img/crane-basket-safety-tip-power-lines.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true
+}
