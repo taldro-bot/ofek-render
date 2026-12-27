@@ -1,0 +1,27 @@
+{
+ "id": "r261227735",
+ "title": "מי מותר לו לעבוד בגובה?",
+ "lines": [
+  "מי מותר לו לעבוד בגובה?",
+  "רק עובד בגיר, מעל גיל 18.",
+  "שעבר הדרכה אצל מדריך עבודה בגובה מוסמך.",
+  "ושאינו תחת השפעת אלכוהול, סמים, או במצב שמסכן אותו.",
+  "הדרכות מוסמכות: אופק את טל, 050-9081114."
+ ],
+ "lang": "he",
+ "clipmix": true,
+ "kind": "regs",
+ "clips": [
+  "clips-tk1/crane_c305.mp4",
+  "clips-tk1/tree_c175.mp4",
+  "clips-tk1/crane_c033.mp4",
+  "clips-tk1/basket_c873.mp4",
+  "clips-tk1/tree_c228.mp4",
+  "clips-tk1/tree_c052.mp4",
+  "clips-tk1/truck_c468.mp4",
+  "clips-tk1/t08_01.mp4",
+  "clips-tk2/t114_02.mp4",
+  "clips-tk1/sign_c910.mp4",
+  "clips-tk2/t130_02.mp4"
+ ]
+}
