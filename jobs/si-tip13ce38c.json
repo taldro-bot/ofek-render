@@ -1,0 +1,22 @@
+{
+ "id": "si-tip13ce38c",
+ "title": "එසවුම් වේදිකාවේ යාන්ත්‍රණ පරීක්ෂා කිරීම",
+ "lines": [
+  "අද දින උපදෙස: උස වැඩ: එසවුම් වේදිකාවේ යාන්ත්‍රණ පරීක්ෂා කිරීම",
+  "වැඩ ආරම්භ කිරීමට පෙර, පද්ධතිවල නිසි ක්‍රියාකාරිත්වය පරීක්ෂා කළ යුතුය: රෝද",
+  "ධාවකය, පහළ සහ ඉහළ පාලනය සහ හදිසි පහත් කිරීමේ යාන්ත්‍රණය.",
+  "ඔෆෙක් ඇට් ටාල් ක්‍රේන්ස් – උස වැඩ පුහුණුව."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-boom-ac-rehovot.jpg",
+  "https://www.tal83.com/img/aerial-platform-rental-nes-ziona.jpg"
+ ],
+ "lang": "si",
+ "voice": "si-LK-SameeraNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "අද දින උපදෙස: උස වැඩ",
+ "maxlines": 8
+}

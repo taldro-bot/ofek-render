@@ -1,0 +1,23 @@
+{
+ "id": "fr-tip13ce38c",
+ "title": "Mécanismes de contrôle sur la plateforme élévatrice",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Mécanismes de contrôle sur la plateforme élévatrice",
+  "Avant de commencer les travaux, le bon fonctionnement des systèmes doit être vérifié : roues",
+  "transmission, commandes inférieure et supérieure",
+  "et mécanisme de descente d'urgence.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-boom-ac-rehovot.jpg",
+  "https://www.tal83.com/img/aerial-platform-rental-nes-ziona.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}
