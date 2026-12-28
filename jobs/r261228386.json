@@ -1,0 +1,21 @@
+{
+ "id": "r261228386",
+ "title": "גיזום עץ גבוה בקריית גת",
+ "lines": [
+  "עץ גבוה ליד הבית בקריית גת?",
+  "מנוף סל מעלה את הגוזם בדיוק למקום.",
+  "מורידים ענפים בשליטה, בלי לפגוע בגג.",
+  "הלקוח רק מכין קפה. אנחנו עושים את השאר.",
+  "אופק את טל מנופים, שירות בכל הארץ."
+ ],
+ "photos": [
+  "assets/cities/haifa-port-crane-operation-scene-6604.jpg",
+  "https://www.tal83.com/img/safety-tip-working-at-height-basket-harness.jpg",
+  "https://www.tal83.com/img/safety-tip-height-training-anchor-point.jpg",
+  "https://www.tal83.com/img/boom-towers.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true
+}
