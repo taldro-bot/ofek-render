@@ -1,0 +1,15 @@
+1
+00:00:00,600 --> 00:00:06,558
+Conseil du jour : travail en hauteur: opérations d'urgence de commandement inférieur
+
+2
+00:00:06,658 --> 00:00:13,264
+Ne travaillez pas seul sur la plateforme. Assurez-vous qu'un autre travailleur se trouve au sol
+
+3
+00:00:13,364 --> 00:00:19,322
+connaissant les procédures d'urgence et sachant actionner la commande inférieure pour abaisser la nacelle.
+
+4
+00:00:19,422 --> 00:00:23,100
+Ofek et Tal Grues – formation travail en hauteur.
