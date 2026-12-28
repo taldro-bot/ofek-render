@@ -1,0 +1,22 @@
+{
+ "id": "fr-tipcfc2a95d",
+ "title": "opérations d'urgence de commandement inférieur",
+ "lines": [
+  "Conseil du jour : travail en hauteur: opérations d'urgence de commandement inférieur",
+  "Ne travaillez pas seul sur la plateforme. Assurez-vous qu'un autre travailleur se trouve au sol",
+  "connaissant les procédures d'urgence et sachant actionner la commande inférieure pour abaisser la nacelle.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/bucket-truck-services-nes-ziona.jpg",
+  "https://www.tal83.com/img/aerial-work-platforms-tree-trimming-field-story.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}

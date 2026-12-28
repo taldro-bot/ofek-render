@@ -1,0 +1,21 @@
+{
+ "id": "am-tipcfc2a95d",
+ "title": "የአስቸኳይ ጊዜ የታችኛው ትዕዛዝ ስራዎች",
+ "lines": [
+  "የዕለቱ ምክር: በከፍታ ላይ ሥራ: የአስቸኳይ ጊዜ የታችኛው ትዕዛዝ ስራዎች",
+  "በመድረኩ ላይ ብቻዎን አይሰሩ። ድንገተኛ ሁኔታዎችን የሚያውቅ እና ቅርጫቱን ዝቅ ለማድረግ የታችኛውን መቆጣጠሪያ እንዴት እንደሚሠራ የሚያውቅ ሌላ ሰራተኛ በቦታው ላይ እንዳለ ያረጋግጡ።",
+  "ኦፌክ ኤት ታል ክሬንስ – በከፍታ ላይ የሥራ ስልጠና።"
+ ],
+ "photos": [
+  "https://www.tal83.com/img/bucket-truck-services-nes-ziona.jpg",
+  "https://www.tal83.com/img/aerial-work-platforms-tree-trimming-field-story.jpg"
+ ],
+ "lang": "am",
+ "voice": "am-ET-AmehaNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "የዕለቱ ምክር: በከፍታ ላይ ሥራ",
+ "maxlines": 8
+}
