@@ -1,0 +1,21 @@
+{
+ "id": "si-tip2a2e26dc",
+ "title": "තද සුළඟ සහ තද වැසි",
+ "lines": [
+  "අද දින උපදෙස: උස වැඩ: තද සුළඟ සහ තද වැසි",
+  "තද සුළං හෝ තද වැසි ඇති විට උසින් වැඩ කිරීම සිදු කරනු ලබන්නේ පැහැදිලි ලිඛිත ආරක්ෂක උපදෙස් අනුව පමණි. අවදානමක් ඇති වුවහොත් - වැඩ නවත්වන්න.",
+  "ඔෆෙක් ඇට් ටාල් ක්‍රේන්ස් – උස වැඩ පුහුණුව."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/sign-install.jpg",
+  "https://www.tal83.com/img/quick-response-access-solutions-gedera.jpg"
+ ],
+ "lang": "si",
+ "voice": "si-LK-SameeraNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "අද දින උපදෙස: උස වැඩ",
+ "maxlines": 8
+}

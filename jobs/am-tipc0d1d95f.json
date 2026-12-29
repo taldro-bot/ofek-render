@@ -1,0 +1,21 @@
+{
+ "id": "am-tipc0d1d95f",
+ "title": "ጉዳቱን ለመመርመር በእርስዎ ምትክ ባለሙያ",
+ "lines": [
+  "የዕለቱ ምክር: በከፍታ ላይ ሥራ: ጉዳቱን ለመመርመር በእርስዎ ምትክ ባለሙያ",
+  "ንብረት ሲጎዳ፣ በእርስዎ ምትክ የሆነ ባለሙያ ሁሉንም የሚታዩ እና የተደበቁ ጉዳቶችን ይመረምራል እና በፍላጎቶችዎ ላይ ብቻ ያተኮረ ጥልቅ ምርመራ ያቀርባል።",
+  "ኦፌክ ኤት ታል ክሬንስ – በከፍታ ላይ የሥራ ስልጠና።"
+ ],
+ "photos": [
+  "https://www.tal83.com/img/hero-boom.jpg",
+  "https://www.tal83.com/img/truck-street.jpg"
+ ],
+ "lang": "am",
+ "voice": "am-ET-AmehaNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "የዕለቱ ምክር: በከፍታ ላይ ሥራ",
+ "maxlines": 8
+}

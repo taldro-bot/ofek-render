@@ -1,0 +1,22 @@
+{
+ "id": "tip2a2e26dc",
+ "title": "רוח חזקה וגשם שוטף",
+ "lines": [
+  "טיפ יומי לעבודה בגובה: רוח חזקה וגשם שוטף",
+  "עבודה בגובה ברוחות חזקות או בגשם שוטף תתבצע רק לפי הנחיות בטיחות מפורשות בכתב. בכל מקרה של חשש לסיכון",
+  "עוצרים את העבודה.",
+  "אופק את טל מנופים – הדרכות עבודה בגובה."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/sign-install.jpg",
+  "https://www.tal83.com/img/quick-response-access-solutions-gedera.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "טיפ יומי לעבודה בגובה",
+ "maxlines": 8
+}

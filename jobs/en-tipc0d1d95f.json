@@ -1,0 +1,21 @@
+{
+ "id": "en-tipc0d1d95f",
+ "title": "An expert on your behalf to inspect the damage",
+ "lines": [
+  "Daily work-at-height tip: An expert on your behalf to inspect the damage",
+  "When property is damaged, an expert on your behalf examines all visible and hidden damage and provides a thorough diagnosis that is focused solely on your needs.",
+  "Ofek et Tal Cranes – work at height training."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/hero-boom.jpg",
+  "https://www.tal83.com/img/truck-street.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Daily work-at-height tip",
+ "maxlines": 8
+}
