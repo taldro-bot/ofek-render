@@ -1,0 +1,22 @@
+{
+ "id": "r261229398",
+ "title": "נפלת? חייבים לחלץ מהר",
+ "lines": [
+  "מה קורה אחרי שהרתמה בלמה נפילה?",
+  "החוק דורש לחלץ את העובד מהר, לפני נזק בלתי הפיך.",
+  "בחילוץ עצמי, עובד נוסף על הקרקע, או ציוד חילוץ במקום.",
+  "וציוד שבלם נפילה – יוצא משימוש לבדיקה.",
+  "אופק את טל מנופים."
+ ],
+ "photos": [
+  "assets/cities/tal-ta-night3.jpg",
+  "https://www.tal83.com/img/ground-spotter-height-safety-tip.jpg",
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg",
+  "https://www.tal83.com/img/crane-signalman-safety-guidelines.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "regs"
+}
