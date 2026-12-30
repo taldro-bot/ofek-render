@@ -1,0 +1,22 @@
+{
+ "id": "r261230408",
+ "title": "נקודת עיגון – איפה?",
+ "lines": [
+  "איפה שמים נקודת עיגון?",
+  "גבוה ככל האפשר, ולא נמוך מהרגליים של העובד.",
+  "במקום שעומד בעומס של נפילה.",
+  "ובמיקום שלא יגרום לתנועת מטוטלת מסוכנת.",
+  "אופק את טל מנופים."
+ ],
+ "photos": [
+  "assets/cities/herzliya-marina-sculpture.jpg",
+  "https://www.tal83.com/img/aerial-work-platforms-tree-trimming-field-story.jpg",
+  "https://www.tal83.com/img/basket-crane-rental-price-factors.jpg",
+  "https://www.tal83.com/img/safety-tip-height-training-never-stand-under-load.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "regs"
+}
