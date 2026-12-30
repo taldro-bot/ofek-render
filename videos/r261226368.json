@@ -1,0 +1,24 @@
+{
+ "id": "r261226368",
+ "title": "רתמה בסל הרמה – חובה!",
+ "lines": [
+  "עובדים מתוך סל הרמה או במה מתרוממת?",
+  "כל עובד חייב להיות רתום למערכת למניעת נפילה.",
+  "מחוברים לנקודת עיגון שבתוך הסל עצמו.",
+  "והרצועה מכוונת קצרה ככל האפשר, שלא ייפלו החוצה.",
+  "בטיחות לפי החוק. אופק את טל מנופים."
+ ],
+ "photos": [
+  "assets/cities/jerusalem-crane-construction-scene-da03.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-tip-ground-inspection-before-setup.jpg",
+  "https://www.tal83.com/img/boom-towers.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "regs",
+ "audio_url": "https://drive.google.com/uc?export=download&id=1Cf7kk2UHvcOPonllVhaj5xZ_quZ6zfj1",
+ "dub_voice": "Camila"
+}
