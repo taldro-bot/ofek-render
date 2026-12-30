@@ -1,0 +1,22 @@
+{
+ "id": "fr-tip2915528c",
+ "title": "Harnais continu sur plateforme montante",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Harnais continu sur plateforme montante",
+  "Même lors de travaux de courte durée sur la plateforme élévatrice",
+  "il est obligatoire de rester attaché au point d'ancrage désigné dans la nacelle à l'aide d'un système antichute.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/ziud-1.jpg",
+  "https://www.tal83.com/img/t-harness-hook.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}

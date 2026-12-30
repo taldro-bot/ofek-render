@@ -1,0 +1,22 @@
+{
+ "id": "en-tip9ce8fa25",
+ "title": "Arm movement collision prevention",
+ "lines": [
+  "Daily work-at-height tip: Arm movement collision prevention",
+  "An accident is an encounter between the unexpected and the unplanned. On a site that changes frequently",
+  "maintain safety precautions and be fully alert in arm movement to prevent injury.",
+  "Ofek et Tal Cranes – work at height training."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/sugei-ai-hiab.jpg",
+  "https://www.tal83.com/img/ai-jib-telaviv.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Daily work-at-height tip",
+ "maxlines": 8
+}

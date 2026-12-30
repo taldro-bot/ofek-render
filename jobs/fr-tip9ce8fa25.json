@@ -1,0 +1,22 @@
+{
+ "id": "fr-tip9ce8fa25",
+ "title": "prévention des collisions lors des mouvements du bras",
+ "lines": [
+  "Conseil du jour : travail en hauteur: prévention des collisions lors des mouvements du bras",
+  "Un accident survient lors d'une rencontre entre l'inattendu et l'imprévu. Sur un site en constante évolution",
+  "il est impératif de maintenir les consignes de sécurité et de redoubler de vigilance dans les mouvements des bras afin de prévenir les blessures.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/sugei-ai-hiab.jpg",
+  "https://www.tal83.com/img/ai-jib-telaviv.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}
