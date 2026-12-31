@@ -1,0 +1,23 @@
+{
+ "id": "r261229401",
+ "title": "מה בודק מנופאי ותיק לפני הנפה בטירה",
+ "lines": [
+  "קרקע: לא שוקעת, לא חלולה, בלי מכסה ביוב.",
+  "חשמל: מרחק ביטחון מכל קו.",
+  "רוח: מעל מהירות מסוימת – לא מניפים.",
+  "מטען: יודעים כמה שוקל, ובאיזה מרחק.",
+  "ככה עובדים בטירה וככה עובדים בכל הארץ."
+ ],
+ "photos": [
+  "assets/cities/ai4-bama-rehovot.jpg",
+  "https://www.tal83.com/img/bucket-crane-rental-yehud.jpg",
+  "https://www.tal83.com/img/quick-response-access-solutions-gedera.jpg",
+  "https://www.tal83.com/img/basket-crane-rental-price-factors.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "audio_url": "https://drive.google.com/uc?export=download&id=1aa-E0yOkw5fMvQYB4fjmj1oQ5oky-lsz",
+ "dub_voice": "Divya"
+}
