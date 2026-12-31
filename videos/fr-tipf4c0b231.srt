@@ -1,0 +1,15 @@
+1
+00:00:00,600 --> 00:00:05,982
+Conseil du jour : travail en hauteur: Le manomètre de l'extincteur vibre.
+
+2
+00:00:06,082 --> 00:00:12,016
+Lors d'une inspection de routine d'un extincteur muni d'un manomètre ou d'un indicateur de pression
+
+3
+00:00:12,116 --> 00:00:17,762
+on vérifie le manomètre afin de s'assurer que l'extincteur est en bon état de fonctionnement.
+
+4
+00:00:17,862 --> 00:00:21,540
+Ofek et Tal Grues – formation travail en hauteur.
