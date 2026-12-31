@@ -1,0 +1,27 @@
+{
+ "id": "r261231753",
+ "title": "קבלן, כמה זמן העבודה באמת?",
+ "lines": [
+  "קבלן, כמה זמן אתה מעריך?",
+  "שעתיים? ארבע? יום שלם?",
+  "תכנון נכון חוסך כסף ועצבים.",
+  "תכין את החומר מוכן לפני שהמנוף מגיע.",
+  "נתאם יחד. אופק את טל מנופים."
+ ],
+ "lang": "he",
+ "clipmix": true,
+ "kind": "question",
+ "clips": [
+  "clips-tk1/crane_c140.mp4",
+  "clips-tk1/tree_c184.mp4",
+  "clips-tk2/t93_00.mp4",
+  "clips-tk1/crane_c900.mp4",
+  "clips-tk1/tree_c710.mp4",
+  "clips-tk1/basket_c834.mp4",
+  "clips-tk1/tree_c176.mp4",
+  "clips-tk1/crane_c223.mp4",
+  "clips-tk2/t123_01.mp4",
+  "clips-tk2/t109_03.mp4",
+  "clips-tk2/t115_03.mp4"
+ ]
+}
