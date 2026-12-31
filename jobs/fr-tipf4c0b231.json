@@ -1,0 +1,22 @@
+{
+ "id": "fr-tipf4c0b231",
+ "title": "Le manomètre de l'extincteur vibre.",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Le manomètre de l'extincteur vibre.",
+  "Lors d'une inspection de routine d'un extincteur muni d'un manomètre ou d'un indicateur de pression",
+  "on vérifie le manomètre afin de s'assurer que l'extincteur est en bon état de fonctionnement.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-crane-tlv.jpg",
+  "https://www.tal83.com/img/t-crane-jaffa-gate.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}

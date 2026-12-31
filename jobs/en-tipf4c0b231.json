@@ -1,0 +1,22 @@
+{
+ "id": "en-tipf4c0b231",
+ "title": "Pressure gauge in fire extinguisher is shaking",
+ "lines": [
+  "Daily work-at-height tip: Pressure gauge in fire extinguisher is shaking",
+  "During routine inspection of a fire extinguisher with a pressure gauge or indicator",
+  "the gauge is checked to ensure that the fire extinguisher is in proper operating condition.",
+  "Ofek et Tal Cranes – work at height training."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-crane-tlv.jpg",
+  "https://www.tal83.com/img/t-crane-jaffa-gate.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Daily work-at-height tip",
+ "maxlines": 8
+}

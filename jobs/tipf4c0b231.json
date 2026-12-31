@@ -1,0 +1,21 @@
+{
+ "id": "tipf4c0b231",
+ "title": "שעון לחץ במטפה מיטלטל",
+ "lines": [
+  "טיפ יומי לעבודה בגובה: שעון לחץ במטפה מיטלטל",
+  "בבקרה שוטפת למטפה עם שעון לחץ או מחוון, בודקים את המד כדי לוודא שהמטפה במצב תקין לפעולה.",
+  "אופק את טל מנופים – הדרכות עבודה בגובה."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-crane-tlv.jpg",
+  "https://www.tal83.com/img/t-crane-jaffa-gate.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "טיפ יומי לעבודה בגובה",
+ "maxlines": 8
+}

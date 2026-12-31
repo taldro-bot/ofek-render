@@ -1,0 +1,21 @@
+{
+ "id": "am-tipf4c0b231",
+ "title": "በእሳት ማጥፊያ ውስጥ ያለው የግፊት መለኪያ እየተንቀጠቀጠ ነው",
+ "lines": [
+  "የዕለቱ ምክር: በከፍታ ላይ ሥራ: በእሳት ማጥፊያ ውስጥ ያለው የግፊት መለኪያ እየተንቀጠቀጠ ነው",
+  "የእሳት ማጥፊያ የግፊት መለኪያ ወይም አመላካች ያለው መደበኛ ፍተሻ በሚደረግበት ጊዜ፣ የእሳት ማጥፊያው በተገቢው የአሠራር ሁኔታ ላይ መሆኑን ለማረጋገጥ መለኪያው ይፈተሻል።",
+  "ኦፌክ ኤት ታል ክሬንስ – በከፍታ ላይ የሥራ ስልጠና።"
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-crane-tlv.jpg",
+  "https://www.tal83.com/img/t-crane-jaffa-gate.jpg"
+ ],
+ "lang": "am",
+ "voice": "am-ET-AmehaNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "የዕለቱ ምክር: በከፍታ ላይ ሥራ",
+ "maxlines": 8
+}

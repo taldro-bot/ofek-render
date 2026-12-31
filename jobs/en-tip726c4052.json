@@ -1,0 +1,21 @@
+{
+ "id": "en-tip726c4052",
+ "title": "Defined response to mission risks",
+ "lines": [
+  "Daily work-at-height tip: Defined response to mission risks",
+  "It is mandatory to perform and document a risk assessment in order to examine in advance the risks expected for the team during the mission and provide them with an organized response.",
+  "Ofek et Tal Cranes – work at height training."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/fire-extinguisher-inspector-petah-tikva.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-equipment-checklist.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Daily work-at-height tip",
+ "maxlines": 8
+}
