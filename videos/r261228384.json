@@ -1,0 +1,23 @@
+{
+ "id": "r261228384",
+ "title": "טיפ יומי: מניעת שהייה מתחת לציוד תלוי",
+ "lines": [
+  "טיפ יומי מאופק את טל.",
+  "מניעת שהייה מתחת לציוד תלוי.",
+  "אתר מאורגן ומסודר מונע תאונות: הקפידו על תהליכי עבודה נכונים כדי למנוע הימצאות של אנשים מתחת לציוד תלוי.",
+  "טיפ ביום – שומר עליכם. אופק את טל מנופים."
+ ],
+ "photos": [
+  "assets/cities/haifa.jpg",
+  "https://www.tal83.com/img/crane-hand-signals-guide.jpg",
+  "https://www.tal83.com/img/crane-basket-safety-tip-leveling-slopes.jpg",
+  "https://www.tal83.com/img/bucket-crane-petah-tikva.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "tip",
+ "audio_url": "https://drive.google.com/uc?export=download&id=16r3EUpVUsJAqxp5YXAABK1Tp3TQe-dZN",
+ "dub_voice": "Divya"
+}
