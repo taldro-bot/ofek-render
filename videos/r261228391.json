@@ -1,0 +1,23 @@
+{
+ "id": "r261228391",
+ "title": "עבודת מנוף להתקנת שלט ברחובות",
+ "lines": [
+  "הלקוח הגיע השכם בבוקר, סביבות השעה 6:00 התייצבו בשטח.",
+  "ביום שלפני , העמסנו את השלט וקשרנו אותו בזהירות רבה.",
+  "השלט הותקן ע\"י אדם מנוסה בעבודה בגובה ומקצועי מאוד, ללא כל קושי, ללא כל מעמסה כלשהי.",
+  "עבודה בגובה הסתיימה בהצלחה רבה בתוך זמן קצר מהצפוי אבל החשוב מכל!",
+  "המאמר המלא באתר טל שמונים ושלוש."
+ ],
+ "photos": [
+  "assets/cities/netanya.jpg",
+  "https://www.tal83.com/img/safety-tip-height-training-anchor-point.jpg",
+  "https://www.tal83.com/img/tree-lift-ramat-aviv-idan.jpg",
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "audio_url": "https://drive.google.com/uc?export=download&id=1IoixLLVAO5DQZRqvwRAaogOO0ixQIyOg",
+ "dub_voice": "Freya"
+}
