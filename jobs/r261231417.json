@@ -1,0 +1,22 @@
+{
+ "id": "r261231417",
+ "title": "מרחק מקווי חשמל",
+ "lines": [
+  "כמה מרחק שומרים מקווי חשמל?",
+  "לפחות 3.25 מטר מקווים עד 33 קילו-וולט.",
+  "ולפחות 5 מטר מקווי מתח גבוה יותר.",
+  "צריך להתקרב? רק אחרי ניתוק או מחיצות הגנה.",
+  "בטיחות חשמל בגובה. אופק את טל מנופים."
+ ],
+ "photos": [
+  "assets/cities/haifa.jpg",
+  "https://www.tal83.com/img/crane-hand-signals-guide.jpg",
+  "https://www.tal83.com/img/crane-basket-safety-tip-power-lines.jpg",
+  "https://www.tal83.com/img/street-reach.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "regs"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "r261231420",
+ "title": "הלקוח אמר לי: \"אין מצב שזה עולה\"",
+ "lines": [
+  "הלקוח אמר לי: אין מצב שזה עולה לגג.",
+  "מטר ממרפסת, עץ באמצע, וחוטים מעל.",
+  "שעה אחרי – זה היה למעלה.",
+  "גם אצלכם אומרים אין מצב? תתייגו מישהו. כי הלקוח אמר לי –"
+ ],
+ "photos": [
+  "assets/cities/herzliya-marina-sculpture.jpg",
+  "https://www.tal83.com/img/safety-tip-height-training-never-stand-under-load.jpg",
+  "https://www.tal83.com/img/crane-signalman-safety-guidelines.jpg",
+  "https://www.tal83.com/img/risk-assessment-safety-tip-height-work.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true
+}

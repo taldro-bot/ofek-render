@@ -1,0 +1,22 @@
+{
+ "id": "r261231422",
+ "title": "קבלן? 3 שאלות לפני שמזמינים מנוף",
+ "lines": [
+  "קבלן, לפני שאתה מזמין מנוף – שלוש שאלות.",
+  "מה המשקל המדויק, כולל המשטח?",
+  "מה המרחק מהמדרכה לנקודת ההנחה?",
+  "יש חשמל או עצים בדרך?",
+  "ענית? תתקשר, ונסגור תוך דקה. אופק את טל מנופים."
+ ],
+ "photos": [
+  "assets/cities/jaffa-old.jpg",
+  "https://www.tal83.com/img/aerial-work-platforms-tree-trimming-field-story.jpg",
+  "https://www.tal83.com/img/boom-towers.jpg",
+  "https://www.tal83.com/img/sign-install.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "question"
+}
