@@ -1,0 +1,27 @@
+{
+ "id": "r261231777",
+ "title": "סולם – זווית נכונה",
+ "lines": [
+  "איך מציבים סולם נסמך נכון?",
+  "בזווית בין 65 ל-76 מעלות.",
+  "על בסיס יציב, עם רפידות נגד החלקה.",
+  "ולא יותר מאדם אחד על שלב, עד 150 קילו.",
+  "הדרכת סולמות: אופק את טל מנופים."
+ ],
+ "lang": "he",
+ "clipmix": true,
+ "kind": "regs",
+ "clips": [
+  "clips-tk1/crane_c620.mp4",
+  "clips-tk1/tree_c050.mp4",
+  "clips-tk1/crane_c220.mp4",
+  "clips-tk1/tree_c235.mp4",
+  "clips-tk1/crane_c702.mp4",
+  "clips-tk1/tree_c711.mp4",
+  "clips-tk1/basket_c968.mp4",
+  "clips-tk2/t129_00.mp4",
+  "clips-tk1/tree_c230.mp4",
+  "clips-tk1/crane_c037.mp4",
+  "clips-tk1/tree_c030.mp4"
+ ]
+}
