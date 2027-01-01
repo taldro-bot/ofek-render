@@ -1,0 +1,24 @@
+{
+ "id": "r261231419",
+ "title": "קבלן, תמונה שווה אלף מילים",
+ "lines": [
+  "קבלן, לפני שמזמינים – שלח תמונה.",
+  "תמונה של הרחוב, של הגג, ושל הדרך.",
+  "ככה יודעים איזה מנוף מתאים.",
+  "בלי הפתעות ביום העבודה.",
+  "וואטסאפ 050-9081114. אופק את טל מנופים."
+ ],
+ "photos": [
+  "assets/cities/jaffa-clock.jpg",
+  "https://www.tal83.com/img/ground-spotter-height-safety-tip.jpg",
+  "https://www.tal83.com/img/quick-response-access-solutions-gedera.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "question",
+ "audio_url": "https://drive.google.com/uc?export=download&id=11zpCt3JCcibo_JY03I3ozSx8xLzBb7ZO",
+ "dub_voice": "Hazel"
+}
