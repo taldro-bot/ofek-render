@@ -1,0 +1,24 @@
+{
+ "id": "r261231413",
+ "title": "חידון לקבלן: זרוע 20 מטר",
+ "lines": [
+  "חידון לקבלן! זרוע של עשרים מטר.",
+  "המרחק בקרקע שתים עשרה מטר. לאיזה גובה מגיעים?",
+  "חשבו על פיתגורס.",
+  "בערך שש עשרה מטר.",
+  "ככה מחשבים לפני שמזמינים. אופק את טל מנופים."
+ ],
+ "photos": [
+  "assets/cities/beitshemesh.jpg",
+  "https://www.tal83.com/img/crane-hand-signals-guide.jpg",
+  "https://www.tal83.com/img/palm-trim.jpg",
+  "https://www.tal83.com/img/working-at-height-safety-tip-ground-inspection-before-setup.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "quiz",
+ "audio_url": "https://drive.google.com/uc?export=download&id=1VfG6-2ZLyMpwqj263bXiwMVVfosGT13C",
+ "dub_voice": "Vani"
+}
