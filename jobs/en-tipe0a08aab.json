@@ -1,0 +1,23 @@
+{
+ "id": "en-tipe0a08aab",
+ "title": "Water fire extinguishing system control",
+ "lines": [
+  "Daily work-at-height tip: Water fire extinguishing system control",
+  "Ensure periodic inspection and maintenance of water fire extinguishing systems",
+  "sprinklers, fire hydrants, and equipment cabinets",
+  "to ensure safe and proper operation.",
+  "Ofek et Tal Cranes – work at height training."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/fire-extinguisher-inspector-petah-tikva.jpg",
+  "https://www.tal83.com/img/safety-tip-height-training-never-stand-under-load.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Daily work-at-height tip",
+ "maxlines": 8
+}

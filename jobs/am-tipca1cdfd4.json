@@ -1,0 +1,21 @@
+{
+ "id": "am-tipca1cdfd4",
+ "title": "የመድረክ መሸፈኛ ደረጃ አይደለም።",
+ "lines": [
+  "የዕለቱ ምክር: በከፍታ ላይ ሥራ: የመድረክ መሸፈኛ ደረጃ አይደለም።",
+  "ከፍ ባለ መድረክ ላይ ሲሰሩ፣ በመደርደሪያው ላይ አይውጡ ወይም ከመደርደሪያው ውጭ ዘንበል ብለው አይውጡ። ተገቢውን እገዳ በመጠቀም ከስራ ቦታው ውስጥ ሆነው መስራትዎን ያረጋግጡ።",
+  "ኦፌክ ኤት ታል ክሬንስ – በከፍታ ላይ የሥራ ስልጠና።"
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-boom-ac-haifa.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg"
+ ],
+ "lang": "am",
+ "voice": "am-ET-AmehaNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "የዕለቱ ምክር: በከፍታ ላይ ሥራ",
+ "maxlines": 8
+}

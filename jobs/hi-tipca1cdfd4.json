@@ -1,0 +1,21 @@
+{
+ "id": "hi-tipca1cdfd4",
+ "title": "स्टेज की रेलिंग सीढ़ी नहीं है।",
+ "lines": [
+  "आज की सलाह: ऊँचाई पर काम: स्टेज की रेलिंग सीढ़ी नहीं है।",
+  "ऊंचे चबूतरे पर काम करते समय रेलिंग पर न चढ़ें और न ही रेलिंग के बाहर झुकें। काम करते समय उचित सुरक्षा उपायों का उपयोग करते हुए कार्य सतह के भीतर से ही काम करें।",
+  "ओफ़ेक एट ताल क्रेन्स – ऊँचाई पर काम का प्रशिक्षण।"
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-boom-ac-haifa.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg"
+ ],
+ "lang": "hi",
+ "voice": "hi-IN-MadhurNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "आज की सलाह: ऊँचाई पर काम",
+ "maxlines": 8
+}

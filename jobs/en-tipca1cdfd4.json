@@ -1,0 +1,22 @@
+{
+ "id": "en-tipca1cdfd4",
+ "title": "The stage railing is not a step.",
+ "lines": [
+  "Daily work-at-height tip: The stage railing is not a step.",
+  "When working on a raised platform, do not climb on the railing or lean outside the railing. Be sure to work from within the work surface",
+  "using appropriate restraints.",
+  "Ofek et Tal Cranes – work at height training."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-boom-ac-haifa.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg"
+ ],
+ "lang": "en",
+ "voice": "en-US-GuyNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Daily work-at-height tip",
+ "maxlines": 8
+}

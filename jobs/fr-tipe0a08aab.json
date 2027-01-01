@@ -1,0 +1,23 @@
+{
+ "id": "fr-tipe0a08aab",
+ "title": "contrôle du système d'extinction d'incendie à eau",
+ "lines": [
+  "Conseil du jour : travail en hauteur: contrôle du système d'extinction d'incendie à eau",
+  "Assurez l'inspection et l'entretien périodiques des systèmes d'extinction d'incendie à eau",
+  "sprinklers, bornes d'incendie et armoires à matériel",
+  "afin de garantir un fonctionnement sûr et adéquat.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/fire-extinguisher-inspector-petah-tikva.jpg",
+  "https://www.tal83.com/img/safety-tip-height-training-never-stand-under-load.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}

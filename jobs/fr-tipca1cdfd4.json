@@ -1,0 +1,23 @@
+{
+ "id": "fr-tipca1cdfd4",
+ "title": "La rambarde de scène n'est pas une marche.",
+ "lines": [
+  "Conseil du jour : travail en hauteur: La rambarde de scène n'est pas une marche.",
+  "Lorsque vous travaillez sur une plateforme surélevée",
+  "ne grimpez pas sur la rambarde et ne vous penchez pas par-dessus. Veillez à travailler à l'intérieur de la surface de travail",
+  "en utilisant les dispositifs de retenue appropriés.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-boom-ac-haifa.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}

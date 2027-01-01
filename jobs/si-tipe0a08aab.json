@@ -1,0 +1,22 @@
+{
+ "id": "si-tipe0a08aab",
+ "title": "ජල ගිනි නිවන පද්ධති පාලනය",
+ "lines": [
+  "අද දින උපදෙස: උස වැඩ: ජල ගිනි නිවන පද්ධති පාලනය",
+  "ආරක්ෂිත සහ නිසි ක්‍රියාකාරිත්වය සහතික කිරීම සඳහා ජල ගිනි නිවන පද්ධති - ඉසින",
+  "ගිනි නිවන යන්ත්‍ර සහ උපකරණ කැබිනට් - වරින් වර පරීක්ෂා කිරීම සහ නඩත්තු කිරීම සහතික කරන්න.",
+  "ඔෆෙක් ඇට් ටාල් ක්‍රේන්ස් – උස වැඩ පුහුණුව."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/fire-extinguisher-inspector-petah-tikva.jpg",
+  "https://www.tal83.com/img/safety-tip-height-training-never-stand-under-load.jpg"
+ ],
+ "lang": "si",
+ "voice": "si-LK-SameeraNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "අද දින උපදෙස: උස වැඩ",
+ "maxlines": 8
+}

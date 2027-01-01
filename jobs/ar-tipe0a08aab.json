@@ -1,0 +1,21 @@
+{
+ "id": "ar-tipe0a08aab",
+ "title": "نظام التحكم في إطفاء الحرائق بالماء",
+ "lines": [
+  "نصيحة اليوم للعمل على ارتفاع: نظام التحكم في إطفاء الحرائق بالماء",
+  "ضمان الفحص الدوري والصيانة الدورية لأنظمة إطفاء الحرائق المائية - الرشاشات، وصنابير إطفاء الحرائق، وخزائن المعدات - لضمان التشغيل الآمن والسليم.",
+  "أوفيك وطال للرافعات – تدريب العمل على ارتفاع."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/fire-extinguisher-inspector-petah-tikva.jpg",
+  "https://www.tal83.com/img/safety-tip-height-training-never-stand-under-load.jpg"
+ ],
+ "lang": "ar",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "نصيحة اليوم للعمل على ارتفاع",
+ "maxlines": 8
+}

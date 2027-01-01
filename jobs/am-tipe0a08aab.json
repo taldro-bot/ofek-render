@@ -1,0 +1,21 @@
+{
+ "id": "am-tipe0a08aab",
+ "title": "የውሃ እሳት ማጥፊያ ስርዓት ቁጥጥር",
+ "lines": [
+  "የዕለቱ ምክር: በከፍታ ላይ ሥራ: የውሃ እሳት ማጥፊያ ስርዓት ቁጥጥር",
+  "የውሃ እሳት ማጥፊያ ስርዓቶችን - የሚረጩ፣ የእሳት ማጥፊያዎች እና የመሳሪያ ካቢኔቶችን - ደህንነቱ የተጠበቀ እና ትክክለኛ አሠራር ለማረጋገጥ በየጊዜው ምርመራ እና ጥገና ማድረግን ያረጋግጡ።",
+  "ኦፌክ ኤት ታል ክሬንስ – በከፍታ ላይ የሥራ ስልጠና።"
+ ],
+ "photos": [
+  "https://www.tal83.com/img/fire-extinguisher-inspector-petah-tikva.jpg",
+  "https://www.tal83.com/img/safety-tip-height-training-never-stand-under-load.jpg"
+ ],
+ "lang": "am",
+ "voice": "am-ET-AmehaNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "የዕለቱ ምክር: በከፍታ ላይ ሥራ",
+ "maxlines": 8
+}

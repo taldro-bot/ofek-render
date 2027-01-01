@@ -1,0 +1,21 @@
+{
+ "id": "si-tipca1cdfd4",
+ "title": "වේදිකා වැට යනු පියවරක් නොවේ.",
+ "lines": [
+  "අද දින උපදෙස: උස වැඩ: වේදිකා වැට යනු පියවරක් නොවේ.",
+  "උස් වේදිකාවක වැඩ කරන විට, රේල් පීල්ලට නැගීමට හෝ රේල් පීල්ලෙන් පිටතට හේත්තු වීමට ඉඩ නොදෙන්න. සුදුසු සීමාවන් භාවිතා කරමින් වැඩ පෘෂ්ඨය තුළ සිට වැඩ කිරීමට වග බලා ගන්න.",
+  "ඔෆෙක් ඇට් ටාල් ක්‍රේන්ස් – උස වැඩ පුහුණුව."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/t-boom-ac-haifa.jpg",
+  "https://www.tal83.com/img/cherry-picker-crane-rental-guide.jpg"
+ ],
+ "lang": "si",
+ "voice": "si-LK-SameeraNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "අද දින උපදෙස: උස වැඩ",
+ "maxlines": 8
+}
