@@ -1,0 +1,23 @@
+{
+ "id": "r270101424",
+ "title": "טיפ יומי: הכרת השטח ומניעת עומס",
+ "lines": [
+  "טיפ יומי מאופק את טל.",
+  "הכרת השטח ומניעת עומס.",
+  "הכרת השטח וחישוב זהיר של עומסים עם מקדמי ביטחון מסייעים למנוע עומס חריג ומפגש מסוכן בין הבלתי צפוי לבלתי מתוכנן באתר.",
+  "טיפ ביום – שומר עליכם. אופק את טל מנופים."
+ ],
+ "photos": [
+  "assets/cities/tiberias-promenade.jpg",
+  "https://www.tal83.com/img/boom-lift-rental-yehud.jpg",
+  "https://www.tal83.com/img/crane-basket-safety-tip-power-lines.jpg",
+  "https://www.tal83.com/img/boom-lift-tree-pruning-safety-electrical-lines.jpg"
+ ],
+ "lang": "he",
+ "voice": "he-IL-AvriNeural",
+ "rate": "+4%",
+ "presenter": true,
+ "kind": "tip",
+ "audio_url": "https://drive.google.com/uc?export=download&id=1EPKA9WwNhDtp0You3S7fx7XvR8QD1jMQ",
+ "dub_voice": "Nora"
+}
