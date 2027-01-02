@@ -1,0 +1,21 @@
+{
+ "id": "ar-tip76c82c3b",
+ "title": "تشغيل الذراع في الفضاء الحر",
+ "lines": [
+  "نصيحة اليوم للعمل على ارتفاع: تشغيل الذراع في الفضاء الحر",
+  "حرك المسرح ببطء وبطريقة محكمة، وحافظ على مسافة بينك وبين خطوط الكهرباء، وكن على دراية بحدود بيئة العمل.",
+  "أوفيك وطال للرافعات – تدريب العمل على ارتفاع."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/street-reach.jpg",
+  "https://www.tal83.com/img/bucket-crane-petah-tikva.jpg"
+ ],
+ "lang": "ar",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "نصيحة اليوم للعمل على ارتفاع",
+ "maxlines": 8
+}

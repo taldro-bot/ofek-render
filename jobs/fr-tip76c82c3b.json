@@ -1,0 +1,22 @@
+{
+ "id": "fr-tip76c82c3b",
+ "title": "Opération d'armement dans l'espace libre",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Opération d'armement dans l'espace libre",
+  "Déplacez l'estrade lentement et de manière contrôlée",
+  "gardez vos distances avec les lignes électriques et familiarisez-vous avec les limites de l'environnement de travail.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/street-reach.jpg",
+  "https://www.tal83.com/img/bucket-crane-petah-tikva.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}

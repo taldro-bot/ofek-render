@@ -1,0 +1,21 @@
+{
+ "id": "am-tip76c82c3b",
+ "title": "በክንድ ላይ በነፃ ቦታ ላይ የሚደረግ እንቅስቃሴ",
+ "lines": [
+  "የዕለቱ ምክር: በከፍታ ላይ ሥራ: በክንድ ላይ በነፃ ቦታ ላይ የሚደረግ እንቅስቃሴ",
+  "መድረኩን በዝግታ እና በተቆጣጠረ መንገድ ያንቀሳቅሱት፣ ከኤሌክትሪክ መስመሮች ርቀትዎን ይጠብቁ፣ እና የስራ አካባቢ ውስንነቶችን ይወቁ።",
+  "ኦፌክ ኤት ታል ክሬንስ – በከፍታ ላይ የሥራ ስልጠና።"
+ ],
+ "photos": [
+  "https://www.tal83.com/img/street-reach.jpg",
+  "https://www.tal83.com/img/bucket-crane-petah-tikva.jpg"
+ ],
+ "lang": "am",
+ "voice": "am-ET-AmehaNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "የዕለቱ ምክር: በከፍታ ላይ ሥራ",
+ "maxlines": 8
+}

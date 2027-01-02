@@ -1,0 +1,21 @@
+{
+ "id": "fr-tip753be144",
+ "title": "Évaluation des dommages par un expert indépendant",
+ "lines": [
+  "Conseil du jour : travail en hauteur: Évaluation des dommages par un expert indépendant",
+  "En cas de dommages à une structure, un expert mandaté par vos soins repère également les dommages cachés et dresse un tableau complet et précis de la situation nécessaire à la restauration du bien.",
+  "Ofek et Tal Grues – formation travail en hauteur."
+ ],
+ "photos": [
+  "https://www.tal83.com/img/aerial-lift-rental-shoham.jpg",
+  "https://www.tal83.com/img/aerial-work-platform-rental-petah-tikva.jpg"
+ ],
+ "lang": "fr",
+ "voice": "fr-FR-HenriNeural",
+ "rate": "-4%",
+ "presenter": true,
+ "kind": "tip",
+ "calm": true,
+ "hook": "Conseil du jour : travail en hauteur",
+ "maxlines": 8
+}
